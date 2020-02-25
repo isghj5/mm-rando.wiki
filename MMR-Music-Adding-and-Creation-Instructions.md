@@ -2,13 +2,11 @@ MMR Sequence Music Creation Instructions
 
 Isghj - 2020-02-24
 
-This is an attempt to detail the process of creation or porting music to mm for the Majora's Mask Randomizer project.
+Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.
 
-I am not an expert; I picked up music conversion as a side hobby only two months ago. I have no prior background in music creation. I have no education in music, and cannot play any instruments, cannot read music, ect. I was still able to pick this up relatively quickly and convert acceptable quality music regardless, it's not that difficult, it just seems daunting from the start.
+Making new MMR music is much more involved: This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.
 
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk
-
-This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.
 
 As of Feb/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.
 
