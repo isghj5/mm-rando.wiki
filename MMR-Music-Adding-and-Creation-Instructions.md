@@ -6,11 +6,11 @@ This is an attempt to detail the process of creation or porting music to mm for 
 
 I am not an expert; I picked up music conversion as a side hobby only two months ago. I have no prior background in music creation. I have no education in music, and cannot play any instruments, cannot read music, ect. I was still able to pick this up relatively quickly and convert acceptable quality music regardless, it's not that difficult, it just seems daunting from the start.
 
-A lot of this can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk
+A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk
 
 This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.
 
-As of Feb/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). ZSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.
+As of Feb/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.
 
 The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.
 
@@ -77,18 +77,16 @@ Percussion Sets (drum kit):
 26. ...
 27. ...
 28. ...
-***
-
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
 
 You will need the following: 
-1. a USA n64 MM rom, 
-2. a rom decompressor (ndec comes with sharpocarina), 
-3. a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
-4. a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
-5. seq64, 
-6. emulator/hardware that can play roms.
+- a USA n64 MM rom, 
+- a rom decompressor (ndec comes with sharpocarina), 
+- a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
+- a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
+- seq64, 
+- emulator/hardware that can play roms.
 
 seq64 found here: https://github.com/sauraen/seq64
 
@@ -173,6 +171,8 @@ At this point your bank should have percussion you want, and the old instruments
 
 Beware: if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear.
 
+To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
+
 # Troubleshooting songs:
 
 If all the instruments are wrong, you forgot to set the correct bank, go back to seq64(files tab) and set the bank (bottom right) and save the rom again. If one instrument is wrong, that instrument is set wrong and you must return to the Audioseq tab->Chn section->Instrument, save sequence again, then rom. 
@@ -191,13 +191,19 @@ If the instruments die off slowly as the song continues... this is a bug I haven
 
 If some notes from certain channels are missing, and those channels are using more than 5 notes at the same time, that's because there is a 5 note max limit per channel, if you still have channels available you can move some notes to a new channel to work around this.
 
-# Step 4/5: Saving and packing# # 
+# Step 4/5: Saving and file packing
 
-Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". If you want your songs to play in the randomizer there are two options: 
-add your music to the Resources/music folder without the file extension, then add the file to the Utils/SEQS.TXT file in the randomizer sources and compile your own randomizer version... sounds annoying?
-in upcoming changes, make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq the instrument set it uses, and add to the archive. If your song requires a custom instrument set, include both the bank and the bank's metadata with the instrument set number as the filename: INSTRUMENTSET.zbank where INSTRUMENTSET is the set number your custom set replaces, and matches the sequence filename. Change the name of the archive to FILENAME.mmrs and place the file in your randomizer music folder. FILENAME can be whatever you want.
+Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". If you want this music to work on N64 hardware, or in PJ64 2.X, or want to give this music for other people to use, the length of the sequence file must be aligned to 16 bytes. You can load the file into any hex editor and add zeros to the end to fix this issue, otherwise the music can cause your game to outright crash or the music will slowly die the longer you play it until no sound works at all. I pad my files using a free windows hexeditor HxD which by default shows the file width to 16bytes, just scroll to the end of the file and add zeros until it aligns with the right side. If this music is for you only, and you play with a mupen emulator, you can skip this, since mupen doesn't care about hardware compatibility.
 
-To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
+To play in the randomizer there are three options: 
+
+- make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq the instrument set it uses, and add to the archive. If your song requires a custom instrument set, include both the bank and the bank's metadata with the instrument set number as the filename: INSTRUMENTSET.zbank where INSTRUMENTSET is the set number your custom set replaces, and matches the sequence filename. Change the name of the archive to FILENAME.mmrs and place the file in your randomizer music folder. FILENAME can be whatever you want.
+- if your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a big uglier than the mmrs solution.
+- (not recommended) add your music to the Resources/music folder without the file extension, then add the file to the Utils/SEQS.txt file using the following format (vanilla instrument sets only)
+songname
+categories
+instrumentset
+
 
 Categories describe which places your music can show up here is the list we have (Feb/2020): 
  0 = Field
@@ -216,7 +222,7 @@ thanks to darkychao for gathering this for us, since DB didn't spell it out
 
 E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:
 
-my-music.zip
+MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank             (optional)
@@ -226,10 +232,8 @@ my-music.zip
 - 1b.bankmeta          (optional)
 - ...
 
-then rename it to my-music.mmrs
+then rename it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.
 
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)
-
-One more thing: If you want this music to work on N64 hardware, or in PJ64 2.X, or want to give this music for other people to use, the length of the sequence file must be aligned to 16 bytes. You can load the file into any hex editor and add zeros to the end to fix this issue, otherwise the music can cause your game to outright crash or the music will slowly die the longer you play it until no sound works at all. I pad my files using a free windows hexeditor HxD which by default shows the file width to 16bytes, just scroll to the end of the file and add zeros until it aligns with the right side. If this music is for you only, and you play with a mupen emulator, you can skip this, since mupen doesn't care about hardware compatibility.
 
 If you have questions or need help visit #help in the MMR discord: https://discord.gg/8qbreUM
