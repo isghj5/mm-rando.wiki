@@ -84,6 +84,7 @@ You will need the following:
 - a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
 - seq64, 
 - emulator/hardware that can play roms.
+- if you need custom instrument sets, you need my audiobank ripper script (https://github.com/isghj5/mm_audiobank_ripper)
 
 seq64 found here: https://github.com/sauraen/seq64
 
