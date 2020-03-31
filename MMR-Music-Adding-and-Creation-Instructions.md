@@ -192,7 +192,7 @@ If some notes from certain channels are missing, and those channels are using mo
 
 # Step 4/5: Saving and file packing
 
-~Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". If you want this music to work on N64 hardware, or in PJ64 2.X, or want to give this music for other people to use, the length of the sequence file must be aligned to 16 bytes. You can load the file into any hex editor and add zeros to the end to fix this issue, otherwise the music can cause your game to outright crash or the music will slowly die the longer you play it until no sound works at all. I pad my files using a free windows hexeditor HxD which by default shows the file width to 16bytes, just scroll to the end of the file and add zeros until it aligns with the right side. If this music is for you only, and you play with a mupen emulator, you can skip this, since mupen doesn't care about hardware compatibility.~ This is no longer necessary, as of 1.11.0.7, the rando now auto-pads the files for you if they files aren't already padded.
+Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". ~If you want this music to work on N64 hardware, or in PJ64 2.X, or want to give this music for other people to use, the length of the sequence file must be aligned to 16 bytes. You can load the file into any hex editor and add zeros to the end to fix this issue, otherwise the music can cause your game to outright crash or the music will slowly die the longer you play it until no sound works at all. I pad my files using a free windows hexeditor HxD which by default shows the file width to 16bytes, just scroll to the end of the file and add zeros until it aligns with the right side. If this music is for you only, and you play with a mupen emulator, you can skip this, since mupen doesn't care about hardware compatibility.~ This is no longer necessary, as of 1.11.0.7, the rando now auto-pads the files for you if the files aren't already padded.
 
 To play in the randomizer there are three options: 
 
@@ -224,7 +224,6 @@ E.g. if you made music that you want to play in the field or a dungeon, and it u
 MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
-
 
 if you need custom instrument set
 MY-MUSIC.zip
