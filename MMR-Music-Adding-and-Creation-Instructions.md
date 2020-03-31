@@ -224,12 +224,28 @@ E.g. if you made music that you want to play in the field or a dungeon, and it u
 MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
-- 18.zbank             (optional)
-- 18.bankmeta          (optional)
-- 1b.zseq              (optional) (redundant bank, more compatible)
-- 1b.zbank             (optional)
-- 1b.bankmeta          (optional)
-- ...
+
+
+if you need custom instrument set
+MY-MUSIC.zip
+- categories.txt = 0,2 (in this example)
+- 18.zseq
+- 18.zbank             
+- 18.bankmeta         
+
+if you need custom instrument set, and you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelyhood of finding a free instrument set slot.
+MY-MUSIC.zip
+- categories.txt = 0,2 (in this example)
+- 18.zseq
+- 18.zbank             
+- 18.bankmeta       
+- a.zseq        (optional)
+- a.zbank       (optional)
+- a.bankmeta    (optional)
+- 2.zseq        (optional)
+- 2.zbank       (optional)
+- 2.bankmeta    (optional)
+- ...         
 
 then rename it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.
 
