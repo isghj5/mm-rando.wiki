@@ -225,14 +225,16 @@ MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 
-if you need custom instrument set
+If you need custom instrument set, just name the bank and metadata same as the sequence
+
 MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank             
 - 18.bankmeta         
 
-if you need custom instrument set, and you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelyhood of finding a free instrument set slot.
+If you need a custom instrument set, and you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.
+
 MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
@@ -246,7 +248,7 @@ MY-MUSIC.zip
 - 2.bankmeta    (optional)
 - ...         
 
-then rename it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.
+then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.
 
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)
 
