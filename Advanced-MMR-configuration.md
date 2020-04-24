@@ -22,7 +22,7 @@ mm-piratefortress
 
 The name is "mm-piratefortress" because it's background music in the pirate's fortress. The categories are 0 and 2, being outdoor music and dungeon music. The instrument set is 0x3, the main orchestra set of instruments used by much of MM, and needed for this one song. The song slot 0x14 is where this song exists in the list of songs.
 
-## Changing a category of a songslot  
+### Changing a category of a songslot  
 Changing the category of a song is easy, just add/remove or categories on the categories line of a songslot entry  
 
 example: you want to cave music to be randomized with indoor music instead of dungeon music  
@@ -62,7 +62,7 @@ To stop a songslot from being randomized by rando, simply remove the entry from 
 
 warning: removing the songslot will also stop that music from being re-randomized into the pool, the entry data is used for both.
 
-# example: you want to stop Majora's Mask final fight music from being randomized:  
+example: you want to stop Majora's Mask final fight music from being randomized:  
 find the three boss fight song slot entries and remove them from the file:  
 mm-mask  
 7  
@@ -114,7 +114,6 @@ sm64-wingcap-romani_24_51.zseq
 
 For the song to only be randomized into the aliens category.  
 
-
 ### Adding more songsequences
 There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. make sure you name them starting with mm- as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those.  
 
@@ -123,7 +122,6 @@ mm-pianopractice
 16e  
 13  
 6e  
-
 
 ### I want OOTR sytle music rando without categories, only BGM and Fanfare distinction
 Just change every song categories to 0 (BGM) or 8(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots, as MMR should quickly run out of categories and use any similar categories to fill the slots (0? bgm? anything 0-7 can fit here) it will spam your songlog but up to you if you think changing every song is worth the effort to avoid that.  
