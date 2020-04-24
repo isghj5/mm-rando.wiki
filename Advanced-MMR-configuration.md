@@ -45,6 +45,9 @@ Categories MMR uses:
 10 = Area Clear  
 16 = Special (Title Screen, Ending)  
 
+# WARNING:
+do NOT miscategorize a looping BGM as a fanfare, it will cause doggy race track to soft lock
+
 ### Changing categories of a third party song  
 zseq and mmrs files have catgories in metadata inside of the file, these can be changed by you without too much effort.
 
