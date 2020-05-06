@@ -112,7 +112,7 @@ sm64-wingcap-romani_24_4.zseq
 
 to   
 sm64-wingcap-romani_24_51.zseq  
---------------------------^  
+-----------------------------^  
 
 For the song to only be randomized into the aliens category.  
 
@@ -126,4 +126,4 @@ mm-pianopractice
 6e  
 
 ## I want OOTR sytle music rando without categories, only BGM and Fanfare distinction
-Just change every song categories to 0 (BGM) or 8(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots, as MMR should quickly run out of categories and use any similar categories to fill the slots (0? bgm? anything 0-7 can fit here) it will spam your songlog but up to you if you think changing every song is worth the effort to avoid that. You could also replace every bgm with 0,1,2,3,4,5,6,7 and every fanfare with 8,9,10 bit more tedious but less log spam
+Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot
