@@ -118,7 +118,7 @@ Load your midi into your editor, and then assign each channel of your midi to a 
 
 **If converting music:** some midi's will use really short notes under the assumption that the length of the instrument sample is static and cannot change, and only a sliver of a note is required in the original midi to play the whole note, but in MM, those notes are limited to the length of the note in the midi, so we need to extend the notes for it to sound good. Kick drum and Timpani are especially bad at this and often sound bad because they are cut off by sliver notes. With drums, its easy to select instrument by note and drag from the right to extend the size for all notes. Just make sure the magnet is set to the smallest increment because you want the control to set exact lengths. Unfortunately, sometimes this extends the drum length over the bar end and you need to extend the song a few bars or use a shortened note which sounds off.
 
-**Warning: **FLS12 has an auto limiter, if you're having trouble hearing some instruments at max channel volume, it might be because the overall volume from too many instruments is loud enough to quiet the whole song, and it might not be that quiet in-game. If it is still too quiet in-game, you can instead lower the volume of every other instrument, and raise the master volume.
+**Warning:** FLS12 has an auto limiter, if you're having trouble hearing some instruments at max channel volume, it might be because the overall volume from too many instruments is loud enough to quiet the whole song, and it might not be that quiet in-game. If it is still too quiet in-game, you can instead lower the volume of every other instrument, and raise the master volume.
 
 **Warning:** The sound font I use only has one version of some instruments, even though some audiobanks modify the envelope to change the sound (adding reverb for instance) and some instruments like the guitar have different tunings, where they are tuned one octave down or up (like bank 0x19). These should be kept in mind when using a sound font to hear what the song is supposed to sound like, might not sound the same in different banks.
 
@@ -191,7 +191,7 @@ Drum kit with "kick drum":
 24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
 20: 7 slots + bass + guitar + glock    
 
-Drum kit with "bass drum":
+Drum kit with "bass drum":  
 13: 2 slots + bass + guitar    
 
 Orchestra Kit:  
