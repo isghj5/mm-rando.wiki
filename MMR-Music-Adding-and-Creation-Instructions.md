@@ -150,15 +150,83 @@ Save the sequence to the slot by selecting the entry on the left and hitting the
 If your music is large it might not fit in these slots, as they are compacted, you can only fit a smaller song into a slot, not larger. You can un-compact the Audioseq to allow for bigger songs to be placed into these testing slots by nulling several songs and then using the "Destroy/Pointerize" then "Compact" and "Make Room" features in the bottom left which frees up space. In my testing rom, I typically delete the credits music, those are fairly large and we never get further than day 1 in a test rom anyway.
 If you did everything right, you should be able to load your audio testing rom in any emulator of your choice and it should play the music where you put it (don't touch anything and titlescreen will play, hit A twice for file select)
 
-# Step 3a: Creating a custom instrument set
+## Step 3a: Creating a custom instrument set
 
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora mask. Instead we must stuff existing instrument sets with more instruments.
 
-Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a deadend.
+Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.
 
 The majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, beacuse we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
 
 You have to make a decision on which instrument set you want to replace to build one your song requires. If your song requires percussion, you probably want to start there, as there are only so many instrument sets that don't already have percussion, you'll want to keep in mind that limit. If you want to stuff a new percussion into a bank that previously did not have any, it will be easier to clear out regular instruments out of a bank that has the percussion you want, then to add each individual drum from the drum kit to your chosen bank. I recommend clearing all instruments out of a bank for each percussion, then saving that so you have less work to do per instrument set.
+
+
+### General bank stuffing rules
+
+1) All banks must be designed in such a way that any song that used the original bank can keep using your stuffed version. This means no instrument removal or replacement, and try not to tweak the instrument envelopes (if its a slot that barely gets used by one rare/shortly heard vanilla song this rule can be bent)
+
+2) Songs that only need one instrument can stuff an extra instrument into almost any bank, but songs that need +12 instruments can only use maybe 3 banks total. Therefore, songs that require few instruments should self restrict themselves to banks with fewer available slots to save the limited big banks for songs that need them.
+
+3) Songs that do not require percussion, only regular instruments, can go in any bank with enough free instrument slots (+30), but banks that require percussion kits are more limited (17). Therefore, songs that do not require percussion kits should self restrict themselves to banks that have less useful percussion sets first.
+
+4) I avoid filling banks to the brim, all 15 instruments and a kit, because (while I have no evidence) I believe having each song and fanfare using different and full banks causes issues with the sound engine. In vanilla MM often the combat music and the BGM use the same instrument set, needing to load two separate sets might require more ram, and might be the cause of BGM death.
+
+Logically what follows from the above is that I never use 28, which is the only completely empty slot with no perc or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options.
+
+### Stuff-able banks sorted by percussion and slot
+
+Weird percussion set banks: (useless/rare perc kits, for music that doesn't need one)  
+06: 3 slots + string + harp + pizz + glock  
+09: 7 slots + string + pizz + glock + harp   
+0F: 8 slots + string + harp + trumpet + trombone  
+0C: 9 slots + guitar + accordion + bass + t2  
+0E: 9 slots + string + flute + dulcimer  
+0A: 10 slots + accordion + glock + flute  
+1B: 11 slots  
+0B: 12 slots + guitar   
+18: 14 slots  
+
+Drum kit with "kick drum":  
+24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
+20: 7 slots + bass + guitar + glock    
+
+Drum kit with "bass drum":
+13: 2 slots + bass + guitar    
+
+Orchestra Kit:  
+03: FULL  
+21: FULL  
+23: 1 slot (lets not)  
+25: 2 slots + flute + guitar + accordion + string + fchoir + harp  
+11: 2 slots + string + guitar + piano + t2 + accordion  
+
+Tambourine and drum sets:  
+19: 1 slots (just no, don't bother)   
+05: 7 slots  
+04: 10 slots  
+
+Because there are only 2 Tambourine sets that can be stuffed, they get overused, I think those two are the most stuffed sets in my conversions, pick at least one set without a percussion kit and add tamb to it as a backup to avoid starvation.
+
+instrument sets without a percussion kit:     
+07: 5 slots + string  
+15: 5 slots + fchoir  
+17: 5 slots + piano  
+1E: 6 slots + flute + piano   
+16: 7 slots  
+08: 8 slots + bass + guitar  
+1C: 8 slots + 4  
+10: 9 slots + 4 common  
+14: 9 slots  
+27: 9 slots + accordion  
+1F: 9 spaces + accordion  
+1D: 10 spaces + strings + bass  
+26: 10 spaces  
+1A: 11 spaces  
+0D: 12 spaces + dulcimer  
+22: 14 slots + flute  
+28: 15 all open  
+
+### Custom Bank Creation instructions
 
 Open seq64, rom and romdesc.
 
@@ -172,7 +240,7 @@ Beware: if you need more space for a custom instrument set, seq64's compress/mak
 
 To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
 
-# Troubleshooting songs:
+## Troubleshooting songs:
 
 If all the instruments are wrong, you forgot to set the correct bank, go back to seq64(files tab) and set the bank (bottom right) and save the rom again. If one instrument is wrong, that instrument is set wrong and you must return to the Audioseq tab->Chn section->Instrument, save sequence again, then rom. 
 
