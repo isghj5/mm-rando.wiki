@@ -18,7 +18,7 @@ The basic workflow follows:
 2) import into seq64, finish looping  
 3) inject into the MM rom to test/tweak,  
  3a) create a custom instrument set if needed, to match the sequence  
-4) save the file once it's acceptable  
+4) Save the file as a zseq 
 5) package/name the file so that it is readable by the randomizer  
 
 There are several limitations to converting MIDI music to Zelda64:  
@@ -162,7 +162,6 @@ The majority of Majora's Mask instrument sets are half empty or worse, the large
 
 You have to make a decision on which instrument set you want to replace to build one your song requires. If your song requires percussion, you probably want to start there, as there are only so many instrument sets that don't already have percussion, you'll want to keep in mind that limit. If you want to stuff a new percussion into a bank that previously did not have any, it will be easier to clear out regular instruments out of a bank that has the percussion you want, then to add each individual drum from the drum kit to your chosen bank. I recommend clearing all instruments out of a bank for each percussion, then saving that so you have less work to do per instrument set.
 
-
 ### General bank stuffing rules
 
 1) All banks must be designed in such a way that any song that used the original bank can keep using your stuffed version. This means no instrument removal or replacement, and try not to tweak the instrument envelopes (if its a slot that barely gets used by one rare/shortly heard vanilla song this rule can be bent)
@@ -238,7 +237,7 @@ To make your percussion only set compatible with the set you want to replace, fi
 
 At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now do the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. (I typically copy the smallest flute only bank into a large bank that doesn't have unique instruments, like 0x25 to make space to make one large slot for injecting) To extract the instrument set to pack along with your sequence use the ripper script on the rom you injected into.
 
-Beware: if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear.
+**WARNING: **if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear.
 
 To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
 
@@ -266,15 +265,20 @@ Once everything sounds good, you can save your file as zseq in the Audioseq tab,
 
 To play in the randomizer there are three options: 
 
-- make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. If your song requires a custom instrument set, include both the bank and the bank's metadata with the instrument set number as the filename: INSTRUMENTSET.zbank where INSTRUMENTSET is the set number your custom set replaces, and matches the sequence filename. Change the name of the archive to FILENAME.mmrs and place the file in your randomizer music folder. FILENAME can be whatever you want.
-- if your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project leader specifically requested we find an alternative, but never forced us to move, so this might not be an option one day)
-- (not recommended) add your music to the Resources/music folder without the file extension, then add the file to the Utils/SEQS.txt file using the following format (vanilla instrument sets only)  
-
+1) make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. If your song requires a custom instrument set, include both the bank and the bank's metadata with the instrument set number as the filename: INSTRUMENTSET.zbank where INSTRUMENTSET is the set number your custom set replaces, and matches the sequence filename. Change the name of the archive to FILENAME.mmrs and place the file in your randomizer music folder. FILENAME can be whatever you want.
+2) if your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project leader specifically requested we find an alternative, but never forced us to move, so this might not be an option one day)
+3) (not recommended) add your music to the Resources/music folder without the file extension, then add the file to the Utils/SEQS.txt file using the following format (vanilla instrument sets only)  
 
 songname  
 categories  
 instrumentset  
 
+such as:
+sm64-lll
+1,3
+1f
+
+This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.
 
 Categories describe which places your music can show up here is the list we have (Feb/2020):  
  0 = Field  
