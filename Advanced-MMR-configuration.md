@@ -119,11 +119,19 @@ For the song to only be randomized into the aliens category.
 ## Adding more songsequences
 There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. make sure you name them starting with mm- as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those.  
 
-example: if you want to randomize piano practice, the music Evan the band leader plays in his room
+example: if you want to randomize piano practice, the music Evan the band leader plays in his room  
+
 mm-pianopractice  
 16e  
 13  
 6e  
+
+Or the rarely requested: final hours, the song plays as the moon falls on night 3:  
+
+mm-finalhours  
+5,7  
+17  
+57  
 
 ## I want OOTR sytle music rando without categories, only BGM and Fanfare distinction
 Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot
