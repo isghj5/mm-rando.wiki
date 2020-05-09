@@ -41,7 +41,7 @@ Navigate to your the location on your computer where you placed/cloned the proje
 
 With Visual Studio, you should be able to just open the sln file, select the target MMR.UI and hit the green arrow at the top of the program to compile, if any additional requirements are needed VS automatically downloads them for you.
 
-~~ With VSCodium you need to install those extra two extensions, open the mm-rando folder instead of the sln, and hit Run->Start Debugging or Run->Run Without Debugging to run the project, which also builds the project as a file you can run outside of the IDE. ~~
+~~With VSCodium you need to install those extra two extensions, open the mm-rando folder instead of the sln, and hit Run->Start Debugging or Run->Run Without Debugging to run the project, which also builds the project as a file you can run outside of the IDE.~~
 
 Don't use VSCode or VSCodium, they are freeware scams to confuse and annoy you to encourage you to pay the expense for the easier to use VStudio. If you cannot affort VStudio, you know what to do.
 
