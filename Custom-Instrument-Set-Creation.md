@@ -195,7 +195,7 @@ To make your percussion only set compatible with the set you want to replace, fi
 
 At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now do the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. (I typically copy the smallest flute only bank into a large bank that doesn't have unique instruments, like 0x25 to make space to make one large slot for injecting) To extract the instrument set to pack along with your sequence use the ripper script on the rom you injected into.
 
-**WARNING: **if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear.
+**WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize.
 
 To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
 
@@ -207,21 +207,29 @@ Also don't forget to loop if your song needs it, same as the regular vanilla ins
 
 ## Step 5: Import your MIDI into seq64 and inject into a test rom  
 
-Same as the regular vanilla instrument set tutorial: Switch to the MIDI tab, import your MIDI with the import midi button and set the loop if necessary.
+Same as the regular vanilla instrument set tutorial: Switch to the MIDI tab, import your MIDI with the import midi button and set the loop branch and song length if necessary.
 
 ## Step 6: Test the rom to make sure everything sounds good
 
-After injecting the bank into a bank slot, injecting zseq into a sequence sot, pointing the sequence slot's instrument set at the new custom set you made, save the rom. You should now be able to load the rom into a emulator to listen to it and make sure nothing is broken.
+After injecting the bank into a bank slot, injecting zseq into a sequence slot, pointing the sequence slot's instrument set at the new custom set you made, save the rom. You should now be able to load the rom into a emulator to listen to it and make sure nothing is broken.
+
+Saving a bank to a rom is no different from injecting a zseq: In the Files Tab, select Audiobank Index, which should populate the banks in the list, select the one you want to overwrite with your mouse and hit the Save Bank button near the bottom.
+
+[[images/save_instrumentset_to_rom.jpg]]
 
 ## Step 7: Rip the sequence and bank data from the rom with my bank ripper script
 
 You can get my bank ripper script from here: https://github.com/isghj5/mm_audiobank_ripper
 
-It should be fairly straight forward to use: install python 3.X if you don't have it installed somehow, then just drag your test rom onto the DropYourRomHere.bat or onto the exe. The script should export any modified sequences and banks from the test rom and place them into a new folder based on the date.
+It should be fairly straight forward to use:  
+1) install python 3.X if you don't have it installed already   
+2) drag your test rom onto the DropYourRomHere.bat or onto the exe.  
+
+The script should export any modified sequences and banks from the test rom and place them into a new folder based on the date. There is a minor issue: if the rom is too far away from the script in the file system, it won't work (windows pathing issues) just move the rom to the same folder first.
 
 ## Step 8: Saving and file packing
 
-As of May 2020, MMR uses a new file called MMRS to combine the sequence and bank objects into one file for ease of sharing, and organization.
+As of April 2020, MMR uses a new file called MMRS to combine the sequence and bank objects into one file for ease of sharing, and organization.
 
 Each MMRS file is just a zip with your files slightly renamed and placed inside of it with a categories.txt file that contains the categories your song has to help MMR place it in the right sequence slots.
 
@@ -238,7 +246,6 @@ Categories describe which places your music can show up here is the list we have
  9 = Game Over  
 10 = Area Clear  
 16 = Special (Just Ending CS and Title Screen)  
-thanks to darkychao for gathering this for us, since DB didn't write it down  
 
 For songs with custom instrument sets, just name the bank and metadata same as the sequence and place all three in the file with the categories.txt
 
