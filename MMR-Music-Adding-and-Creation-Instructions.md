@@ -2,11 +2,11 @@ MMR Sequence Music Creation Instructions
 
 Isghj - 2020-05-06  
 
-Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.
+Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.  
 
-Making new MMR music is much more involved: This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.  
+Making new MMR music is much more involved: This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.   
 
-A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk  
+A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk   
 
 As of Feb/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
 
@@ -261,7 +261,7 @@ If some notes from certain channels are missing, and those channels are using mo
 
 # Step 4/5: Saving and file packing
 
-Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". ~If you want this music to work on N64 hardware, or in PJ64 2.X, or want to give this music for other people to use, the length of the sequence file must be aligned to 16 bytes. You can load the file into any hex editor and add zeros to the end to fix this issue, otherwise the music can cause your game to outright crash or the music will slowly die the longer you play it until no sound works at all. I pad my files using a free windows hexeditor HxD which by default shows the file width to 16bytes, just scroll to the end of the file and add zeros until it aligns with the right side. If this music is for you only, and you play with a mupen emulator, you can skip this, since mupen doesn't care about hardware compatibility.~ This is no longer necessary, as of 1.11.0.7, the rando now auto-pads the files for you if the files aren't already padded.
+Once everything sounds good, you can save your file as zseq in the Audioseq tab, under "Save Raw". My latest audiobank ripper will also yank the zseq file from a rom if you were working on a bank.
 
 To play in the randomizer there are three options: 
 
@@ -273,12 +273,12 @@ songname
 categories  
 instrumentset  
 
-such as:
-sm64-lll
-1,3
-1f
+such as:  
+sm64-lll  
+1,3  
+1f  
 
-This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.
+This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.  
 
 Categories describe which places your music can show up here is the list we have (Feb/2020):  
  0 = Field  
@@ -297,6 +297,8 @@ thanks to darkychao for gathering this for us, since DB didn't write it down
 
 E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:  
 
+### MMRS File Format (very easy to make)
+
 MY-MUSIC.zip  
 - categories.txt = 0,2 (in this example)  
 - 18.zseq  
@@ -306,7 +308,7 @@ If you need custom instrument set, just name the bank and metadata same as the s
 MY-MUSIC.zip  
 - categories.txt = 0,2 (in this example)
 - 18.zseq
-- 18.zbank             
+- 18.zbank   
 - 18.bankmeta         
 
 If you need a custom instrument set, and you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.  
@@ -314,14 +316,14 @@ If you need a custom instrument set, and you want to decrease chances the bank y
 MY-MUSIC.zip
 - categories.txt = 0,2 (in this example)
 - 18.zseq
-- 18.zbank             
+- 18.zbank   
 - 18.bankmeta       
-- a.zseq        (optional)
-- a.zbank       (optional)
-- a.bankmeta    (optional)
-- 2.zseq        (optional)
-- 2.zbank       (optional)
-- 2.bankmeta    (optional)
+- a.zseq        (optional)  
+- a.zbank       (optional)  
+- a.bankmeta    (optional)  
+- 2.zseq        (optional)  
+- 2.zbank       (optional)  
+- 2.bankmeta    (optional)  
 - ...         
 
 then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.  
