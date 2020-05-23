@@ -1,6 +1,6 @@
 MMR Sequence Music Creation Instructions  
 
-Isghj - 2020-05-06  
+Isghj - 2020-05-22  
 
 Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.  
 
@@ -81,11 +81,9 @@ You will need the following:
 - a rom decompressor (ndec comes with sharpocarina), 
 - a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
 - a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
-- seq64, 
+- seq64, which converts midi to zseq and back, found here: https://github.com/sauraen/seq64
 - emulator/hardware that can play roms.
 - if you need custom instrument sets, you need my audiobank ripper script (https://github.com/isghj5/mm_audiobank_ripper)
-
-seq64 found here: https://github.com/sauraen/seq64
 
 # Step 1: Converting/Creating MIDI
 
@@ -158,7 +156,7 @@ Moved to another page: https://github.com/isghj5/mm-rando/wiki/Custom-Instrument
 
 ## Troubleshooting songs:
 
-If all the instruments are wrong, you forgot to set the correct bank, go back to seq64(files tab) and set the bank (bottom right) and save the rom again. If one instrument is wrong, that instrument is set wrong and you must return to the Audioseq tab->Chn section->Instrument, save sequence again, then rom. 
+If all the instruments are wrong, you forgot to set the correct instrument set for your song, go back to seq64 files tab and set the bank (bottom right) and save the rom again. If one instrument is wrong, that instrument is set wrong and you must return to the Audioseq tab->Chn section->Instrument and change that instrument to the right value, save sequence again, then rom. 
 
 If the instruments sound only a little off, like extra reverb, there was a flaw in your soundfont when you designed the midi. If your sequence uses vanilla banks, not much you can do from this side, tweak your soundfont so that it matches more closely. If you're using a non-vanilla instrument set, open the bank in the Audiobank tab of seq64 and modify settings in the envelopes folder.
 
