@@ -281,3 +281,5 @@ Then rename your MY-MUSIC.zip to MY-MUSIC.mmrs for the randomizer to use it, whe
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)  
 
 If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
+
+[![MMR Discord link](images/discord_fake_image.jpg)](https://discord.gg/8qbreUM) 
