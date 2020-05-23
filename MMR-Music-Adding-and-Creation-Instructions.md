@@ -183,15 +183,11 @@ Starting at the Files tab, load the Audioseq index and go to the very end and se
 
 Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button in the bottom left, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. 
 
-Finally you need to save, as saving the sequence to the audioseq doesn't write to the rom, you have to save the rom from memory to file in ROM -> Save
-
-[[images/save_sequence.jpg]]
-
 Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM->Save
 If your music is large it might not fit in these slots, as they are compacted, you can only fit a smaller song into a slot, not larger. You can un-compact the Audioseq to allow for bigger songs to be placed into these testing slots by nulling several songs and then using the "Destroy/Pointerize" then "Compact" and "Make Room" features in the bottom left which frees up space. In my testing rom, I typically delete the credits music, those are fairly large and we never get further than day 1 in a test rom anyway.
 If you did everything right, you should be able to load your audio testing rom in any emulator of your choice and it should play the music where you put it (don't touch anything and titlescreen will play, hit A twice for file select)
 
-img
+[[images/save_sequence.jpg]]
 
 ## Step 3a: Creating a custom instrument set
 
