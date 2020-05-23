@@ -142,10 +142,14 @@ In to seq64, you have to load a description file that contains all the details r
 [[images/romdesc_example.jpg]]
 
 Now load your decompressed MM into the program with ROM->Load...
+
+
+### Load your Midi into seq64 
+
 Switch to the Midi tab and import your midi with the purple Import MIDI button in the top left.
 Switch to the Audioseq tab and you should see data in the middle under "Loaded Sequence" which means seq64 has already converted your midi to zSequence.
 
-img
+[[images/load_midi.jpg]]
 
 ### Changing the instrument a channel uses
 
