@@ -165,15 +165,17 @@ The "Save Bank" button will similarly save the contents of the Audiobank tab int
 
 In the Audiobank tab, in the bottom left corner is a instrument set library, these are loaded from the game. Select a Vanilla Instrument set that has the instrument you want in your new Custom Instrument Set, and select it. The List of Instruments to the right should populate with instrument names. To add one of these to your instrument set, select one with your mouse and hit the import button to the right, and all of the instruments samples, envelopes, and adpcm data should be transferred over automatically. 
 
-img
+[[images/add_instrument_from_rom.jpg]]
 
 However the instrument still needs to be assigned a instrument channel slot. Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right.
 
-img
+[[images/set_instrument_value.jpg]]
 
 **WARNING**: Do **NOT** leave a slot pointed at an instrument that does not exist, if a slot needs to be empty set it to -1, not 0 and not randomly at nothing. You can point a unused slot at a real instrument redundantly, though.
 
 If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
+
+[[images/create_new_slots.jpg]]
 
 **WARNING**:Do **NOT** fill slot 9, this is a cursed slot you will regret it.
 
@@ -184,6 +186,8 @@ If all slots are already populated, you will have to duplicate one with the dupl
 ### Removing content from an Instrument set
 
 Once loaded to the Audiobank tab, the Filesystem shows you all the data in the instrument set. To remove an instrument, remove all instances with the same name in /instruments/, /envelopes/, /samples/, /aladpcmbooks/, and /aladpcmloops/ with the DEL button on the right. If you don't delete all parts of an instrument, leaving something behind like a sample, the instrument set will be bloated with data that isn't used, if you leave an envelope it can be confusing when two instruments use the same envelope.
+
+[[images/delete_an_instrument.jpg]]
 
 To remove instruments from a bank (to make a percussion base set) switch to the files tab, select Audiobank Index in the top left, scroll on the left to the bank you want, then hit "Load bank" in the bottom left to load the bank into seq64's audiobank tab, switch to that tab. The top right corner is the loaded bank's file system, you want to remove all information about the instruments from the bank, but not the drums. Except for items marked "abdrumlist", delete all items in /instruments/, /envelopes/, /samples/, /aladpcmbooks/, and /aladpcmloops/, then save as a xml.
 
