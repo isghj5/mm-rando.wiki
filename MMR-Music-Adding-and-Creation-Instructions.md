@@ -132,23 +132,59 @@ Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0,
 
 # Step 3: Converting to zseq
 Now it's time for seq64. This program is a bit unintuitive to use, there are a lot of features we don't need, so I'll explain the exact steps you need to take.
-But first, if you intend to load the zseq into a game to make sure it sounds fine, which you should, you need to decompress your MM rom to 64MB or you cannot inject it with seq64.
+But first, if you intend to load the zseq into a game to make sure it sounds fine, which you should, you need to decompress your MM rom to 64MB or you cannot inject sequences into MM with seq64.
 There are several programs for decompressing OOT roms, but if you try to use them on MM some of them will fail. (one of them will make start button crash). The one I know works is NDEC.
 
-On to seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
+### Load the MM Romdesc 
+
+In to seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
+
+[[images/romdesc_example.jpg]]
+
 Now load your decompressed MM into the program with ROM->Load...
 Switch to the Midi tab and import your midi with the purple Import MIDI button in the top left.
-Switch to the Audioseq tab and you should see data in the middle under "Loaded Sequence" which means seq64 has already converted your midi to zSequence to the best of it's ability.
-We need to do a few minor tweaks here though, If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. There will be two copies if you added a loop marker, sucks I know.
+Switch to the Audioseq tab and you should see data in the middle under "Loaded Sequence" which means seq64 has already converted your midi to zSequence.
 
-If your song is not naturally looping, and you added a loop marker, you need to align this marker in the zSequence header. In the Loaded Sequence window, select the Seq section, which is the header, on the right you should see two sections of "Absolute Chn Ptr commands". You should also see a "Branch Abs Always" command toward the bottom of the header. You need to change the value of the branch to the first command of the second section of absolute Chn Ptrs in order for the song to branch to that location, where it’s normally set to the address of the first section, which loops the whole song. 
-If your song does not end at the end of a MIDI bar, Majora’s mask will try to play the whole bar and there will be a gap at the end of your song, which is especially bad if you want your song to loop. You will need to shorten the song by changing the song length. In the Sequence Header section, you should see at least one "Timestamp" command near the bottom, right before the "Branch Abs Always" This describes the gap between the last big marker and the end of the song, and if you shorten it you will shorten the song. How much needs to be removed depends on where the song ends relative to the bar, I think 0x160 is one bar length, but not always, you might have to play with it a bit.
+img
+
+### Changing the instrument a channel uses
+
+We need to do a few minor tweaks here though, If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. Some midi editors will add a new instrument command at the loop instrument channel, this is a second instrument you will need to modify or delete (if you don't want the instrument to change).
+
+[[images/change_instrument.jpg]]
+
+### Pointing the end song branch at your loop
+
+If your song is not naturally looping, and you added a loop marker, you need to align this marker in the zSequence header. In the Loaded Sequence window, select the Seq section, which is the header, on the right you should see two bunches of "Absolute Chn Ptr commands". You should also see a "Branch Abs Always" command at the bottom of the header. You need to change the value of the branch to the first command of the second section of absolute Chn Ptrs in order for the song to branch to that location, where it’s normally set to the address of the first section, which loops the whole song. 
+
+[[images/looping_in_seq64.jpg]]
+
+### Shortening the sequence to match the song length
+
+If your song does not end at the end of a MIDI bar, Majora’s Mask will try to play the whole bar and there will be a gap at the end of your song, which is especially bad if you want your song to loop. You will need to shorten the song by changing the song length. In the Sequence Header section, you should see at least one "Timestamp" command near the bottom, right before the "Branch Abs Always" This describes the gap between the last big marker and the end of the song, and if you shorten it you will shorten the song. How much needs to be removed depends on where the song ends relative to the bar, Zelda sequences use a bar that is 48 parts long per quarter bar, which is 192 per bar, or 0xC0 in hexadecimal. That makes a quarter bar 0x30 in hex, and an eighth of a bar 0x18. You can choose any length in increments of 0x01 but it's rare to need song lengths that unique.
+
+[[images/sequence_length.jpg]]
+
 Now that instrument channels have been assigned and the song has been looped, we need to test it in-game. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order. 
 
+### Setting up a testing song slot
+
 For testing, if your song is short enough, we can use the title screen song slot, which plays when the player starts the game but does not hit start, and we see link lounging around clock town. This song is slot 0x75. However this titlescreen cutscene has a limited length, it auto stops after it shows the game icon in front of the moon, if you need to test a longer loop, use 0x18 which is the fairy fountain, but is also used for the file select screen, the second fastest music screen to reach, and which has no loop limit, you can keep listening to any song there forever.
-Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM->Save
+
+img
+
+### Injecting a song into your test rom
+
+Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. 
+
+
+
+
+Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM->Save
 If your music is large it might not fit in these slots, as they are compacted, you can only fit a smaller song into a slot, not larger. You can un-compact the Audioseq to allow for bigger songs to be placed into these testing slots by nulling several songs and then using the "Destroy/Pointerize" then "Compact" and "Make Room" features in the bottom left which frees up space. In my testing rom, I typically delete the credits music, those are fairly large and we never get further than day 1 in a test rom anyway.
 If you did everything right, you should be able to load your audio testing rom in any emulator of your choice and it should play the music where you put it (don't touch anything and titlescreen will play, hit A twice for file select)
+
+img
 
 ## Step 3a: Creating a custom instrument set
 
@@ -244,3 +280,5 @@ then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, 
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)  
 
 If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
+
+[![MMR Discord Link](images/discord_fake_image.jpg)](https://discord.gg/8qbreUM "Bigger Discord button image") 
