@@ -151,12 +151,6 @@ Switch to the Audioseq tab and you should see data in the middle under "Loaded S
 
 [[images/load_midi.jpg]]
 
-### Changing the instrument a channel uses
-
-We need to do a few minor tweaks here though, If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. Some midi editors will add a new instrument command at the loop instrument channel, this is a second instrument you will need to modify or delete (if you don't want the instrument to change).
-
-[[images/change_instrument.jpg]]
-
 ### Pointing the end song branch at your loop
 
 If your song is not naturally looping, and you added a loop marker, you need to align this marker in the zSequence header. In the Loaded Sequence window, select the Seq section, which is the header, on the right you should see two bunches of "Absolute Chn Ptr commands". You should also see a "Branch Abs Always" command at the bottom of the header. You need to change the value of the branch to the first command of the second section of absolute Chn Ptrs in order for the song to branch to that location, where it’s normally set to the address of the first section, which loops the whole song. 
@@ -170,6 +164,12 @@ If your song does not end at the end of a MIDI bar, Majora’s Mask will try to 
 [[images/sequence_length.jpg]]
 
 Now that instrument channels have been assigned and the song has been looped, we need to test it in-game. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order. 
+
+### Changing the instrument a channel uses
+
+If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. Some midi editors will add a new instrument command at the loop instrument channel, this is a second instrument you will need to modify or delete (if you don't want the instrument to change).
+
+[[images/change_instrument.jpg]]
 
 ### Setting up a testing song slot
 
