@@ -197,7 +197,7 @@ To make your percussion only set compatible with the set you want to replace, fi
 
 [[images/audiobank_from_percussion_base.jpg]]
 
-At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now do the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. (I typically copy the smallest flute only bank into a large bank that doesn't have unique instruments, like 0x25 to make space to make one large slot for injecting) To extract the instrument set to pack along with your sequence use the ripper script on the rom you injected into.
+At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now add the new instruments you want by doing the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. 
 
 **WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize.
 
