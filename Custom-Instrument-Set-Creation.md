@@ -80,9 +80,9 @@ Seq64 lets us create custom instrument sets, although there is a restriction: No
 
 Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.
 
-The majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
+So we can't increase the number of instrument sets, but the majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
 
-You have to make a decision on which instrument set you want to replace to build one your song requires. If your song requires percussion, you probably want to start there, as there are only so many instrument sets that don't already have percussion, you'll want to keep in mind that limit. If you want to stuff a new percussion into a bank that previously did not have any, it will be easier to clear out regular instruments out of a bank that has the percussion you want, then to add each individual drum from the drum kit to your chosen bank. I recommend clearing all instruments out of a bank for each percussion, then saving that so you have less work to do per instrument set.
+[[images/audiobank_stuffing.jpg]]
 
 ### General bank stuffing rules
 
@@ -155,7 +155,9 @@ Open seq64, set the romdesc in seq64 for majora mask, and open your test rom.
 
 ### Loading a bank into the working tab
 
-To edit a bank, we load the bank from rom into a workspace tab. In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
+To edit a bank, we load the bank from rom into a workspace tab where we can modify it separate from the rom until its ready to be re-written. In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
+
+[[images/load_bank_from_rom.jpg]]
 
 The "Save Bank" button will similarly save the contents of the Audiobank tab into the slot selected.
 
