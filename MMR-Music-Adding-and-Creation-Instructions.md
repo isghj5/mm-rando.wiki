@@ -173,16 +173,19 @@ If you didn't assign instruments at midi export, you will need to assign them no
 
 ### Setting up a testing song slot
 
-For testing, if your song is short enough, we can use the title screen song slot, which plays when the player starts the game but does not hit start, and we see link lounging around clock town. This song is slot 0x75. However this titlescreen cutscene has a limited length, it auto stops after it shows the game icon in front of the moon, if you need to test a longer loop, use 0x18 which is the fairy fountain, but is also used for the file select screen, the second fastest music screen to reach, and which has no loop limit, you can keep listening to any song there forever.
+The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to play, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom we don't need to hear the credits music, and its huge, you can make your test song slot any size you want with that much extra space.
 
-img
+Starting at the Files tab, load the Audioseq index and go to the very end and select the credits music and pointerize it. Now all of the space used by credits can be used anywhere as songs in the middle can be shuffled down into that dead space. Select the song you want to make big enough for a song slot and use "Make Room" in the bottom left after selecting the new slot size you want. 0x2800 is the biggest BGM can be for almost all songs in the game, I unless you want to make credits music.
+
+[[images/big_slot_make.jpg]]
 
 ### Injecting a song into your test rom
 
-Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. 
+Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button in the bottom left, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. 
 
+Finally you need to save, as saving the sequence to the audioseq doesn't write to the rom, you have to save the rom from memory to file in ROM -> Save
 
-
+[[images/save_sequence.jpg]]
 
 Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM->Save
 If your music is large it might not fit in these slots, as they are compacted, you can only fit a smaller song into a slot, not larger. You can un-compact the Audioseq to allow for bigger songs to be placed into these testing slots by nulling several songs and then using the "Destroy/Pointerize" then "Compact" and "Make Room" features in the bottom left which frees up space. In my testing rom, I typically delete the credits music, those are fairly large and we never get further than day 1 in a test rom anyway.
