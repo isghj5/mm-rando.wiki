@@ -10,7 +10,9 @@ A lot of info regarding zSequence and bank creation can be gleaned from this ins
 
 The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.  
 
-While a test rom is kinda optional for vanilla bank creation, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom.
+seq64 found here: https://github.com/sauraen/seq64
+
+While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
 Assuming you have already made sure your song needs a custom instrument set and cannot use a vanilla set, The basic workflow for creating a song that requires custom instrument sets:
 1) Gather a list of instruments your song requires
@@ -74,11 +76,11 @@ Percussion Sets (drum kit):
   27 ...  
   28 ...  
 
-Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora mask. Instead we must stuff existing instrument sets with more instruments.
+Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
 Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.
 
-The majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, beacuse we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
+The majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
 
 You have to make a decision on which instrument set you want to replace to build one your song requires. If your song requires percussion, you probably want to start there, as there are only so many instrument sets that don't already have percussion, you'll want to keep in mind that limit. If you want to stuff a new percussion into a bank that previously did not have any, it will be easier to clear out regular instruments out of a bank that has the percussion you want, then to add each individual drum from the drum kit to your chosen bank. I recommend clearing all instruments out of a bank for each percussion, then saving that so you have less work to do per instrument set.
 
@@ -92,7 +94,7 @@ You have to make a decision on which instrument set you want to replace to build
 
 4) I avoid filling banks to the brim, all 15 instruments and a kit, because (while I have no evidence) I believe having each song and fanfare using different and full banks causes issues with the sound engine. In vanilla MM often the combat music and the BGM use the same instrument set, needing to load two separate sets might require more ram, and might be the cause of BGM death.
 
-Logically what follows from the above is that I never use 28, which is the only completely empty slot with no perc or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options.
+Logically what follows from the above is that I never use 28, which is the only completely empty slot with no percussion or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options.
 
 ### Stuff-able banks sorted by percussion and slot
 
@@ -150,6 +152,38 @@ instrument sets without a percussion kit:
 ## Step 3) Creating a custom instrument set in seq64
 
 Open seq64, set the romdesc in seq64 for majora mask, and open your test rom.
+
+### Loading a bank into the working tab
+
+To edit a bank, we load the bank from rom into a workspace tab. In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
+
+The "Save Bank" button will similarly save the contents of the Audiobank tab into the slot selected.
+
+(I call them instrument sets because that's what they are in a general vocabulary, but seq64 calls them banks, even thought that could refer to the soundbank and is confusing)
+
+### Adding instruments to an Instrument set
+
+In the Audiobank tab, in the bottom left corner is a instrument set library, these are loaded from the game. Select a Vanilla Instrument set that has the instrument you want in your new Custom Instrument Set, and select it. The List of Instruments to the right should populate with instrument names. To add one of these to your instrument set, select one with your mouse and hit the import button to the right, and all of the instruments samples, envelopes, and adpcm data should be transferred over automatically. 
+
+img
+
+However the instrument still needs to be assigned a instrument channel slot. Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right.
+
+img
+
+**WARNING**: Do **NOT** leave a slot pointed at an instrument that does not exist, if a slot needs to be empty set it to -1, not 0 and not randomly at nothing. You can point a unused slot at a real instrument redundantly, though.
+
+If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
+
+**WARNING**:Do **NOT** fill slot 9, this is a cursed slot you will regret it.
+
+**WARNING**:Do **NOT** fill more than 15 slots (higher than instlist[15]) it will often fail.
+
+**WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they will be wrong.
+
+### Removing content from an Instrument set
+
+Once loaded to the Audiobank tab, the Filesystem shows you all the data in the instrument set. To remove an instrument, remove all instances with the same name in /instruments/, /envelopes/, /samples/, /aladpcmbooks/, and /aladpcmloops/ with the DEL button on the right. If you don't delete all parts of an instrument, leaving something behind like a sample, the instrument set will be bloated with data that isn't used, if you leave an envelope it can be confusing when two instruments use the same envelope.
 
 To remove instruments from a bank (to make a percussion base set) switch to the files tab, select Audiobank Index in the top left, scroll on the left to the bank you want, then hit "Load bank" in the bottom left to load the bank into seq64's audiobank tab, switch to that tab. The top right corner is the loaded bank's file system, you want to remove all information about the instruments from the bank, but not the drums. Except for items marked "abdrumlist", delete all items in /instruments/, /envelopes/, /samples/, /aladpcmbooks/, and /aladpcmloops/, then save as a xml.
 
