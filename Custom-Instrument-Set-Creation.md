@@ -12,6 +12,10 @@ The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/i
 
 seq64 found here: https://github.com/sauraen/seq64
 
+We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
+
+updated romdesc: https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
+
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
 Assuming you have already made sure your song needs a custom instrument set and cannot use a vanilla set, The basic workflow for creating a song that requires custom instrument sets:
