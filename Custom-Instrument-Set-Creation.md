@@ -137,8 +137,8 @@ instrument sets without a percussion kit:
 1E: 6 slots + flute + piano   
 16: 7 slots  
 08: 8 slots + bass + guitar  
-1C: 8 slots + 4  
-10: 9 slots + 4 common  
+1C: 8 slots + string + flute + dulcimer + oboe   
+10: 9 slots + string  + harp + oboe   
 14: 9 slots  
 27: 9 slots + accordion  
 1F: 9 spaces + accordion  
@@ -151,7 +151,7 @@ instrument sets without a percussion kit:
 
 ## Step 3) Creating a custom instrument set in seq64
 
-Open seq64, set the romdesc in seq64 for majora mask, and open your test rom.
+Generally you either create a template with just percussion first, then add instruments back, or start with a set that has the percussion you want, load a working copy of it, and add more instruments.
 
 ### Loading a bank into the working tab
 
