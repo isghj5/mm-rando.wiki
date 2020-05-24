@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-05-20  
+Isghj - 2020-05-24  
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -168,6 +168,8 @@ The "Save Bank" button will similarly save the contents of the Audiobank tab int
 In the Audiobank tab, in the bottom left corner is a instrument set library, these are loaded from the game. Select a Vanilla Instrument set that has the instrument you want in your new Custom Instrument Set, and select it. The List of Instruments to the right should populate with instrument names. To add one of these to your instrument set, select one with your mouse and hit the import button to the right, and all of the instruments samples, envelopes, and adpcm data should be transferred over automatically. 
 
 [[images/add_instrument_from_rom.jpg]]
+
+If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
 
 However the instrument still needs to be assigned a instrument channel slot. Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right.
 
