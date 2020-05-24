@@ -126,9 +126,11 @@ Once your midi sounds good, and you're sure you have an audiobank it fits into, 
 
 # Step 2: Looping
 If your midi is naturally looping, where it goes back to the very start as soon as it finishes, you don't need to add a loop marker. If your midi has a separate introduction section that should not be looped, then we need to add a loop marker where the song continues after it reaches the end. You can identify where the song should loop in FLS12 finding the Piano roll view, right-click-dragging a red section (in the black bar at the top) between the end and your loop point to set a looping section in the piano roll, and listening to the roll cycle through the loop.
-FLS12 doesn't have the option to add a loop point so I need a second midi editor to add a loop point, I use Sekaiju but Zoey uses AnvilStudio and its more advanced and better software for editing, but I find Sekaiju faster if using it for just adding loop markers. Open your midi in Sekaiju, right-click on the bar right above the bar count, where blue letters display the timing of the midi, and select "Insert Marker", add a name and make sure the timer is set to the exact location of where the song loop resets.
+FLS12 doesn't have the option to add a loop point so I need a second midi editor to add a loop point, I use Sekaiju but Zoey uses AnvilStudio and its more advanced and better software for editing, but I find Sekaiju faster if using it for just adding loop markers. Open your midi in Sekaiju, right-click on the bar right above the bar count, where blue letters display the timing of the midi, and select "Insert Marker", add a name and make sure the timer is set to the exact location of where the song loop resets. 
 
-Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0, and if the bars are separated by fourths, then the 3/4th bar is actually 1:04 because we started at 1:01. Keep this in mind when setting the loop point.
+Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0, and if the bars are separated by fourths, then the 3/4th bar is actually 1:04 because we started at 1:01. Keep this in mind when setting the loop point. However, while the midi bar and quarter bar start at 1, the parts per quarter bar start at 0 (0-96 standard MIDI, 0-47 in zSequence)
+
+[[images/sekaiju_looping.jpg]]
 
 # Step 3: Converting to zseq
 Now it's time for seq64. This program is a bit unintuitive to use, there are a lot of features we don't need, so I'll explain the exact steps you need to take.
@@ -207,9 +209,9 @@ If all instruments are too loud, and you want to decrease all volumes at the sam
 
 If the instruments change after the first or second loop, you forgot to set the instruments for the second chn set in seq64. Go back and make sure each instrument is the same in both sets of instruments. You could also delete the instrument command in those later channels, its technically optional, seq64 just decided to include it automatically.
 
-If the instruments die off slowly as the song continues... this is a bug I haven't figured out, its only happened a few times and I can't really offer a solution, contact me in the discord.
+If the instruments die off slowly as the song continues, make sure your loop is not in the middle of a note. If your loop cuts through the middle of a note it can cause some weird instrument behavior once it gets imported into seq64.
 
-If some notes from certain channels are missing, and those channels are using more than 5 notes at the same time, that's because there is a 5 note max limit per channel, if you still have channels available you can move some notes to a new channel to work around this.
+If some notes from certain channels are missing, and those channels are using more than 4 notes at the same time, that's because there is a 4 note max limit per channel, if you still have channels available you can move some notes to a new channel to work around this.
 
 # Step 4/5: Saving and file packing
 
