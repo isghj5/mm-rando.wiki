@@ -163,8 +163,6 @@ If your song does not end at the end of a MIDI bar, Majora’s Mask will try to 
 
 [[images/sequence_length.jpg]]
 
-Now that instrument channels have been assigned and the song has been looped, we need to test it in-game. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order. 
-
 ### Changing the instrument a channel uses
 
 If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. Some midi editors will add a new instrument command at the loop instrument channel, this is a second instrument you will need to modify or delete (if you don't want the instrument to change).
@@ -172,6 +170,8 @@ If you didn't assign instruments at midi export, you will need to assign them no
 [[images/change_instrument.jpg]]
 
 ### Setting up a testing song slot
+
+Now that instrument channels have been assigned and the song has been looped, we need to test it in-game. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order. 
 
 The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to play, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom we don't need to hear the credits music, and its huge, you can make your test song slot any size you want with that much extra space.
 
