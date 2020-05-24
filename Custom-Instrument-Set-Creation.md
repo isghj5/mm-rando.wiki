@@ -14,7 +14,7 @@ seq64 found here: https://github.com/sauraen/seq64
 
 We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
 
-updated romdesc: https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
+Updated RomDesc: https://mega.nz/file/3K5mmara
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
@@ -201,7 +201,7 @@ To remove instruments from a bank (to make a percussion base set) switch to the 
 
 I've already created xml templates that only have percussion kits for the 4 most useful percussion kits, I'll link them here, but the instructions can be used to ripp the rest of the percussion kits as needed.
 
-4 most common percussion sets in otherwise empty instrument sets: https://mega.nz/file/HLpCBS4S#Pw6_NtRvyXSw0n6pqLwnSkXZUknFRc-tDFkuApJerYk
+4 most common percussion sets in otherwise empty instrument sets: https://mega.nz/file/HLpCBS4S
 
 To make your percussion only set compatible with the set you want to replace, find the set you want to replace in the bottom left corner of the Audiobank tab, clicking on it should load instruments in the Instruments table. Load all instruments from the bank you want to replace by selecting them with mouse and hitting "Import" to their right. Almost everything about that instrument will be transferred over from the vanilla audiobank, except one thing: the index. You'll have to manually re-align which instrument goes into which instrument set instrument slot by visiting /abbank/instlist/ and changing the pointers in the bank to match the instruments in /instruments/ in the same order as the original set. If your instlist only has one value, duplicate it until you have enough.
 
