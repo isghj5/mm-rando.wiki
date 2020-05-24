@@ -199,6 +199,10 @@ Once loaded to the Audiobank tab, the Filesystem shows you all the data in the i
 
 To remove instruments from a bank (to make a percussion base set) switch to the files tab, select Audiobank Index in the top left, scroll on the left to the bank you want, then hit "Load bank" in the bottom left to load the bank into seq64's audiobank tab, switch to that tab. The top right corner is the loaded bank's file system, you want to remove all information about the instruments from the bank, but not the drums. Except for items marked "abdrumlist", delete all items in /instruments/, /envelopes/, /samples/, /aladpcmbooks/, and /aladpcmloops/, then save as a xml.
 
+I've already created xml templates that only have percussion kits for the 4 most useful percussion kits, I'll link them here, but the instructions can be used to ripp the rest of the percussion kits as needed.
+
+4 most common percussion sets in otherwise empty instrument sets: https://mega.nz/file/HLpCBS4S#Pw6_NtRvyXSw0n6pqLwnSkXZUknFRc-tDFkuApJerYk
+
 To make your percussion only set compatible with the set you want to replace, find the set you want to replace in the bottom left corner of the Audiobank tab, clicking on it should load instruments in the Instruments table. Load all instruments from the bank you want to replace by selecting them with mouse and hitting "Import" to their right. Almost everything about that instrument will be transferred over from the vanilla audiobank, except one thing: the index. You'll have to manually re-align which instrument goes into which instrument set instrument slot by visiting /abbank/instlist/ and changing the pointers in the bank to match the instruments in /instruments/ in the same order as the original set. If your instlist only has one value, duplicate it until you have enough.
 
 [[images/audiobank_from_percussion_base.jpg]]
