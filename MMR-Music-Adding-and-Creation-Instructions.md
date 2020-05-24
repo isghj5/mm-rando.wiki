@@ -23,11 +23,19 @@ The basic workflow follows:
 
 There are several limitations to converting MIDI music to Zelda64:  
 
-Limited Instruments: As of Feb/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no vibraphone, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
+### Limited Instruments
 
-Limited Instrument channels: Seq64 will only read a total of 15 instrument channels from a midi, and if you have more in your midi will attempt to load the midi anyway and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
+As of Feb/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no vibraphone, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
 
-Limited Banks: Each sequence song used by the game is allowed to use one and only one instrument set, containing all the music instruments that song needs to play. The randomizer can now read custom instrument sets with songs, but it requires extra work, and because it overwrites the old instrument set, it introduces a compatibility issue. This is a hindrance because each bank only has 1-15 instruments, there are only 37 banks in total.  
+### Limited Instrument channels
+ 
+Seq64 will only read a total of 15 instrument channels from a midi, and if you have more in your midi will attempt to load the midi anyway and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
+
+### Limited Banks
+
+Each sequence song used by the game is allowed to use one and only one instrument set, containing all the music instruments that song needs to play. The randomizer can now read custom instrument sets with songs, but it requires extra work, and because it overwrites the old instrument set, it introduces a compatibility issue. This is a hindrance because each bank only has 1-15 instruments, there are only 37 banks in total.  
+
+### Vanilla bank information:
 
 You can identify what instruments exist in which bank by using DB's audiobank reference found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
 
@@ -75,6 +83,8 @@ Percussion Sets (drum kit):
   28 ...  
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
+
+### Requirements
 
 You will need the following: 
 - a USA n64 MM rom, 
