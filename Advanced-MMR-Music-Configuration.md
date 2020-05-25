@@ -4,15 +4,11 @@ Adding and removing available music from the pool of songs is as simple as dropp
 
 As of 1.11.0.7 there are more available options, however. MMR will read a custom SEQS.txt file from the Resources/music folder and use that instead of the internal version if it finds it when you randomize a seed.  
 
-The SEQS.txt file contains metadata for every song slot the rando modifies, and contains metadata for songs that come with the randomizer. This data is in text format, one data entry per line of text as follows:  
+The SEQS.txt file contains metadata for every song slot the rando modifies, and contains metadata for songs that come with the randomizer. This data is in text format, one piece of data per line, 3-5 lines of text per song/songslot.
 
 link to the latest SEQS.txt file, download this to start: https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/Resources/SEQS.txt
 
-song-slot-name                  # a name for the song or songslot  
-categories,separated,by,comma   # this is the categories rando uses to try to keep songs contextually relevant  
-instrument-set-number-in-hex    # this is the set of instruments the song uses to play the sequence of notes  
-songslot-index-value            # this is where the songslot exists in the vanilla game's list of songs   
-no-recycle-optional-setting     # if this is set, the song slot is used but the song is discarded and not reused  
+[[images/seqs_data_entry.jpg]]
 
 Instrument set defines what the song needs to play with, but the slot will use whatever instrument set is required by the replacement song once randomized.  
 
@@ -29,7 +25,7 @@ Changing the category of a song is easy, just add/remove or categories on the ca
 
 example: you want to cave music to be randomized with indoor music instead of dungeon music  
 mm-caves  
-2             <--- change this to 3 which is indoor music, or add ,3 if you want both  
+2             <--- change this to 3 which is indoor music, or add ",3" (if you want both)
 1a  
 3b  
 
@@ -58,9 +54,9 @@ oos-dancingdragon_24_1-2-3-4-6.zseq
 ---------------------------^ ^ ^ ^ ^   
 1,2,3,4,6 are the categories of this file, changing the numbers in the filename changes the categories used by MMR.  
 
-mmrs files are just zip files, inside of each of them is a categories.txt file that contains a list of categories, simply open the mmrs as a zip file (7z can do this automatically, other software might need you to rename the file first), extract the categories.txt, change categories in the file, and re-inject the next categories.txt to match what you want the song to have. 
+MMRS files are just zip files, inside of each of them is a categories.txt file that contains a list of categories, simply open the MMRS as a zip file (7z can do this automatically, other software might need you to rename the file first), extract the categories.txt, change categories in the file, and re-inject the next categories.txt to match what you want the song to have. 
 
-## Removing a songslot from randomization:
+## Removing a songslot from randomization
 To stop a songslot from being randomized by rando, simply remove the entry from your SEQS.txt file, leaving no whitespace gap between entries, the parser is handcoded and old and requires entries to be right next to each other.
 
 **WARNING**: removing the songslot will also stop that music from being re-randomized into the pool, the entry data is used for both.
@@ -85,12 +81,7 @@ Removing extra MMR music from the pool of music that can be used is as easy as r
 
 To do this add "no-recycle" as the last line of data to a song slot. It can only be the last line due to parser design.
 
-example: no more sword school music  
-mm-swordschool           
-5,3,4                    
-18                       
-50                       
-no-recycle          <- add this line only to the last entry for the song slot
+[[images/no-recycle.jpg]]
 
 **NOTE**: no-recycle is only for vanilla songs, if you add no-recycle to a non-mm song the randomizer will error. If you don't want a non-vanilla song that comes with MMR to be used, remove the file itself or remove the whole data for that song from the SEQS.txt
 
@@ -123,7 +114,7 @@ For the song to only be randomized into the aliens category.
 
 ## Adding more songsequences
 
-There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. make sure you name them starting with mm- as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those.  
+There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. Make sure you name them starting with "mm-" as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those characters.  
 
 example: if you want to randomize piano practice, the music Evan the band leader plays in his room  
 
@@ -132,12 +123,12 @@ mm-pianopractice
 13  
 6e  
 
-Or the rarely requested: final hours, the song plays as the moon falls on night 3:  
+Or the sometimes requested: final hours, the song plays as the moon falls on night 3:  
 
 mm-finalhours  
 5,7  
 17  
 57  
 
-## I want OOTR sytle music rando without categories, only BGM and Fanfare distinction
+## I want OOTR style music rando without categories, only BGM and Fanfare distinction
 Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot
