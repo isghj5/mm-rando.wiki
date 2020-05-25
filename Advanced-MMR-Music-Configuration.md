@@ -29,26 +29,25 @@ Changing the category of a song is easy, just add/remove or categories on the ca
 
 example: you want to cave music to be randomized with indoor music instead of dungeon music  
 mm-caves  
-2                       <--- change this to 3 which is indoor music, or add ,3 if you want both  
+2             <--- change this to 3 which is indoor music, or add ,3 if you want both  
 1a  
 3b  
 
 Categories MMR uses:  
-0 = Field  
-1 = Town  
-2 = Dungeon  
-3 = Indoor  
-4 = Minigame  
-5 = Action Cutscenes (Aliens, Sharp)  
-6 = Calm Cutscenes, Character Themes (Keaton, File Select)  
-7 = Boss Fight  
-8 = Item Get, Minigame Win, Soaring  
-9 = Game Over  
+ 0 = Field  
+ 1 = Town  
+ 2 = Dungeon  
+ 3 = Indoor  
+ 4 = Minigame  
+ 5 = Action Cutscenes (Aliens, Sharp)  
+ 6 = Calm Cutscenes, Character Themes (Keaton, File Select)  
+ 7 = Boss Fight  
+ 8 = Item Get, Minigame Win, Soaring  
+ 9 = Game Over  
 10 = Area Clear  
 16 = Special (Title Screen, Ending)  
 
-### WARNING:
-do NOT miscategorize a looping BGM as a fanfare, it will cause doggy race track to soft lock
+**WARNING**: do NOT miscategorize a looping BGM as a fanfare, it will cause doggy race track to soft lock, and several other spots in the game might softlock.
 
 ## Changing categories of a third party song  
 zseq and mmrs files have catgories in metadata inside of the file, these can be changed by you without too much effort.
@@ -56,7 +55,7 @@ zseq and mmrs files have catgories in metadata inside of the file, these can be 
 zseq files need to have the metadata in the filename itself, it's the list of numbers separated by dashes at the end of the filename.    
 example:  
 oos-dancingdragon_24_1-2-3-4-6.zseq  
-------------------------^ ^ ^ ^ ^   
+---------------------------^ ^ ^ ^ ^   
 1,2,3,4,6 are the categories of this file, changing the numbers in the filename changes the categories used by MMR.  
 
 mmrs files are just zip files, inside of each of them is a categories.txt file that contains a list of categories, simply open the mmrs as a zip file (7z can do this automatically, other software might need you to rename the file first), extract the categories.txt, change categories in the file, and re-inject the next categories.txt to match what you want the song to have. 
@@ -64,7 +63,7 @@ mmrs files are just zip files, inside of each of them is a categories.txt file t
 ## Removing a songslot from randomization:
 To stop a songslot from being randomized by rando, simply remove the entry from your SEQS.txt file, leaving no whitespace gap between entries, the parser is handcoded and old and requires entries to be right next to each other.
 
-### WARNING: removing the songslot will also stop that music from being re-randomized into the pool, the entry data is used for both.
+**WARNING**: removing the songslot will also stop that music from being re-randomized into the pool, the entry data is used for both.
 
 example: you want to stop Majora's Mask final fight music from being randomized:  
 find the three boss fight song slot entries and remove them from the file:  
@@ -82,14 +81,18 @@ mm-wrath
 69  
 
 ## Randomizing a song slot without keeping the song itself (removing vanilla MM music from the pool)
-If you add "no-recycle" as the last entry in a mm song slot entry, the slot will be randomized but the song itself will be dumped and not added to the pool of songs to be used for music shuffling. This means you can remove MM vanilla music that bugs you while keeping the slot randomized, where removing the entry for the song doesn't remove the music it stop rando from randomizing the slot completely, giving you vanilla music.
+Removing extra MMR music from the pool of music that can be used is as easy as removing the file, but what about vanilla MM music? Those files exist in the rom you supply and are not in the folder to remove. Instead you must mark the song slot they use as "no-recycle", which keeps the song slot for randomizing but the vanilla music is not recycled into the available song pool.
+
+To do this add "no-recycle" as the last line of data to a song slot. It can only be the last line due to parser design.
 
 example: no more sword school music  
 mm-swordschool           
 5,3,4                    
 18                       
 50                       
-no-recycle               <- add this line only to the last entry for the song slot
+no-recycle          <- add this line only to the last entry for the song slot
+
+**NOTE**: no-recycle is only for vanilla songs, if you add no-recycle to a non-mm song the randomizer will error. If you don't want a non-vanilla song that comes with MMR to be used, remove the file itself or remove the whole data for that song from the SEQS.txt
 
 ## Music plando: Forcing a specific song into a specific slot for all seeds  
 A songslot will only be populated by songs with the same category, with the exception of the luck roll, that puts slightly out of category songs in one slot or another, but only rarely.
@@ -114,11 +117,12 @@ sm64-wingcap-romani_24_4.zseq
 
 to   
 sm64-wingcap-romani_24_51.zseq  
------------------------------^  
+------------------------------^  
 
 For the song to only be randomized into the aliens category.  
 
 ## Adding more songsequences
+
 There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. make sure you name them starting with mm- as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those.  
 
 example: if you want to randomize piano practice, the music Evan the band leader plays in his room  
