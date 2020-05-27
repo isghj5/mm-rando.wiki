@@ -1,6 +1,6 @@
 MMR Sequence Music Creation Instructions  
 
-Isghj - 2020-05-22  
+Isghj - 2020-05-27  
 
 Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.  
 
@@ -64,7 +64,7 @@ Percussion Sets (drum kit):
   15 ...  
   16 ...  
   17 ...  
-  18 unknown, no snare drumkit...?  
+  18 Orchestra
   19 Tambourine kit  
   1a ...  
   1b Kabuki chimes and taps  
