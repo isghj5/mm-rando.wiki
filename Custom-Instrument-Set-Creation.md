@@ -62,7 +62,7 @@ Percussion Sets (drum kit):
   15 ...  
   16 ...  
   17 ...  
-  18 unknown, no snare drumkit...?  
+  18 Orchestra 
   19 Tambourine kit  
   1a ...  
   1b Kabuki chimes and taps  
@@ -111,7 +111,6 @@ Weird percussion set banks: (useless/rare perc kits, for music that doesn't need
 0A: 10 slots + accordion + glock + flute  
 1B: 11 slots  
 0B: 12 slots + guitar   
-18: 14 slots  
 
 Drum kit with "kick drum":  
 24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
@@ -126,6 +125,7 @@ Orchestra Kit:
 23: 1 slot (lets not)  
 25: 2 slots + flute + guitar + accordion + string + fchoir + harp  
 11: 2 slots + string + guitar + piano + t2 + accordion  
+18: 14 slots  
 
 Tambourine and drum sets:  
 19: 1 slots (just no, don't bother)   
