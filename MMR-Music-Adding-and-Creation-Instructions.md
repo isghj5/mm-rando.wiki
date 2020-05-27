@@ -41,6 +41,8 @@ You can identify what instruments exist in which bank by using DB's audiobank re
 
 Where the only issue is this page doesn't list the available percussion kit per bank. Through my own exploration I have concluded the following list.  
 
+### Percussion Reference: 
+
 Percussion Sets (drum kit):  
   00 odd collection of sfx between A1 -> C3  
   03 Orchestra  
@@ -64,7 +66,7 @@ Percussion Sets (drum kit):
   15 ...  
   16 ...  
   17 ...  
-  18 Orchestra
+  18 Orchestra  
   19 Tambourine kit  
   1a ...  
   1b Kabuki chimes and taps  
@@ -81,6 +83,15 @@ Percussion Sets (drum kit):
   26 ...  
   27 ...  
   28 ...  
+
+For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
+* Ride Cymbal: A#3 and North  
+* Hi Hat: G#3 and A3  
+* Snare: D#3 to G2  
+* Shaker: D3 and C#3  
+* Bass Drum: C3 and South  
+
+Drum kit alt is almost identical to Tijo's drums except the bass drum is accoustic
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
 
