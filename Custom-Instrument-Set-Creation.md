@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-05-24  
+Isghj - 2020-05-27  
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -79,6 +79,15 @@ Percussion Sets (drum kit):
   26 ...  
   27 ...  
   28 ...  
+
+For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
+* Ride Cymbal: A#3 and North  
+* Hi Hat: G#3 and A3  
+* Snare: D#3 to G2  
+* Shaker: D3 and C#3  
+* Bass Drum: C3 and South  
+
+Drum kit alt is almost identical to Tijo's drums except the bass drum is accoustic
 
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
