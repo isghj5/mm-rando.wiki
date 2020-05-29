@@ -2,13 +2,13 @@ MMR Sequence Music Creation Instructions
 
 Isghj - 2020-05-27  
 
-Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your resources/music folder and MMR will automatically find and use them. You do NOT need to unpack mmrs files, leave them intact.  
+Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your Resources/music folder and MMR will automatically find and use them. You do **NOT** need to unpack mmrs files, treat them as a regular file and leave them intact.  
 
 Making new MMR music is much more involved: This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.   
 
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk   
 
-As of Feb/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
+As of May/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
 
 The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.  
 
@@ -25,11 +25,11 @@ There are several limitations to converting MIDI music to Zelda64:
 
 ### Limited Instruments
 
-As of Feb/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no vibraphone, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
+As of May/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no theramin, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
 
 ### Limited Instrument channels
  
-Seq64 will only read a total of 15 instrument channels from a midi, and if you have more in your midi will attempt to load the midi anyway and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
+Seq64 will only read a maximum of 15 instrument channels from a midi, and if you have more in your midi will attempt to load the midi anyway and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
 
 ### Limited Banks
 
@@ -109,15 +109,17 @@ You will need the following:
 # Step 1: Converting/Creating MIDI
 
 You need a midi editor or DAW that does the following:
-1) Accept MIDI imports. Even if you only intend to create music from scratch, you might want to take tracks/samples for reference from already existing data to assist in creation.
-2) Accurate MIDI export. Any editor that destroys/corrupts the midi data should be avoided (looking at you LMMS).
-3) The ability to use SF2 Soundfonts for playback. The editor needs to let you preview what the music sounds like before you go through the effort of adding it to the game. This is a time saver, and priority for quality of life.
-4) Easy modification of Automations. Automations are a MIDI feature defined as a track of events that describe changes to make to a single channel at a given time. For instance, you can lower or raise the volume of all notes one instrument makes by using the automation for volume, or change the speed of all instruments by using the automation for tempo. If modifying automations is tedious or difficult, it’s not worth using the software. This is MEGA important if you want to convert MIDI, rather than create from scratch, as most midi you will find are loaded with automations that you need to modify or erase. 
-5) Allows you to listen to a reference copy/samples in a different music player (looking at you JACK). The ability to listen to reference music at the same time as your editor can play the song. This is extra important for music converting, especially because after working on one song for a long time can skew your "sense of smell" and prevent you from finding flaws with your music. This is probably not as big of an issue for you as it was for me, but JACK based DAW/Editors can mess with system audio, causing my music player to stop working so I had to juggle the two, not fun or worth it.  
+1) Accept MIDI imports. Even if you only intend to create music from scratch, you might want to take tracks/samples for reference from already existing data to assist in creation.  
+2) Accurate MIDI export. Any editor that destroys/corrupts the midi data should be avoided (looking at you LMMS).  
+3) The ability to use SF2 Soundfonts for playback. The editor needs to let you preview what the music sounds like before you go through the effort of adding it to the game. This is a time saver, and priority for quality of life.  
+4) Easy modification of Automations. Automations are a MIDI feature defined as a track of events that describe changes to make to a single channel at a given time. For instance, you can lower or raise the volume of all notes one instrument makes by using the automation for volume, or change the speed of all instruments by using the automation for tempo. If modifying automations is tedious or difficult, it’s not worth using the software. This is MEGA important if you want to convert MIDI, rather than create from scratch, as most midi you will find are loaded with automations that you need to modify or erase.   
+5) Allows you to listen to a reference copy/samples in a different music player (looking at you JACK). The ability to listen to reference music at the same time as your editor can play the song. This is extra important for music converting, especially because after working on one song for a long time can skew your "sense of smell" and prevent you from finding flaws with your music. This is probably not as big of an issue for you as it was for me, but JACK based DAW/Editors can mess with system audio, causing my music player to stop working so I had to juggle the two, not fun or worth it.   
 
 I ended up using Fruity Loops Studio 12 because all the other programs I found were missing one or more requirements, but any editor that has the above should be fine. All of my examples of modifications will use FLS12 because it’s what I know, but I'm sure most MIDI software has similar features and can be used.  
 
-In order to listen to a close approximation of what your midi will sound like, you need to find a Majora's mask sound font. You can find one created by DezZival on the Hylian Modding discord. You can rip them straight from the game with N64-Tools Soundbank tool... but those are incomplete. The envelopes are dropped for some instruments, and so you'll hear samples without their adjustments. This is good and bad, it allows you to tweak those samples in your DAW, but its more work and converting a DAW setting by hand in seq64 sucks. These tweaks are not small, glass pad sounds completely different with the effects placed on it by the two separate envelope in bank MM:0x16.  
+In order to listen to a close approximation of what your midi will sound like, you need to find a Majora's mask sound font. You can find one created by DezZival on the Hylian Modding discord. There are at least two available through a quick google but I haven't checked how accurate they are.
+
+You can rip them straight from the game with N64-Tools Soundbank tool... but those are incomplete. The envelopes are dropped for some instruments, and so you'll hear samples without their adjustments. This is good and bad, it allows you to tweak those samples in your DAW, but its more work and converting a DAW setting by hand in seq64 sucks. These tweaks are not small, glass pad sounds completely different with the effects placed on it by the two separate envelope in bank MM:0x16.  
 
 ### Beginning with midi Creation/tweaking/correction
 
@@ -125,7 +127,7 @@ Load your midi into your editor, and then assign each channel of your midi to a 
 
 **If converting music:** Some MIDIs will come with a lot of locking automations: often there is one pan automation at the very start of the song locking the instrument into using one pan. Sometimes there is one on volume too, even one on tempo. These one-off automations are not required for MM, and they get in the way of our ability to tweak the song while editing, so I often have to open each and every pan/volume per channel looking for these bastard automations and removing them, so I can actually change the pan and volume and listen to the differences. In FLS12, you can look at the automation for volume by either right clicking on the volume knob for that channel in the channel rack and selecting "Edit events", or opening the channel instrument panel and right clicking the volume knob there. It should open or swap the Events panel to the volume for the channel you want to look at. Similar steps will show you automation for pan (if it’s a thin green line: it’s a lock on center pan).  
 
-**If converting music:** Some MIDIs were made using instruments with samples that had different tuning, as a result when you attempt to assign a MM instrument similar to what the midi wants, you'll find it plays at an octave too high or low. In FLS12 you can select all notes in piano roll (CTRL-A for all) and hit CTRL-"up arrow" to make all notes raise an octave, and lower is the down arrow. Sometimes you want to change the tuning anyway, piano and a few other instruments change their nature a bit as they drop octave, it can be weird hearing one note play in a different octave from the rest as it uses a different sample and sounds out of place.
+**If converting music:** Some MIDIs were made using instruments with samples that had different tuning, as a result when you attempt to assign a MM instrument similar to what the midi wants, you'll find it plays at an octave too high or low. In FLS12 you can select all notes in piano roll (CTRL-A for all) and hit CTRL-"up arrow" to make all notes raise an octave, and lower is the down arrow. Sometimes you want to change the tuning anyway, piano and a few other instruments change their nature a bit as they drop octave, it can be weird hearing one note play in a different octave from the rest as it uses a different sample and sounds out of place. This is because each instrument in midi is just a collection of instrument samples that are pitch-stretched between each other, and the lowest piano sample is very different from the middle sample.
 
 **If converting music:** Some BGM MIDIs come with all variations of that BGM mixed into each other, (eg Luigi's mansion, where whistle, humming, exterior harp, and girl playing piano are all mixed in, or Banjo Tooie levels(40+ channels)) and the game chooses which to play by muting certain channels. You might not need these channels, and they can confuse you when those channels are used at different times, mixed they will be confusing.
 
@@ -143,13 +145,13 @@ Load your midi into your editor, and then assign each channel of your midi to a 
 
 Once your midi sounds good, and you're sure you have an audiobank it fits into, save and export the midi with changes. In FLS12 you have to convert the project for midi export, go to the top Tools->Macros->Prepare for MIDI Export. This will dump all soundbank info, but also channel number. You can set your instruments so that they will be properly assigned in seq64 later just add 1 to each instrument value compared to the bank reference (flute? 0? leave as 1. strings? a->10+1=11). FLS12 have a tendency to drop volume info from the channels to, unless you add automations back in where you removed them. CTRL-i auto sets a flat automation in the events window. If you set the master volume to 50%, you're automations will normally have good sound volume in MM as they do in FLS.
 
-**Note:** Percussion kit for the audio bank is the last midi channel which is 127, or 0x7f in hex. 7F is what you want to use as the channel for percussion channels in seq64. FLS instrument assignments index start at 1, however, so you need to set them to 128 if your editor starts counting at 1 (midi standard) instead of 0 (programming/computer standard).
+**Note:** Percussion kit for the audio bank is the last midi channel which is 127, or 0x7F in hex. 7F is what you want to use as the channel for percussion channels in seq64. FLS instrument assignments index start at 1, however, so you need to set them to 128 if your editor starts counting at 1 (midi standard) instead of 0 (programming/computer standard).
 
 # Step 2: Looping
 If your midi is naturally looping, where it goes back to the very start as soon as it finishes, you don't need to add a loop marker. If your midi has a separate introduction section that should not be looped, then we need to add a loop marker where the song continues after it reaches the end. You can identify where the song should loop in FLS12 finding the Piano roll view, right-click-dragging a red section (in the black bar at the top) between the end and your loop point to set a looping section in the piano roll, and listening to the roll cycle through the loop.
 FLS12 doesn't have the option to add a loop point so I need a second midi editor to add a loop point, I use Sekaiju but Zoey uses AnvilStudio and its more advanced and better software for editing, but I find Sekaiju faster if using it for just adding loop markers. Open your midi in Sekaiju, right-click on the bar right above the bar count, where blue letters display the timing of the midi, and select "Insert Marker", add a name and make sure the timer is set to the exact location of where the song loop resets. 
 
-Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0, and if the bars are separated by fourths, then the 3/4th bar is actually 1:04 because we started at 1:01. Keep this in mind when setting the loop point. However, while the midi bar and quarter bar start at 1, the parts per quarter bar start at 0 (0-96 standard MIDI, 0-47 in zSequence)
+Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0, and if the bars are separated by fourths, then the fourth bar is actually 1:04 because we started at 1:01. Keep this in mind when setting the loop point. However, while the midi bar and quarter bar start at 1, the parts per quarter bar start at 0 (0-95 standard MIDI, 0-47 in zSequence) so the very start of your song is not 1:01:01 but really 1:01:00
 
 [[images/sekaiju_looping.jpg]]
 
@@ -188,9 +190,13 @@ If your song does not end at the end of a MIDI bar, Majora’s Mask will try to 
 
 ### Changing the instrument a channel uses
 
-If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. Some midi editors will add a new instrument command at the loop instrument channel, this is a second instrument you will need to modify or delete (if you don't want the instrument to change).
+If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. 
 
 [[images/change_instrument.jpg]]
+
+When you loop a song in midi you add a second channel header for the song after the song loops. Some midi editors will add a second instrument command at the loop channel, which changes the instrument after the loop but by default it just re-sets the same instrument already used. This is a second instrument you will need to modify or delete if you don't want the instrument to change, otherwise your song will change instruments after the loop.
+
+img
 
 ### Setting up a testing song slot
 
@@ -199,6 +205,8 @@ Now that instrument channels have been assigned and the song has been looped, we
 The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to play, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom we don't need to hear the credits music, and its huge, you can make your test song slot any size you want with that much extra space.
 
 Starting at the Files tab, load the Audioseq index and go to the very end and select the credits music and pointerize it. Now all of the space used by credits can be used anywhere as songs in the middle can be shuffled down into that dead space. Select the song you want to make big enough for a song slot and use "Make Room" in the bottom left after selecting the new slot size you want. 0x2800 is the biggest BGM can be for almost all songs in the game, I unless you want to make credits music.
+
+In vanilla MM, the Fileselect song slot is just a pointer to fairy fountain, and is not marked in Seq64 as file select with the old romdesc, and is slot 0x18. Titlescreen is 0x76. Clocktown day 1 is 0x15. Termina Field is 0x02
 
 [[images/big_slot_make.jpg]]
 
@@ -240,20 +248,9 @@ Once everything sounds good, you can save your file as zseq in the Audioseq tab,
 
 To play in the randomizer there are three options: 
 
-1) make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. If your song requires a custom instrument set, include both the bank and the bank's metadata with the instrument set number as the filename: INSTRUMENTSET.zbank where INSTRUMENTSET is the set number your custom set replaces, and matches the sequence filename. Change the name of the archive to FILENAME.mmrs and place the file in your randomizer music folder. FILENAME can be whatever you want.
-2) if your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project leader specifically requested we find an alternative, but never forced us to move, so this might not be an option one day)
-3) (not recommended) add your music to the Resources/music folder without the file extension, then add the file to the Utils/SEQS.txt file using the following format (vanilla instrument sets only)  
-
-songname  
-categories  
-instrumentset  
-
-such as:  
-sm64-lll  
-1,3  
-1f  
-
-This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.  
+1) (recommended) Combine your zseq and extras into a MMRS File.
+2) If your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project leader specifically requested we find an alternative, but never forced us to move, so this might not be an option one day)
+3) (not recommended) move your zseq file to the Resources/music folder with or without a file extension, then add the file to the Utils/SEQS.txt file using SEQS.txt fileformat (See the advanced MMR music guide in the side bar to learn how to edit this file) (This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.)
 
 Categories describe which places your music can show up here is the list we have (Feb/2020):  
  0 = Field  
@@ -272,7 +269,9 @@ thanks to darkychao for gathering this for us, since DB didn't write it down
 
 E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:  
 
-### MMRS File Format (very easy to make)
+### MMRS File Format (very easy to make, and prefered)
+
+Make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. 
 
 MY-MUSIC.zip  
 - categories.txt = 0,2 (in this example)  
@@ -303,7 +302,7 @@ MY-MUSIC.zip
 
 then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.  
 
-(you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)  
+(you can tell windows that 7z can open MMRS files and 7z can auto detect its a zip even after being renamed)  
 
 If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
 
