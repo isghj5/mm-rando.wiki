@@ -99,12 +99,16 @@ Here you can see which vanilla songs use these banks: https://sites.google.com/s
 
 You will need the following: 
 - a USA n64 MM rom, 
-- a rom decompressor (ndec comes with sharpocarina), 
+- a rom decompressor (a link to nDEC is provided below), 
 - a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
 - a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
 - seq64, which converts midi to zseq and back, found here: https://github.com/sauraen/seq64
-- emulator/hardware that can play roms.
+- emulator or hardware that can play MM roms.
 - if you need custom instrument sets, you need my audiobank ripper script (https://github.com/isghj5/mm_audiobank_ripper)
+
+To create a testing rom, which allows you to inject your music into a rom with seq64 that you can listen directly, you need to decompress your regular MM U 1.0 rom. The only program I know of that correctly decompresses MM and not just OOT is nDEC, which is command line only, you need to run it as a command in a terminal with "./ndec.exe path to/your mm rom.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with ndec.
+
+nDEC: https://mega.nz/file/2CxVmJSJ
 
 # Step 1: Converting/Creating MIDI
 
