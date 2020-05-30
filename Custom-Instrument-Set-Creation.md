@@ -18,6 +18,10 @@ Updated RomDesc: https://mega.nz/file/3K5mmara
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
+To make a test rom, you need to decompress your regular majora rom (Seq64 doesn't come with a yaz0 decoder) to make a decompressed rom from your current rom download nDEC below. nDEC is a command line program, you need to run it as a command in a terminal with "./ndec.exe *path to/your mm rom*.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with ndec.
+
+nDEC: https://mega.nz/file/2CxVmJSJ
+
 Assuming you have already made sure your song needs a custom instrument set and cannot use a vanilla set, The basic workflow for creating a song that requires custom instrument sets:
 1) Gather a list of instruments your song requires
 2) Look for a vanilla instrument set that is empty enough to add some instruments to meet your requirements
