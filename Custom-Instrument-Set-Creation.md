@@ -57,7 +57,7 @@ Percussion Sets (drum kit):
   0c Zora Hall kit  
   0d ...  
   0e Gong and Chimes   
-  0f not empty  
+  0f Orchestra    
   10 ...  
   11 Orchestra  
   12 ...  
@@ -118,7 +118,6 @@ Logically what follows from the above is that I never use 28, which is the only 
 Weird percussion set banks: (useless/rare perc kits, for music that doesn't need one)  
 06: 3 slots + string + harp + pizz + glock  
 09: 7 slots + string + pizz + glock + harp   
-0F: 8 slots + string + harp + trumpet + trombone  
 0C: 9 slots + guitar + accordion + bass + t2  
 0E: 9 slots + string + flute + dulcimer  
 0A: 10 slots + accordion + glock + flute  
@@ -138,6 +137,7 @@ Orchestra Kit:
 23: 1 slot (lets not)  
 25: 2 slots + flute + guitar + accordion + string + fchoir + harp  
 11: 2 slots + string + guitar + piano + t2 + accordion  
+0F: 8 slots + string + harp + trumpet + trombone   
 18: 14 slots  
 
 Tambourine and drum sets:  
