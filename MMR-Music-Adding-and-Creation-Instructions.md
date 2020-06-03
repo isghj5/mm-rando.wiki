@@ -1,6 +1,6 @@
 MMR Sequence Music Creation Instructions  
 
-Isghj - 2020-05-27  
+Isghj - 2020-06-02  
 
 Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your Resources/music folder and MMR will automatically find and use them. You do **NOT** need to unpack mmrs files, treat them as a regular file and leave them intact.  
 
@@ -245,6 +245,8 @@ If the instruments change after the first or second loop, you forgot to set the 
 If the instruments die off slowly as the song continues, make sure your loop is not in the middle of a note. If your loop cuts through the middle of a note it can cause some weird instrument behavior once it gets imported into seq64.
 
 If some notes from certain channels are missing, and those channels are using more than 4 notes at the same time, that's because there is a 4 note max limit per channel, if you still have channels available you can move some notes to a new channel to work around this.
+
+If notes sometimes start playing way too early, like the loop is triggered early, it might be because there is a very small 1/96 size note that seq64 doesn't know how to handle, search for those, sometimes seq64 will complain that there are too many notes on a channel, because it adds one that you couldn't see.
 
 # Step 4/5: Saving and file packing
 
