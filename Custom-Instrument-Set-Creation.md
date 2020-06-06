@@ -93,25 +93,6 @@ For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
 
 Drum kit alt is almost identical to Tijo's drums except the bass drum is accoustic
 
-Also each instrument set can use a static list of wave forms (chiptune, nes/gameboy style music)
-
-  80: Saw wave (low to high)   
-  81: Triangle wave   
-  82: Sin wave   
-  83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat) 
-  84: buzz (no wave, random?)  
-  85: buzz (no wave, random?)  
-  86: Pulse wave - low duty (~1/7 ?)  
-  87: Pulse wave - medium duty (~2/7 ?)  
-  88: buzz (no wave, random?)  
-  89: buzz (~ 60% duty)  
-  8A: buzz (~ 70% duty) ( might be a different sample but same duty as above)  
-  8B: Softer low to high saw? The low only goes to ~50% volume   
-  8C: Fluctuating mix of waves, cycles from saw to square to buzz   
-  8D: Buzz   
-  8E: Sharp Buzz   
-  8F: (Quiet) Step wave, all positive, with a down notch in the middle   
-
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
 Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.
