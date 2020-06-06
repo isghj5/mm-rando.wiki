@@ -91,7 +91,9 @@ For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
 * Shaker: D3 and C#3  
 * Bass Drum: C3 and South  
 
-Drum kit alt is almost identical to Tijo's drums except the bass drum is accoustic
+Drum kit alt is almost identical to Tijo's drums except the bass drum is acoustic.
+
+The wave instruments seem to be static across all instrument sets.
 
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
