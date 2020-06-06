@@ -1,6 +1,6 @@
 MMR Sequence Music Creation Instructions  
 
-Isghj - 2020-06-02  
+Isghj - 2020-06-06  
 
 Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your Resources/music folder and MMR will automatically find and use them. You do **NOT** need to unpack mmrs files, treat them as a regular file and leave them intact.  
 
@@ -92,6 +92,27 @@ For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
 * Bass Drum: C3 and South  
 
 Drum kit alt is almost identical to Tijo's drums except the bass drum is accoustic
+
+Also each instrument set can use a static list of wave forms (chiptune, nes/gameboy style music)
+
+  80: Saw wave (low to high)   
+  81: Triangle wave   
+  82: Sin wave   
+  83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat) 
+  84: buzz (no wave, random?)  
+  85: buzz (no wave, random?)  
+  86: Pulse wave - low duty (~1/7 ?)  
+  87: Pulse wave - medium duty (~2/7 ?)  
+  88: buzz (no wave, random?)  
+  89: buzz (~60% duty)  
+  8A: buzz (~70% duty) ( might be a different sample but same duty as above)  
+  8B: Softer low to high saw? The low only goes to ~50% volume   
+  8C: Fluctuating mix of waves, cycles from saw to square to buzz   
+  8D: Buzz   
+  8E: Sharp Buzz   
+  8F: (Quiet) Step wave, all positive, with a down notch in the middle   
+
+Weirdly I don't see an standard square wave...?
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
 
