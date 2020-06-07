@@ -98,7 +98,7 @@ Also each instrument set can use a static list of wave forms (chiptune, nes/game
   80: Saw wave (low to high)   
   81: Triangle wave   
   82: Sin wave   
-  83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat) 
+  83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat)   
   84: buzz (no wave, random?)  
   85: buzz (no wave, random?)  
   86: Pulse wave - low duty (~1/7 ?)  
@@ -111,6 +111,7 @@ Also each instrument set can use a static list of wave forms (chiptune, nes/game
   8D: Buzz   
   8E: Sharp Buzz   
   8F: (Quiet) Step wave, all positive, with a down notch in the middle   
+  B0: 5 spikes with ~20% duty cycle   
 
 Weirdly I don't see an standard square wave...?
 
