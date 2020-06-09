@@ -34,7 +34,7 @@ Assuming you have already made sure your song needs a custom instrument set and 
 
 ## Step 1: Gathering a list of instruments your song needs
 
-Your song should NEVER need more than 15 instruments because it can only have 15 channels and each channel can only have 1 instrument in MM (I know SNES and Genesis used to swap instruments in a channel mid-song but MM doesn't seem to have this)
+Your song should NEVER need more than 15 instruments because it can only have 15 channels and each channel can only have 1 instrument in MM (I know SNES and Genesis used to swap instruments in a channel mid-song but this is much harder to do in MM, and so far every song I've found that needs that much instrument variety is too big to fit anyway)
 
 
 ## Step 2: Looking for a good candidate replacement set
