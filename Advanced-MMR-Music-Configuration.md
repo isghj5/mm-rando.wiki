@@ -1,6 +1,6 @@
 Majora's Mask Randomizer's randomized music is fairly configurable, it just doesn't have a good user interface.
 
-Adding and removing available music from the pool of songs is as simple as dropping, or deleting, new music into MMR/Resources/music folder.  
+Adding and removing available music from the pool of songs is as simple as dropping, or deleting, new music into MMR/Resources/music folder. **You do NOT need to modify your SEQS.txt for new music**; MMRS/ZSEQ music you want to add, those files are automatically detected outside of SEQS.txt.  
 
 As of 1.11.0.7 there are more available options, however. MMR will read a custom SEQS.txt file from the Resources/music folder and use that instead of the internal version if it finds it when you randomize a seed.  
 
