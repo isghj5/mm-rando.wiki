@@ -6,7 +6,7 @@ As of 1.11.0.7 there are more available options, however. MMR will read a custom
 
 The SEQS.txt file contains metadata for every song slot the rando modifies, and contains metadata for songs that come with the randomizer. This data is in text format, one piece of data per line, 3-5 lines of text per song/songslot.
 
-link to the latest SEQS.txt file, download this to start: https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/Resources/SEQS.txt
+link to the latest SEQS.txt file, download this to start: https://raw.githubusercontent.com/ZoeyZolotova/mm-rando/dev/MMR.Randomizer/Resources/SEQS.txt (if it shows you the file instead of downloading it, right click the page and "save page as")
 
 [[images/seqs_data_entry.jpg]]
 
