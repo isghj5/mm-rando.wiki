@@ -1,4 +1,4 @@
-You can identify what instruments exist in which bank by using DeathBasket's audiobank reference found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
+Thanks to DeathBasket's audiobank reference for laying the groundwork for us, found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
 
@@ -260,22 +260,501 @@ Bank 0x02
   13 is thunder    
   14 is another thunder sample   
   
-Bank 0x26   
- 00 Bent Drum  
- 01 Slap and Conga  
- 02 Cuica  
- 03 Kalimba  
- 04 Kalimba  
+Bank 0x03 (General Orchestral / Termina Field)    
+0 Piccolo    
+1 Oboe    
+2 Clarinet    
+3 Bassoon    
+4 French Horn    
+5 Trumpet    
+6 Trombone    
+7 Tuba    
+8 Glockenspiel    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
+d Piano    
+e Harp    
+f Marimba/Xylophone    
+    
+Bank 0x04 (Lost Woods music)    
+0 Dulcimer/Koto    
+1 Ocarina    
+2 Bassoon    
+3 Oboe    
+4     
+5     
+6     
+7     
+8     
+9     
+a     
+b     
+c Pizzicato    
+     
+Bank 0x05 (Minigame music)    
+0 Harmonica    
+1 Guitar (Nylon)    
+2 Guitar (Nylon)    
+3 Ocarina    
+4 Glockenspiel    
+5 Accordion    
+6 Accordion    
+7 Tuba    
+    
+Bank 0x06 (Fiary Fountain)    
+0 Harp    
+1 Harp    
+2 Harp    
+3 Harp    
+4 Strings Ensemble    
+5 Ocarina    
+6 Male Choir    
+7 Male Choir    
+8 Glockenspiel    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
 
-bank 27 exploration (GuruGuru's theme)
-  00   
-  01 is Ethnic drums  
-  02 is Bagpipes
-  03   
-  04 Sleighbells  
-  05 Bent drum  
-  06 Accordion  
-  07 Sitar  
+    
+Bank 0x07 (Romani Ranch)    
+0 Romani/Lulu Voice    
+1 Romani/Lulu Voice    
+2 e guitar    
+3 Glass Hum    
+4 Glass Hum    
+5     
+6     
+7     
+8     
+9     
+a     
+b Strings Ensemble    
+c Strings Ensemble    
+d Fiddle    
+e Fiddle    
+f Cathedral Bell (non-looping)    
+    
+Bank 0x08 (Horse race)    
+0 Banjo    
+1 Banjo    
+2     
+3     
+4     
+5 Bass    
+6 Harmonica    
+7 Guitar (Nylon)    
+8     
+9     
+a     
+b     
+c     
+d Fiddle    
+e Fiddle    
+    
+Bank 0x09 (Breman Mask)    
+0 Harp    
+1 Harp    
+2     
+3     
+4 Strings Ensemble    
+5 Ocarina    
+6     
+7     
+8 Glockenspiel    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
+    
+Bank 0x0A (Minigame Shop Ambience)    
+0 Piccolo/Flute    
+1 Clarinet    
+2 Clarinet    
+3 Accordion    
+4 Glockenspiel    
+
+    
+Bank 0x0B (Zora's Domain)    
+0 Steel drum    
+1 pad (glass)    
+2 Guitar (Nylon)    
+
+    
+Bank 0x0C (Shop music)    
+0 Guitar (Nylon)    
+1 Accordion    
+2 Bass    
+3 Trombone    
+4 Trumpet    
+5     
+6     
+7     
+8     
+9     
+a Cowbell    
+
+    
+Bank 0x0D (Curiosity Shop)    
+0 Dulcimer/Koto    
+1 Ethnic Drum    
+2     
+3 Bent Drum    
+4 Chimes/Gong    
+    
+Bank 0x0E (Kotake/Koume)    
+0 Dulcimer/Koto    
+1 drum    
+2     
+3     
+4     
+5 Piccolo/Flute    
+6     
+7 Piccolo/Flute    
+8     
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+    
+Bank 0x0F (Fanfares)    
+0     
+1     
+2     
+3     
+4     
+5 Trumpet    
+6 Trombone    
+7 Tuba    
+8 Glockenspiel    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c     
+d     
+e Harp    
+f     
+    
+Bank 0x10 (Would you like to hear that again?)    
+0     
+1 Oboe    
+2     
+3 Bassoon    
+4     
+5     
+6     
+7     
+8     
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
+d     
+e Harp    
+f     
+    
+Bank 0x11 (Majora Mask theme)    
+0 gong    
+1 Bagpipes    
+2     
+3 Guitar (Nylon) (high)    
+4 Accordion    
+5 Trumpet    
+6 Trombone    
+7 Tuba    
+8     
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Marimba/Xylophone    
+d Synth Strings    
+e Harp    
+f Piano    
+    
+Bank 0x12 (Giants theme)    
+0 Ocarina    
+1 Trombone    
+2 Guitar (Nylon)    
+3 Drum    
+4 Strings Ensemble    
+5 Strings Ensemble    
+6 Pizzicato    
+7 Harp    
+8 Baby Goron Singing Voice    
+9     
+a Male Choir    
+b Female Choir    
+c Giant Voice    
+
+    
+Bank 0x13 (Zora's music)    
+0 Bass    
+1 Saxophone    
+2 Plucked Bass    
+3 Guitar (Nylon)    
+4 e guitar    
+5 Bent Drum    
+6 Piano    
+7 Guitar (Nylon)    
+8     
+9     
+a Cowbell/Tin Drum    
+b Piano    
+c Piano    
+d Romani/Lulu Voice    
+e Romani/Lulu Voice    
+    
+Bank 0x14 (Woodfall Temple)    
+0 Two similar drums, Wood     
+1 drum    
+2 drum    
+3 Forest Tamborine/ Echo Brush    
+4 Awk Bird (Monster noise)    
+5 Ethnic Singer    
+    
+Bank 0x15 (Snowhead Temple)    
+0 Fantasia    
+1     
+2 Wind    
+3 e guitar    
+4 Deep Wind    
+5     
+6 Tang/Metal Cave Sfx     
+7 e guitar    
+8 e guitar    
+9     
+a Sureal Pad ( Metal Drum in an echo chamber )     
+b Plucked E Bass    
+c Female Choir    
+    
+Bank 0x16 (Aliens)    
+0 Wind    
+1 Metal Hit (Bell/Gong)    
+2 Cowbell    
+3 Chink (Synthy sfx)    
+4 Electric Organ    
+5 Electric Organ    
+6 Industrial Pad    
+7 Synth Bass (Aliens Lead bizare instrument)    
+    
+Bank 0x17 (Astral Obvservatory/Final Hours)    
+0 Synth Strings    
+1 Synth Strings     
+2 Iceland    
+3 Harpsichord    
+4 Tang/Metal hit    
+5 Strings Ensemble    
+6 Fantasia    
+7 Fem Choir    
+8     
+9     
+a     
+b     
+c Piano    
+d Piano    
+    
+Bank 0x18 (Sword School)    
+0     
+1     
+2     
+3     
+4     
+5     
+6     
+7     
+8     
+9     
+a Sleighbells     
+    
+Bank 0x19 (Clocktown/Stonetower)    
+0 Dulcimer/Koto    
+1 Ocarina    
+2 Bagpipes    
+3 Oboe    
+4 Fiddle    
+5 Harmonica    
+6 Piccolo/Flute    
+7     
+8 Guitar (Nylon)    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Fem Choir    
+d Male Choir    
+e Elves    
+f Wind    
+    
+Bank 0x1a (Cave)    
+0 Deep Wind    
+1 Surreal Pad (Metal drum in echo chamber)    
+2 Tang    
+3 Cave Pad    
+    
+Bank 0x1B (Mask Salesman theme)    
+0 Sleighbells    
+1 Bagpipes    
+2 Cowbell    
+3 Banjo     
+    
+Bank 0x1C (Southern Swamp)    
+0 Dulcimer/Koto    
+1     
+2 Bagpipes    
+3 Oboe    
+4     
+5     
+6 Piccolo/Flute    
+7 French Horn    
+8     
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+    
+Bank 0x1D (Great Bay Coast)    
+0 e guitar (high)    
+1     
+2     
+3 Steel drum    
+4 Bass    
+5 Sitar    
+6     
+7     
+8     
+9     
+a Strings Ensemble    
+    
+Bank 0x1E (Ikana Canyon)    
+0 Deep Wind    
+1 Piano    
+2 Cave Pad    
+3 Synth Strings    
+4 Electric Organ    
+5 Male Choir    
+6 Piccolo/Flute    
+7 Romani/Lulu Voice    
+8 Romani/Lulu Voice    
+
+Bank 0x1F (Dancing Practice)    
+0     
+1 drum    
+2 Bagpipes    
+3     
+4 bell    
+5 drum    
+6 Accordion    
+7 Sitar    
+    
+Bank 0x20 (Milk Bar)    
+0 Bass (Rough)    
+1 Saxophone    
+2     
+3 Guitar (Nylon)    
+4 e guitar    
+5     
+6     
+7     
+8 pad (glass)    
+9     
+a     
+b     
+c Harpsichord    
+d     
+e Glockenspiel    
+f Tamborine Kit (tamb/snare/drum)    
+    
+Bank 0x21 (Ikana castle)    
+0 Piccolo/Flute    
+1 Oboe    
+2 Fem Choir    
+3 Bagpipes    
+4 French Horn    
+5 Trumpet    
+6 Trombone    
+7 Tuba    
+8 Glockenspiel    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
+d Giant Voice    
+e Harp    
+f Male Choir    
+    
+Bank 0x22 (Kamaro's Mask)    
+0 Piccolo/Flute    
+(yes it is that empty)
+    
+Bank 0x23 (Intro music)    
+0 Piccolo/Flute    
+1 Oboe    
+2 Clarinet    
+3 Bagpipes    
+4 French Horn    
+5 Trumpet    
+6 Trombone    
+7 Tuba    
+8     
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Pizzicato    
+d Bagpipes    
+e Harp    
+f Gong kit (ding/gong/gong)    
+    
+Bank 0x24 (Credit's bank 1)    
+0 Piccolo/Flute    
+1 Bass    
+2 Saxophone    
+3 Guitar (Nylon) (low tuning)    
+4 Tamborine Kit (tamb/snare/drum)    
+5 Trumpet    
+6 Piano    
+7 Accordion    
+8 Fiddle    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c     
+d Romani/Lulu Voice    
+e Romani/Lulu Voice    
+f     
+    
+Bank 0x25 (Credits bank 2)    
+0 Piccolo/Flute    
+1 Oboe    
+2 French Horn    
+3 Guitar (Nylon) (low tuning)    
+4 Tamborine Kit (tamb/snare/drum)    
+5 Trumpet    
+6 Piano    
+7 Accordion    
+8 Fiddle    
+9     
+a Strings Ensemble    
+b Strings Ensemble    
+c Fem Choir    
+d     
+e Harp    
+f     
+
+Bank 0x26 (Goron city/race)   
+ 0 Bent Drum  
+ 1 Slap and Conga  
+ 2 Cuica  
+ 3 Kalimba  
+ 4 Kalimba  
+
+Bank 27 (GuruGuru's theme)
+  0   
+  1 is Ethnic drums  
+  2 is Bagpipes
+  3   
+  4 Sleighbells  
+  5 Bent drum  
+  6 Accordion  
+  7 Sitar  
 
 Bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
 
