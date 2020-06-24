@@ -61,15 +61,15 @@ Bank 0x00  (mostly sound effects, some have multiple instrument samples at diffe
   40 is maybe some sort of fairy flying sound effect?  
   41 dawn of the first day stomp sfx  
   42 some sort of creeping hinge sound? maybe clock tower door? two of them  
-  44 glass hum, (D7 sounds like the first note of cave exit)
-  45 is great fairy smaller circling inside of the fairy fountain
+  44 glass hum, (D7 sounds like the first note of cave exit)  
+  45 is great fairy smaller circling inside of the fairy fountain  
   46 is electric sound effect, and pot smash  
   47 is water droplet, used for water temple boss, maybe under clocktown  
   48 is under water water temple boss camera sound effect  
   49 is fire in fireplace, and high end is cow moo  
   4a high is thunder and lightning, low end is balloon being inflated  
-  4b is another door mechanical mechanism  
-  4c Gate closing 
+  4b is another door mechanical mechanism   
+  4c Gate closing   
   4D is background supressive ambience, high is motor    
   4e is cape or flag fluttering, two samples  
   4f low: arguing, I think its mayor meeting, high: ice shatter  
@@ -103,14 +103,14 @@ Bank 0x00  (mostly sound effects, some have multiple instrument samples at diffe
   6d 3 dog sfx  
   6f skid sound effect? sounds like multiuse  
   70 egg crack, oot mini spiders  
-  71 is small drum used by elder goron  
-  72 Giant singing
-  73 Piano (without lowest sample)
-  74 Bass
-  75 Asian gong  
-  76 Creaking metal leaver in great bay temple  
-  77 Flute
-  78 Ikana king Egos (Woah!) elegy teach  
+  71 is small drum used by elder goron   
+  72 Giant singing  
+  73 Piano (without lowest sample)  
+  74 Bass  
+  75 Asian gong   
+  76 Creaking metal leaver in great bay temple   
+  77 Flute   
+  78 Ikana king Egos (Woah!) elegy teach   
   79 Spider crawling around   
 
 Bank 0x01 (Actor sfx)   
@@ -232,11 +232,11 @@ Bank 0x01 (Actor sfx)
   72 Majora whip sfx  
   73 baby goron wail  
   74 Almost sounds like an organ?  
-  75 Glass break-y like sfx 
-  76 Some kind of drum?
+  75 Glass break-y like sfx   
+  76 Some kind of drum?  
   77 Two Eeno sfx  
-  78 Adult link screaming  
-  79 Frog calling for turtle friend  
+  78 Adult link screaming   
+  79 Frog calling for turtle friend   
   7A Frog takes damage  
   7B Frog climbing the walls  
   7C Slime turned to ice shatters (GBT BK fight)  
