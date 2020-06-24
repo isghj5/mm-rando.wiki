@@ -12,6 +12,116 @@ There are some issues with this list, some instruments are not labeled correctly
 
 This old list is missing a few banks that contain instrument we can use in custom instrument sets:
 
+Bank 00 exploration  
+> 00 dusty footsteps high: taps  
+  01 sandy footsteps  
+  02 road footsteps  
+  05 dirty footsteps.. 2?  
+  07 unknown basey footsteps  
+  08 Unknown synth instrument, not sure if actually used  
+  09 splash? high:scratch  
+> 0b soft dull drum, might be the kick actually high: arrow into soft wood   
+  0c splash or spray   
+  0f high: geurdo wind low: cracking egg, or scratchy insect  
+  10: ? spray?  
+  13: big splash  
+  14: high swim sfx  
+  15 high is race start gun, low weird drum  
+  16 is woody kind of percussion  
+  18 low is fairy flying sfx  
+     high is tatl teaching you bell  
+  19 two different stepping sfx?  
+  1a two different sword clang  
+  1b is DJ record stratch (or sounds like it) no its the boomerang I think  
+  1c is locking mechanism, clicking  
+  1d is sword unshieth, or sword sharpening  
+  1e is boomerang  
+  20 is metal clang industrial, like sword on metal pipe  
+  21 high is empty bow twang, low is draw string, very low sounds like creaking wood ship  
+  22 high is bird cry? mid is chain being drawn  
+> 23 low bombchu fuse, high is bombchu running  
+  24 bank stamp  
+  26 is hammer on wood building festival stuff  
+  27 is something flying through the air, or a likelike   
+  28 is crunchy metal on rock  
+> 29 is whip sound effect, high is twiangy flutey string?  
+  2a is robotic buzzing, insect like?  
+  2b high is clock tick during double time, low is another footstep?  
+  2c is lens of truth, high is another fling/flying sfx  
+  2d is two different doors  
+> 2e is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
+  2f is explosion  
+  30 is horse gallop  
+  32 low is neigh, high is horse hrumph  
+  33 water flowing, trickle stream, high is waterfall  
+> 34 is really echo percussion flute synth (boop! or "woop")  
+  35 sounds like some kind of flute is this just 34 with reverb?  
+  36 is castle gate lowering/raising, and metal door  
+  37 rock rolling in the mude  
+  38 is lava bubbling, high is soup cooking  
+  39 is chain gate mechanism  
+  3a is chicken  
+  3b gate thunk closed  
+  3c some kind of low-basey wind? maybe this is deep cave?  
+  3d is crowing chicken, used for morning, high is wolf howling  
+  3e is splash  
+  3f is the pictures falling in spider house, high is sticks being slapped with something  
+  40 is maybe some sort of fairy flying sound effect?  
+  41 dawn of the first day stomp sfx  
+  42 some sort of creeping hinge sound? maybe clock tower door? two of them  
+> 44 glass hum, probably used for heart container after boss  
+  45 i great fairy piece  
+> 46 is electric sound effect, and pot smash  
+  47 is water droplet, used for water temple boss, maybe under clocktown  
+  48 is under water water temple boss camera sound effect  
+> 49 is fire in fireplace, and high end is cow moo  
+  4a high is thunder and lightning, low end is balloon being inflated  
+  4b is another door mechanical mechanism  
+  4c is gate closing  
+> 4D is background supressive ambience, high is motor    
+  4e is cape or flag fluttering, two samples  
+  4f is arguing, I think its mayor meeting, high is ice shatter  
+  50 is some sort of tearing stratching sound  
+  51 is dodongo fire groan, high end is dog wuf  
+> 52 is some sort of flute/theramin thing, very cool if we can use it  
+    more whistly though, bird ambience?  
+  53 accordion  
+> 54 boop percussion thing, like a soft piano  
+  55 is malon I think  
+> 56 is tatl chime she uses to teach you oath to order  
+  57 is DONG used to tell you fucked up the song input, high end is something else though  
+  58 is some bird, owlish?  higher pitch is traffic whistle-like  
+  59 is harp or something close  
+  5a is camera re-align sound effect, high is the camera lock on sfx  
+  5c drum  
+  5e deku trumpets  
+> 5f is frog croak  
+  61 is beaver talking, high end is a bird  
+  62 is grandmother clock chime  
+> 63 wave crashing on the seashore  
+> 64 cathedral bell  
+> 65 eagle/seagull  
+> 66 orchestra timpani  
+> 67 glass break  
+  68 is snow footstep crunch  
+> 69 arwing easter egg beam pew  
+  6a bubble pop high is swallowing?  
+> 6b is monkey bep, high is monkey scream  
+  6c high is... fart?   
+  6d 3 dog sfx  
+  6f skid sound effect? sounds like multiuse  
+  70 egg crack, oot mini spiders  
+  71 is small drum used by elder goron  
+  72 is giants  
+  73 is piano  
+  74 is bass  
+  75 is asian gong  
+  76 creaking metal leaver in great bay temple  
+  77 flute or ocarina, but it sounds softer? is that my imagination? almost panflutish  
+    I think it is the flute sample, but with no reverb at all  
+> 78 ikana king woah!  
+  79 its spider crawling around   
+
 bank 02 exploration  
 *  01-0e are birds  
 *  0f is some kind of whitenoise, water fall?  
