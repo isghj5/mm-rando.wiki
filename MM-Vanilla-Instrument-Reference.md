@@ -6,6 +6,8 @@ There are some issues with this list, some instruments are not labeled correctly
 
 0x20 Bass is not the same as 0x13 or 0x24 bass, I don't know if its a different sample or a different envelope, but its different.
 
+17:06 is sometimes called "Fantasia" in some sound fonts, but the other bell pad in that instrument sounds completely different, 
+
 ### Extra instrument sets
 
 This old list is missing a few banks that contain instrument we can use in custom instrument sets:
