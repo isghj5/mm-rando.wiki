@@ -746,7 +746,7 @@ Bank 0x26 (Goron city/race)
  3 Kalimba  
  4 Kalimba  
 
-Bank 27 (GuruGuru's theme)
+Bank 27 (GuruGuru's theme)   
   0   
   1 is Ethnic drums  
   2 is Bagpipes
