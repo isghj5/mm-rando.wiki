@@ -788,7 +788,7 @@ Percussion Sets :
   22: ...  
   23: Orchestra  
   24: Drum kit alt   
-  25: Orchestra
+  25: Orchestra   
   26: ...  
   27: ...  
   28: ...  
@@ -826,23 +826,23 @@ For Chimes/Gong there are only those two instruments, separated at F4/G4 (0x0E)
 
 The wave instruments seem to be static across all instrument sets:
 
-80: Saw wave (low to high)
-81: Triangle wave
-82: Sin wave
-83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat)
-84: buzz (no wave, random?)
-85: buzz (no wave, random?)
-86: Pulse wave - low duty pulse (~1/7 ?)
-87: Rectangle wave - medium duty pulse (~2/7 ?)
-88: buzz (no wave, random?)
-89: buzz (~60% duty)
-8A: buzz (~70% duty) ( might be a different sample but same duty as above)
-8B: Softer low to high saw? The low only goes to ~50% volume
-8C: Fluctuating mix of waves, cycles from saw to square to buzz
-8D: Buzz
-8E: Sharp Buzz
-8F: (Quiet) Step wave, all positive, with a down notch in the middle
-B0: 5 spikes with ~20% duty cycle
+80: Saw wave (low to high)   
+81: Triangle wave   
+82: Sin wave   
+83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat)   
+84: buzz (no wave, random?)   
+85: buzz (no wave, random?)   
+86: Pulse wave - low duty pulse (~1/7 ?)   
+87: Rectangle wave - medium duty pulse (~2/7 ?)   
+88: buzz (no wave, random?)   
+89: buzz (~60% duty)   
+8A: buzz (~70% duty) ( might be a different sample but same duty as above)   
+8B: Softer low to high saw? The low only goes to ~50% volume   
+8C: Fluctuating mix of waves, cycles from saw to square to buzz   
+8D: Buzz   
+8E: Sharp Buzz   
+8F: (Quiet) Step wave, all positive, with a down notch in the middle   
+B0: 5 spikes with ~20% duty cycle   
 
-Weirdly I don't see an standard square wave...?
+Weirdly I don't see an standard square wave...?   
 
