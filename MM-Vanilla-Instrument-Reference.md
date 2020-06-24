@@ -730,20 +730,20 @@ e Harp
 f     
 
 Bank 0x26 (Goron city/race)   
- 0 Bent Drum  
+ 0 Bent Drum   
  1 Slap and Conga  
- 2 Cuica  
- 3 Kalimba  
- 4 Kalimba  
+ 2 Cuica   
+ 3 Kalimba   
+ 4 Kalimba   
 
 Bank 27 (GuruGuru's theme)   
   0   
-  1 is Ethnic drums  
-  2 is Bagpipes
+  1 Ethnic drums  
+  2 Bagpipes  
   3   
-  4 Sleighbells  
-  5 Bent drum  
-  6 Accordion  
+  4 Sleighbells   
+  5 Bent drum   
+  6 Accordion   
   7 Sitar  
 
 Bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
