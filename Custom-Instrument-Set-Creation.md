@@ -43,55 +43,76 @@ You can identify what instruments exist in which bank by using DB's audiobank re
 
 Where the only issue is this page doesn't list the available percussion kit per bank. Through my own exploration I have concluded the following list.  
 
-Percussion Sets (drum kit):  
-  00: Odd collection of sfx between A1 -> C3  
-  03: Orchestra  
-  04: Tambourine kit  
-  05: Tambourine kit  
-  06: Harps kit <sound same as Minigame kit>  
+Percussion Sets :  
+  (I did not name these, these are names found already in popular soundfonts)   
+  00: Odd collection of sfx between A1 -> C3    
+  03: Orchestra kit   
+  04: Tambourine kit   
+  05: Tambourine kit   
+  06: Orchestra kit   
   07: ...  
   08: ...  
-  09: Breman Mask kit <small range>  
-  0A: Minigame kit  
-  0B: Zora Hall kit   
-  0C: Zora Hall kit  
+  09: Orchestra kit (shorter range?)   
+  0A: Orchestra kit   
+  0B: Conga kit   
+  0C: Conga kit   
   0D: ...  
-  0E: Gong and Chimes   
-  0F: Orchestra    
+  0E: Chimes/Gong
+  0F: Orchestra kit   
   10: ...  
-  11: Orchestra  
+  11: Orchestra kit    
   12: ...  
   13: Drum kit  
   14: ...  
   15: ...  
   16: ...  
   17: ...  
-  18: Orchestra   
+  18: Orchestra kit   
   19: Tambourine kit   
   1a: ...  
-  1b: Kabuki chimes and taps  
+  1b: Orchestra kit   
   1c: ...    
   1d: ...  
   1e: ...  
   1f: ...  
-  20: Drum kit alt (kick replacement)  
-  21: Orchestra  
+  20: Drum kit alt (kick replacement)   
+  21: Orchestra   
   22: ...  
   23: Orchestra  
   24: Drum kit alt (kick replacement)  
-  25: Orchestra alt (snare replaced with unknown) huh? only 4 rather than 64 inst?  
+  25: Orchestra alt (snare replaced with unknown) 
   26: ...  
   27: ...  
   28: ...  
 
-For Tijo's Drums (called "Drum kit" in some sound font) used in 0x13
+For Orchestral Kit (most common percussion kit used in the game, like 0x03):
+* G4 and higher is Timpani
+* G3+ is Crash
+* D3+ is Acoustic snare 
+* Bottom is a similar bass drum to Tijo's drum
+
+For Drum kit alt used in 0x13
 * Ride Cymbal: A#3 and North  
 * Hi Hat: G#3 and A3  
 * Snare: D#3 to G2  
 * Shaker: D3 and C#3  
-* Bass Drum: C3 and South  
+* Acoustic Bass Drum: C3 and South  
 
-Drum kit alt is almost identical to Tijo's drums except the bass drum is acoustic.
+Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (0x13).
+
+For Conga kit (used in Zora Hall 0x0B):
+* A6 and north is a fast shaker
+* D5+ is slap
+* G3+ is a hollow sort of drum (softer)
+* Bottom is a deep and rough drum
+
+For Tambourine kit (used in clocktown 0x19):
+* The top two are hard to separate, the very top is a sort of tap, E3 is a edge on Tambourine hit
+* D4 and above is Tambourine 
+* C4/C#4 are Snare
+* Bottom is an unknown drum, starting drum of CTD1 theme
+
+For Chimes/Gong there are only those two instruments, separated at F4/G4 (0x0E)
 
 The wave instruments seem to be static across all instrument sets.
 
@@ -118,20 +139,9 @@ Logically what follows from the above is that I never use 28, which is the only 
 ### Stuff-able banks sorted by percussion and slot
 
 Weird percussion set banks: (useless/rare perc kits, for music that doesn't need one)  
-06: 3 slots + string + harp + pizz + glock  
-09: 7 slots + string + pizz + glock + harp   
 0C: 9 slots + guitar + accordion + bass + t2  
 0E: 9 slots + string + flute + dulcimer  
-0A: 10 slots + accordion + glock + flute  
-1B: 11 slots  
 0B: 12 slots + guitar   
-
-Drum kit with "kick drum":  
-24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
-20: 7 slots + bass + guitar + glock    
-
-Drum kit with "bass drum":  
-13: 2 slots + bass + guitar    
 
 Orchestra Kit:  
 03: FULL  
@@ -139,8 +149,19 @@ Orchestra Kit:
 23: 1 slot (lets not)  
 25: 2 slots + flute + guitar + accordion + string + fchoir + harp  
 11: 2 slots + string + guitar + piano + t2 + accordion  
+06: 3 slots + string + harp + pizz + glock  
+09: 7 slots + string + pizz + glock + harp   
 0F: 8 slots + string + harp + trumpet + trombone   
+1B: 11 slots  
+0A: 10 slots + accordion + glock + flute  
 18: 14 slots  
+
+Drum kit with "kick drum":  
+24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
+20: 7 slots + bass + guitar + glock    
+
+Drum kit with "bass drum":  
+13: 2 slots + bass + guitar    
 
 Tambourine and drum sets:  
 19: 1 slots (just no, don't bother)   
