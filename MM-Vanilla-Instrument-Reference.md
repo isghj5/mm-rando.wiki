@@ -13,14 +13,14 @@ There are some issues with this list, some instruments are not labeled correctly
 This old list is missing a few banks that contain instrument we can use in custom instrument sets:
 
 Bank 00 exploration  
-> 00 dusty footsteps high: taps  
+  00 dusty footsteps high: taps  
   01 sandy footsteps  
   02 road footsteps  
   05 dirty footsteps.. 2?  
   07 unknown basey footsteps  
   08 Unknown synth instrument, not sure if actually used  
   09 splash? high:scratch  
-> 0b soft dull drum, might be the kick actually high: arrow into soft wood   
+  0b soft dull drum, might be the kick actually high: arrow into soft wood   
   0c splash or spray   
   0f high: geurdo wind low: cracking egg, or scratchy insect  
   10: ? spray?  
@@ -39,22 +39,22 @@ Bank 00 exploration
   20 is metal clang industrial, like sword on metal pipe  
   21 high is empty bow twang, low is draw string, very low sounds like creaking wood ship  
   22 high is bird cry? mid is chain being drawn  
-> 23 low bombchu fuse, high is bombchu running  
+  23 low bombchu fuse, high is bombchu running  
   24 bank stamp  
   26 is hammer on wood building festival stuff  
   27 is something flying through the air, or a likelike   
   28 is crunchy metal on rock  
-> 29 is whip sound effect, high is twiangy flutey string?  
+  29 is whip sound effect, high is twiangy flutey string?  
   2a is robotic buzzing, insect like?  
   2b high is clock tick during double time, low is another footstep?  
   2c is lens of truth, high is another fling/flying sfx  
   2d is two different doors  
-> 2e is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
+  2e is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
   2f is explosion  
   30 is horse gallop  
   32 low is neigh, high is horse hrumph  
   33 water flowing, trickle stream, high is waterfall  
-> 34 is really echo percussion flute synth (boop! or "woop")  
+  34 is really echo percussion flute synth (boop! or "woop")  
   35 sounds like some kind of flute is this just 34 with reverb?  
   36 is castle gate lowering/raising, and metal door  
   37 rock rolling in the mude  
@@ -69,44 +69,43 @@ Bank 00 exploration
   40 is maybe some sort of fairy flying sound effect?  
   41 dawn of the first day stomp sfx  
   42 some sort of creeping hinge sound? maybe clock tower door? two of them  
-> 44 glass hum, probably used for heart container after boss  
+  44 glass hum, probably used for heart container after boss  
   45 i great fairy piece  
-> 46 is electric sound effect, and pot smash  
+  46 is electric sound effect, and pot smash  
   47 is water droplet, used for water temple boss, maybe under clocktown  
   48 is under water water temple boss camera sound effect  
-> 49 is fire in fireplace, and high end is cow moo  
+  49 is fire in fireplace, and high end is cow moo  
   4a high is thunder and lightning, low end is balloon being inflated  
   4b is another door mechanical mechanism  
   4c is gate closing  
-> 4D is background supressive ambience, high is motor    
+  4D is background supressive ambience, high is motor    
   4e is cape or flag fluttering, two samples  
   4f is arguing, I think its mayor meeting, high is ice shatter  
   50 is some sort of tearing stratching sound  
   51 is dodongo fire groan, high end is dog wuf  
-> 52 is some sort of flute/theramin thing, very cool if we can use it  
-    more whistly though, bird ambience?  
+  52 is some sort of flutey thing, very cool if we can use it more whistly though, bird ambience?   
   53 accordion  
-> 54 boop percussion thing, like a soft piano  
+  54 boop percussion thing, like a soft piano  
   55 is malon I think  
-> 56 is tatl chime she uses to teach you oath to order  
+  56 is tatl chime she uses to teach you oath to order  
   57 is DONG used to tell you fucked up the song input, high end is something else though  
   58 is some bird, owlish?  higher pitch is traffic whistle-like  
   59 is harp or something close  
   5a is camera re-align sound effect, high is the camera lock on sfx  
   5c drum  
   5e deku trumpets  
-> 5f is frog croak  
+  5f is frog croak  
   61 is beaver talking, high end is a bird  
   62 is grandmother clock chime  
-> 63 wave crashing on the seashore  
-> 64 cathedral bell  
-> 65 eagle/seagull  
-> 66 orchestra timpani  
-> 67 glass break  
+  63 wave crashing on the seashore  
+  64 cathedral bell  
+  65 eagle/seagull  
+  66 orchestra timpani  
+  67 glass break  
   68 is snow footstep crunch  
-> 69 arwing easter egg beam pew  
+  69 arwing easter egg beam pew  
   6a bubble pop high is swallowing?  
-> 6b is monkey bep, high is monkey scream  
+  6b is monkey bep, high is monkey scream  
   6c high is... fart?   
   6d 3 dog sfx  
   6f skid sound effect? sounds like multiuse  
@@ -119,7 +118,7 @@ Bank 00 exploration
   76 creaking metal leaver in great bay temple  
   77 flute or ocarina, but it sounds softer? is that my imagination? almost panflutish  
     I think it is the flute sample, but with no reverb at all  
-> 78 ikana king woah!  
+  78 ikana king woah!  
   79 its spider crawling around   
 
 bank 01 exploration
@@ -130,7 +129,7 @@ bank 01 exploration
   04 High: waves or running water, low: metal on metal ting, sword on metal?  
 ? 05 Unknown short sfx, crashish?  
   06 Long explosion, I think its woodfall surfacing, or turtle island  
-? 07 Unknown enemy cat/monster purring and screaming (the fuck is this)  
+ 07 Bombchu agressive sound (~C7) lower notes are purring
   08 Thud sfx  
 R 09 Dodongo breath   
   0A Monster roar, wasn't this a doom sfx?  
@@ -146,14 +145,14 @@ R 0C Spider Egg Hatch
   14 Short laugh, not poe not sure what enemy uses this  
   15 Dinofos sfx  
   16 Dying Deku sfx  
-> 17 Breaking glass sfx  
+  17 Breaking glass sfx  
   18 Swallow sfx  
   19 Deku Baba Beak snap  
   1A Wind/Low ambience  
 R 1B Crow/Eagle  
   1C Egos swing sfx  
-> 1D Skullkid exclamation (Captain! or death in OOT)  
-> 1E OOT Stalfos laughing  
+  1D Skullkid exclamation (Captain! or death in OOT)  
+  1E OOT Stalfos laughing  
   1F MM Garo springing from the ground, (low) OOT rotating blade spinning  
   20 Thunder  
   21 Lighting sfx  
@@ -162,11 +161,11 @@ R 1B Crow/Eagle
   24 Splash sfx  
   25 High: light splash, Low: Octos submerge underwater  
   26 Explosion  
-> 27 High: Goron falling asleep, Low: Pamelas father moaning  
+  27 High: Goron falling asleep, Low: Pamelas father moaning  
   28 Low: Garo leader lauging, High: Poe laughing  
   29 Gyorg swimming during his intro cutscene sfx  
   2A Poe death sfx  
-> 2B Low: Goron "Huh?" G4 High: Goron WhoaaaOO (B8)  
+  2B Low: Goron "Huh?" G4 High: Goron WhoaaaOO (B8)  
   2C High: Frog ribbit, Low: Night wolf Howl  
   2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)  
   2E ... empty?  
@@ -175,7 +174,7 @@ R 1B Crow/Eagle
   31 Thud sfx  
   32 Thud sfx (more crunchy)  
 ? 33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
-> 34 Cool synth star wars sound   
+  34 Cool synth star wars sound   
   35 Delayed distant explosion  
   36 Moon is speaking/moving  
   37 Twinmold is moving/taking damage  
@@ -197,11 +196,11 @@ R 1B Crow/Eagle
   47 Snap/slap  
   48 water/dirt running?  
   49 Death armos sfx?  
-> 4A synthy "Ahh!" sfx? maybe used in a puzzle?  
-> 4B Synthy pipe hit (??? I know Ive heard it but where)  
+  4A synthy "Ahh!" sfx? maybe used in a puzzle?  
+  4B Synthy pipe hit (??? I know Ive heard it but where)  
   4C Low ambient sfx  
   4D Sword unshieth (garo becomes hostile?)  
-> 4E Nijiron Grunt "Bjeh!"  
+  4E Nijiron Grunt "Bjeh!"  
 ? 4F Slurpy through a straw, bit flutey, sfx  
   50 Plumbing sfx, High end is popping, low end is gurgling  
   51 Frog with slimes sfx  
@@ -213,9 +212,9 @@ R 1B Crow/Eagle
   57 Crunchy thunk  
   58 Koume Hoi! (potion drinking and/or sending you on boat)  
   59 Koume drinks potion  
-> 5A Two sound effects, both very short, laughy or chuckle  
-> 5B Laughing, Wizrobe got a hit on link and is laughing  
-> 5C Snapper idle sfx "Gagrap!"  
+  5A Two sound effects, both very short, laughy or chuckle  
+  5B Laughing, Wizrobe got a hit on link and is laughing  
+  5C Snapper idle sfx "Gagrap!"  
   5D Snapper is on his back trying to get back on his feet "Mmmmmmm-Up!"  
 ? 5E Unknown, curves up sfx  
 ? 5F Unknown, sword swing sfx?  
@@ -224,15 +223,15 @@ R 1B Crow/Eagle
   62 Poe hovering in the air (sharp)  
   63 Gomess sfx (taunt)  
   64 Another bombchu?  
-> 65 Majora Incantation clucking  
-> 66 Majora Incantation clucking 2  
+  65 Majora Incantation clucking  
+  66 Majora Incantation clucking 2  
   66 Bird sfx (same as 02)  
   67 Bird sfx (same as 02)  
   68 Bird sfx (same as 02)  
   69 Bird sfx (same as 02)  
   6A BioBaba screach  
-> 6B Pad (used in blue warp I think)  
-  6C Timapi  
+  6B Pad (used in blue warp I think)  
+  6C Timpani  
   6D Majora whip sfx  
   6E Majora whip sfx  
   6F Majora whip sfx  
