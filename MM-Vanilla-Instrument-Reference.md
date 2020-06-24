@@ -77,30 +77,31 @@ Bank 00 exploration
   49 is fire in fireplace, and high end is cow moo  
   4a high is thunder and lightning, low end is balloon being inflated  
   4b is another door mechanical mechanism  
-  4c is gate closing  
+  4c Gate closing 
   4D is background supressive ambience, high is motor    
   4e is cape or flag fluttering, two samples  
-  4f is arguing, I think its mayor meeting, high is ice shatter  
+  4f low: arguing, I think its mayor meeting, high is ice shatter  
   50 is some sort of tearing stratching sound  
-  51 is dodongo fire groan, high end is dog wuf  
+  51 low: dodongo fire groan, high: dog wuf  
   52 is some sort of flutey thing, very cool if we can use it more whistly though, bird ambience?   
-  53 accordion  
+  53 Accordion
   54 boop percussion thing, like a soft piano  
-  55 is malon I think  
+  55 is Malon 
   56 is tatl chime she uses to teach you oath to order  
   57 is DONG used to tell you fucked up the song input, high end is something else though  
   58 is some bird, owlish?  higher pitch is traffic whistle-like  
-  59 is harp or something close  
-  5a is camera re-align sound effect, high is the camera lock on sfx  
-  5c drum  
-  5e deku trumpets  
-  5f is frog croak  
-  61 is beaver talking, high end is a bird  
+  59 Harp
+  5A is camera re-align sound effect, high is the camera lock on sfx  
+  5B ???
+  5C Drum  
+  5E Deku trumpets  
+  5F Frog croak  
+  61 low: Beaver talking, high: bird sfx   
   62 is grandmother clock chime  
   63 wave crashing on the seashore  
-  64 cathedral bell  
-  65 eagle/seagull  
-  66 orchestra timpani  
+  64 Cathedral bell  
+  65 Eagle/Seagull  
+  66 Orchestra timpani  
   67 glass break  
   68 is snow footstep crunch  
   69 arwing easter egg beam pew  
@@ -111,15 +112,14 @@ Bank 00 exploration
   6f skid sound effect? sounds like multiuse  
   70 egg crack, oot mini spiders  
   71 is small drum used by elder goron  
-  72 is giants  
-  73 is piano  
-  74 is bass  
-  75 is asian gong  
-  76 creaking metal leaver in great bay temple  
-  77 flute or ocarina, but it sounds softer? is that my imagination? almost panflutish  
-    I think it is the flute sample, but with no reverb at all  
-  78 ikana king woah!  
-  79 its spider crawling around   
+  72 Giant singing
+  73 Piano (without lowest sample)
+  74 Bass
+  75 Asian gong  
+  76 Creaking metal leaver in great bay temple  
+  77 Flute
+  78 Ikana king Egos (Woah!) elegy teach  
+  79 Spider crawling around   
 
 bank 01 exploration   
   00 tingle balloon   
@@ -127,17 +127,17 @@ bank 01 exploration
   02 (Loud)inflating or exploding sound  
   03 High: enemy getting hit, low: machine running, GBT sfx?  
   04 High: waves or running water, low: metal on metal ting, sword on metal?  
-? 05 Unknown short sfx, crashish?  
+  05 Unknown short sfx, crashish?  
   06 Long explosion, I think its woodfall surfacing, or turtle island  
- 07 Bombchu agressive sound (~C7) lower notes are purring
+  07 Bombchu agressive sound (~C7) lower notes are purring
   08 Thud sfx  
-R 09 Dodongo breath   
-  0A Monster roar, wasn't this a doom sfx?  
-R 0B Skulltulla/Gohma skitter sfx  
-R 0C Spider Egg Hatch  
+  09 Dodongo groan   
+  0A Monster roar, wasn't this a doom sfx?   
+  0B Skulltulla/Gohma skitter sfx  
+  0C Spider Egg Hatch  
   0D Rock explosion sfx  
   0E Creaking sfx or ribbit or cricket, not sure if used  
-? 0F Clickity sfx (monster/bug moving?)  
+  0F Clickity sfx (monster/bug moving?)  
   10 Chicken wing flapping sfx  
   11 Volvagia suffering after hammer hit sfx  
   12 Scratch or Electric sfx  
@@ -149,7 +149,7 @@ R 0C Spider Egg Hatch
   18 Swallow sfx  
   19 Deku Baba Beak snap  
   1A Wind/Low ambience  
-R 1B Crow/Eagle  
+  1B Crow/Eagle  
   1C Egos swing sfx  
   1D Skullkid exclamation (Captain! or death in OOT)  
   1E OOT Stalfos laughing  
@@ -169,11 +169,11 @@ R 1B Crow/Eagle
   2C High: Frog ribbit, Low: Night wolf Howl  
   2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)  
   2E ... empty?  
-? 2F Light brush sfx, Deku moving?  
+  2F Light brush sfx, Deku moving?  
   30 Wizrobe dies (C5)  
   31 Thud sfx  
   32 Thud sfx (more crunchy)  
-? 33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
+  33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
   34 Cool synth star wars sound   
   35 Delayed distant explosion  
   36 Moon is speaking/moving  
@@ -201,7 +201,7 @@ R 1B Crow/Eagle
   4C Low ambient sfx  
   4D Sword unshieth (garo becomes hostile?)  
   4E Nijiron Grunt "Bjeh!"  
-? 4F Slurpy through a straw, bit flutey, sfx  
+  4F Slurpy through a straw, bit flutey, sfx  
   50 Plumbing sfx, High end is popping, low end is gurgling  
   51 Frog with slimes sfx  
   52 Goron snoring sfx  
@@ -216,8 +216,8 @@ R 1B Crow/Eagle
   5B Laughing, Wizrobe got a hit on link and is laughing  
   5C Snapper idle sfx "Gagrap!"  
   5D Snapper is on his back trying to get back on his feet "Mmmmmmm-Up!"  
-? 5E Unknown, curves up sfx  
-? 5F Unknown, sword swing sfx?  
+  5E Unknown, curves up sfx  
+  5F Unknown, sword swing sfx?  
   60 Something being thrown or Gomess scyth  
   61 Whip  
   62 Poe hovering in the air (sharp)  
