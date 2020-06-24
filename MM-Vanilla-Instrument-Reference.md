@@ -4,7 +4,7 @@ Here you can see which vanilla songs use these banks: https://sites.google.com/s
 
 Here is the new updated list of all instruments available:
 
-Bank 0x00  
+Bank 0x00  (mostly sound effects, some have multiple instrument samples at different octaves)
   00 dusty footsteps high: taps  
   01 sandy footsteps  
   02 road footsteps  
@@ -46,23 +46,23 @@ Bank 0x00
   30 is horse gallop  
   32 low is neigh, high is horse hrumph  
   33 water flowing, trickle stream, high is waterfall  
-  34 is really echo percussion flute synth (boop! or "woop")  
+  34 is really echoey percussion flute synth (boop! or "woop")  
   35 sounds like some kind of flute is this just 34 with reverb?  
   36 is castle gate lowering/raising, and metal door  
-  37 rock rolling in the mude  
+  37 rock rolling in the mud  
   38 is lava bubbling, high is soup cooking  
   39 is chain gate mechanism  
-  3a is chicken  
+  3a is chicken (calm clucking)  
   3b gate thunk closed  
   3c some kind of low-basey wind? maybe this is deep cave?  
-  3d is crowing chicken, used for morning, high is wolf howling  
+  3d is crowing chicken, used for morning, high: wolf howling, for evening  
   3e is splash  
   3f is the pictures falling in spider house, high is sticks being slapped with something  
   40 is maybe some sort of fairy flying sound effect?  
   41 dawn of the first day stomp sfx  
   42 some sort of creeping hinge sound? maybe clock tower door? two of them  
-  44 glass hum, probably used for heart container after boss  
-  45 i great fairy piece  
+  44 glass hum, (D7 sounds like the first note of cave exit)
+  45 is great fairy smaller circling inside of the fairy fountain
   46 is electric sound effect, and pot smash  
   47 is water droplet, used for water temple boss, maybe under clocktown  
   48 is under water water temple boss camera sound effect  
@@ -72,20 +72,20 @@ Bank 0x00
   4c Gate closing 
   4D is background supressive ambience, high is motor    
   4e is cape or flag fluttering, two samples  
-  4f low: arguing, I think its mayor meeting, high is ice shatter  
+  4f low: arguing, I think its mayor meeting, high: ice shatter  
   50 is some sort of tearing stratching sound  
   51 low: dodongo fire groan, high: dog wuf  
   52 is some sort of flutey thing, very cool if we can use it more whistly though, bird ambience?   
   53 Accordion
-  54 boop percussion thing, like a soft piano  
-  55 is Malon 
-  56 is tatl chime she uses to teach you oath to order  
-  57 is DONG used to tell you fucked up the song input, high end is something else though  
+  54 boop percussion thing, like a soft harp    
+  55 Romani Singing    
+  56 Tatl bell when she teaches you Oath    
+  57 is DONG used to tell you fucked up the song input, high end is something else though   
   58 is some bird, owlish?  higher pitch is traffic whistle-like  
-  59 Harp
-  5A is camera re-align sound effect, high is the camera lock on sfx  
-  5B ???
-  5C Drum  
+  59 Harp    
+  5A is camera re-align sound effect, high is the camera lock on sfx   
+  5B low sounds like a chain hitting sand     
+  5C Goron Drum   
   5E Deku trumpets  
   5F Frog croak  
   61 low: Beaver talking, high: bird sfx   
@@ -99,7 +99,7 @@ Bank 0x00
   69 arwing easter egg beam pew  
   6a bubble pop high is swallowing?  
   6b is monkey bep, high is monkey scream  
-  6c high is... fart?   
+  6c low: engine, bombchu? high: ???    
   6d 3 dog sfx  
   6f skid sound effect? sounds like multiuse  
   70 egg crack, oot mini spiders  
@@ -113,15 +113,15 @@ Bank 0x00
   78 Ikana king Egos (Woah!) elegy teach  
   79 Spider crawling around   
 
-Bank 0x01  
+Bank 0x01 (Actor sfx)   
   00 tingle balloon   
   01 wallmaster rising sfx, if you fail to kill it and it leaves  
   02 (Loud)inflating or exploding sound  
   03 High: enemy getting hit, low: machine running, GBT sfx?  
   04 High: waves or running water, low: metal on metal ting, sword on metal?  
-  05 Unknown short sfx, crashish?  
-  06 Long explosion, I think its woodfall surfacing, or turtle island  
-  07 Bombchu agressive sound (~C7) lower notes are purring
+  05 Unknown short sfx, in the low octaves it sounds like button press?  
+  06 Long explosion, I think its woodfall surfacing, or turtle island   
+  07 Bombchu aggressive sound (~C7) lower notes are purring   
   08 Thud sfx  
   09 Dodongo groan   
   0A Monster roar, wasn't this a doom sfx?   
@@ -133,8 +133,8 @@ Bank 0x01
   10 Chicken wing flapping sfx  
   11 Volvagia suffering after hammer hit sfx  
   12 Scratch or Electric sfx  
-  13 Crow or short chuckle sfx  
-  14 Short laugh, not poe not sure what enemy uses this  
+  13 Crow or short chuckle sfx, maybe deep frog croak  
+  14 Dinofos laugh when he doges an arrow   
   15 Dinofos sfx  
   16 Dying Deku sfx  
   17 Breaking glass sfx  
@@ -145,30 +145,30 @@ Bank 0x01
   1C Egos swing sfx  
   1D Skullkid exclamation (Captain! or death in OOT)  
   1E OOT Stalfos laughing  
-  1F MM Garo springing from the ground, (low) OOT rotating blade spinning  
+  1F MM Garo springing from the ground, (low) OOT rotating blade spinning   
   20 Thunder  
-  21 Lighting sfx  
-  22 Throw/Flying sfx, boomerang?  
-  23 Armos sfx  
-  24 Splash sfx  
+  21 Lighting sfx   
+  22 Throw/Flying sfx, boomerang?   
+  23 Armos sfx   
+  24 Splash sfx   
   25 High: light splash, Low: Octos submerge underwater  
-  26 Explosion  
+  26 Explosion   
   27 High: Goron falling asleep, Low: Pamelas father moaning  
   28 Low: Garo leader lauging, High: Poe laughing  
   29 Gyorg swimming during his intro cutscene sfx  
   2A Poe death sfx  
   2B Low: Goron "Huh?" G4 High: Goron WhoaaaOO (B8)  
-  2C High: Frog ribbit, Low: Night wolf Howl  
-  2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)  
-  2E ... empty?  
+  2C High: Frog ribbit, Low: Night wolf Howl   
+  2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)   
+  2E ... empty?   
   2F Light brush sfx, Deku moving?  
-  30 Wizrobe dies (C5)  
+  30 Wizrobe dies (C5)   
   31 Thud sfx  
   32 Thud sfx (more crunchy)  
   33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
   34 Cool synth star wars sound   
-  35 Delayed distant explosion  
-  36 Moon is speaking/moving  
+  35 Delayed distant explosion   
+  36 Moon is speaking/moving   
   37 Twinmold is moving/taking damage  
   38 Laughing, used for poe?  
   39 Bombchu sfx  
@@ -188,20 +188,20 @@ Bank 0x01
   47 Snap/slap  
   48 water/dirt running?  
   49 Death armos sfx?  
-  4A synthy "Ahh!" sfx? maybe used in a puzzle?  
-  4B Synthy pipe hit (??? I know Ive heard it but where)  
-  4C Low ambient sfx  
+  4A synthy "Ahh!" sfx used by Garo as he decends down on you  
+  4B Synthy pipe hit used by Garo when he rises away from you  
+  4C Low ambient sfx, Maybe Garo's charge attack?   
   4D Sword unshieth (garo becomes hostile?)  
   4E Nijiron Grunt "Bjeh!"  
-  4F Slurpy through a straw, bit flutey, sfx  
-  50 Plumbing sfx, High end is popping, low end is gurgling  
-  51 Frog with slimes sfx  
-  52 Goron snoring sfx  
-  53 Frog slime bouncing  
+  4F ChuChu jumping at you sfx  
+  50 ChuChu landing sfx   
+  51 ChuChu getting hit by goron punch  
+  52 Low: goron snore in, High: goron snore out  
+  53 Frog slime fight, big slime hitting the floor and spreading   
   54 Wizrobe casting ice  
   55 Wizrobe take damage  
   56 Witch dying? not sure what monster uses this  
-  57 Crunchy thunk  
+  57 Crunchy thunk, or a footstep on wet floor  
   58 Koume Hoi! (potion drinking and/or sending you on boat)  
   59 Koume drinks potion  
   5A Two sound effects, both very short, laughy or chuckle  
@@ -209,7 +209,7 @@ Bank 0x01
   5C Snapper idle sfx "Gagrap!"  
   5D Snapper is on his back trying to get back on his feet "Mmmmmmm-Up!"  
   5E Unknown, curves up sfx  
-  5F Unknown, sword swing sfx?  
+  5F Unknown, sword swing sfx? Garo sfx?  
   60 Something being thrown or Gomess scyth  
   61 Whip  
   62 Poe hovering in the air (sharp)  
@@ -232,8 +232,8 @@ Bank 0x01
   72 Majora whip sfx  
   73 baby goron wail  
   74 Almost sounds like an organ?  
-  75  
-  76 Tinny drum  
+  75 Glass break-y like sfx 
+  76 Some kind of drum?
   77 Two Eeno sfx  
   78 Adult link screaming  
   79 Frog calling for turtle friend  
@@ -244,11 +244,11 @@ Bank 0x01
 
 Bank 0x02  
   01-0e Bird SFX   
-  0f is some kind of whitenoise, water fall?   
-  11 is east wind    
-  12 is rain    
-  13 is thunder    
-  14 is another thunder sample   
+  0f whitenoise, water fall?   
+  11 east wind    
+  12 rain    
+  13 thunder    
+  14 another thunder sample   
   
 Bank 0x03 (General Orchestral / Termina Field)    
 0 Piccolo    
