@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-05-27  
+Isghj - 2020-06-24  
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -39,7 +39,7 @@ Your song should NEVER need more than 15 instruments because it can only have 15
 
 ## Step 2: Looking for a good candidate replacement set
 
-Instrument reference herehttps://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference
+Instrument reference here https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference   
 
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
