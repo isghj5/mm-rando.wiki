@@ -19,17 +19,23 @@ bank 02 exploration
 *  14 is another thunder sample  
   
 bank 26 exploration  
-*
-*
+* 00 Bent Drum
+* 01 Slap and drum
+* 02 Cuica
+* 03 Kalimba
+* 04 Kalimba
 
-
-bank 27 exploration
+bank 27 exploration (GuruGuru's theme)
+*  00 
 *  01 is ethnic drums
-*  bagpipes
-*  05 bent drum
-*  06 is accordion
-*  07 is crash (FLS)
+*  02 is Bassoon / Oboe of love
+*  03  
+*  04 Sleighbells
+*  05 Bent drum
+*  06 is Accordion
+*  07 is Sitar
 
+bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
 
 ### Percussion kits
 DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
