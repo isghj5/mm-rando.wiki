@@ -294,7 +294,7 @@ c Pizzicato
 6 Accordion    
 7 Tuba    
     
-### Bank 0x06 (Fiary Fountain)    
+### Bank 0x06 (Fairy Fountain)    
 0 Harp    
 1 Harp    
 2 Harp    
@@ -445,7 +445,7 @@ d
 e Harp    
 f     
     
-### Bank 0x11 (Majora Mask theme)    
+### Bank 0x11 (Majora's Mask theme)    
 0 gong    
 1 Bagpipes    
 2     
@@ -515,7 +515,7 @@ e Romani/Lulu Voice
 7 e guitar    
 8 e guitar    
 9     
-a Sureal Pad ( Metal Drum in an echo chamber )     
+a Surreal Pad ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
 c Female Choir    
     
@@ -652,7 +652,7 @@ b
 c Harpsichord    
 d     
 e Glockenspiel    
-f Tamborine Kit (tamb/snare/drum)    
+f Tambourine Kit (tamb/snare/drum)    
     
 ### Bank 0x21 (Ikana castle)    
 0 Piccolo/Flute    
@@ -699,7 +699,7 @@ f Gong kit (ding/gong/gong)
 1 Bass    
 2 Saxophone    
 3 Guitar (Nylon) (low tuning)    
-4 Tamborine Kit (tamb/snare/drum)    
+4 Tambourine Kit (tamb/snare/drum)    
 5 Trumpet    
 6 Piano    
 7 Accordion    
@@ -717,7 +717,7 @@ f
 1 Oboe    
 2 French Horn    
 3 Guitar (Nylon) (low tuning)    
-4 Tamborine Kit (tamb/snare/drum)    
+4 Tambourine Kit (tamb/snare/drum)    
 5 Trumpet    
 6 Piano    
 7 Accordion    
