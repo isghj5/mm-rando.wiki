@@ -18,7 +18,7 @@ Bank 00 exploration
   02 road footsteps  
   05 dirty footsteps.. 2?  
   07 unknown basey footsteps  
-  08 Unknown synth instrument, not sure if actually used  
+  08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light
   09 splash? high:scratch  
   0b soft dull drum, might be the kick actually high: arrow into soft wood   
   0c splash or spray   
@@ -121,7 +121,7 @@ Bank 00 exploration
   78 ikana king woah!  
   79 its spider crawling around   
 
-bank 01 exploration
+bank 01 exploration   
   00 tingle balloon   
   01 wallmaster rising sfx, if you fail to kill it and it leaves  
   02 (Loud)inflating or exploding sound  
