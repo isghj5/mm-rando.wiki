@@ -4,7 +4,8 @@ Here you can see which vanilla songs use these banks: https://sites.google.com/s
 
 Here is the new updated list of all instruments available:
 
-Bank 0x00  (mostly sound effects, some have multiple instrument samples at different octaves)
+### Bank 0x00  
+(mostly sound effects, some have multiple instrument samples at different octaves)   
   00 dusty footsteps high: taps  
   01 sandy footsteps  
   02 road footsteps  
@@ -113,7 +114,7 @@ Bank 0x00  (mostly sound effects, some have multiple instrument samples at diffe
   78 Ikana king Egos (Woah!) elegy teach   
   79 Spider crawling around   
 
-Bank 0x01 (Actor sfx)   
+### Bank 0x01 (Actor sfx)   
   00 tingle balloon   
   01 wallmaster rising sfx, if you fail to kill it and it leaves  
   02 (Loud)inflating or exploding sound  
@@ -242,7 +243,7 @@ Bank 0x01 (Actor sfx)
   7C Slime turned to ice shatters (GBT BK fight)  
   7D Tatl flying sfx  
 
-Bank 0x02  
+### Bank 0x02 (Nature sfx) 
   01-0e Bird SFX   
   0f whitenoise, water fall?   
   11 east wind    
@@ -250,7 +251,7 @@ Bank 0x02
   13 thunder    
   14 another thunder sample   
   
-Bank 0x03 (General Orchestral / Termina Field)    
+### Bank 0x03 (General Orchestral / Termina Field)    
 0 Piccolo    
 1 Oboe    
 2 Clarinet    
@@ -268,7 +269,7 @@ d Piano
 e Harp    
 f Marimba/Xylophone    
     
-Bank 0x04 (Lost Woods music)    
+### Bank 0x04 (Lost Woods music)    
 0 Dulcimer/Koto    
 1 Ocarina    
 2 Bassoon    
@@ -283,7 +284,7 @@ a
 b     
 c Pizzicato    
      
-Bank 0x05 (Minigame music)    
+### Bank 0x05 (Minigame music)    
 0 Harmonica    
 1 Guitar (Nylon)    
 2 Guitar (Nylon)    
@@ -293,7 +294,7 @@ Bank 0x05 (Minigame music)
 6 Accordion    
 7 Tuba    
     
-Bank 0x06 (Fiary Fountain)    
+### Bank 0x06 (Fiary Fountain)    
 0 Harp    
 1 Harp    
 2 Harp    
@@ -309,7 +310,7 @@ b Strings Ensemble
 c Pizzicato    
 
     
-Bank 0x07 (Romani Ranch)    
+### Bank 0x07 (Romani Ranch)    
 0 Romani/Lulu Voice    
 1 Romani/Lulu Voice    
 2 e guitar    
@@ -327,7 +328,7 @@ d Fiddle
 e Fiddle    
 f Cathedral Bell (non-looping)    
     
-Bank 0x08 (Horse race)    
+### Bank 0x08 (Horse race)    
 0 Banjo    
 1 Banjo    
 2     
@@ -344,7 +345,7 @@ c
 d Fiddle    
 e Fiddle    
     
-Bank 0x09 (Breman Mask)    
+### Bank 0x09 (Breman Mask)    
 0 Harp    
 1 Harp    
 2     
@@ -359,7 +360,7 @@ a Strings Ensemble
 b Strings Ensemble    
 c Pizzicato    
     
-Bank 0x0A (Minigame Shop Ambience)    
+### Bank 0x0A (Minigame Shop Ambience)    
 0 Piccolo/Flute    
 1 Clarinet    
 2 Clarinet    
@@ -367,13 +368,13 @@ Bank 0x0A (Minigame Shop Ambience)
 4 Glockenspiel    
 
     
-Bank 0x0B (Zora's Domain)    
+### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
 1 pad (glass)    
 2 Guitar (Nylon)    
 
     
-Bank 0x0C (Shop music)    
+### Bank 0x0C (Shop music)    
 0 Guitar (Nylon)    
 1 Accordion    
 2 Bass    
@@ -387,14 +388,14 @@ Bank 0x0C (Shop music)
 a Cowbell    
 
     
-Bank 0x0D (Curiosity Shop)    
+### Bank 0x0D (Curiosity Shop)    
 0 Dulcimer/Koto    
 1 Ethnic Drum    
 2     
 3 Bent Drum    
 4 Chimes/Gong    
     
-Bank 0x0E (Kotake/Koume)    
+### Bank 0x0E (Kotake/Koume)    
 0 Dulcimer/Koto    
 1 drum    
 2     
@@ -408,7 +409,7 @@ Bank 0x0E (Kotake/Koume)
 a Strings Ensemble    
 b Strings Ensemble    
     
-Bank 0x0F (Fanfares)    
+### Bank 0x0F (Fanfares)    
 0     
 1     
 2     
@@ -426,7 +427,7 @@ d
 e Harp    
 f     
     
-Bank 0x10 (Would you like to hear that again?)    
+### Bank 0x10 (Would you like to hear that again?)    
 0     
 1 Oboe    
 2     
@@ -444,7 +445,7 @@ d
 e Harp    
 f     
     
-Bank 0x11 (Majora Mask theme)    
+### Bank 0x11 (Majora Mask theme)    
 0 gong    
 1 Bagpipes    
 2     
@@ -462,7 +463,7 @@ d Synth Strings
 e Harp    
 f Piano    
     
-Bank 0x12 (Giants theme)    
+### Bank 0x12 (Giants theme)    
 0 Ocarina    
 1 Trombone    
 2 Guitar (Nylon)    
@@ -478,7 +479,7 @@ b Female Choir
 c Giant Voice    
 
     
-Bank 0x13 (Zora's music)    
+### Bank 0x13 (Zora's music)    
 0 Bass    
 1 Saxophone    
 2 Plucked Bass    
@@ -495,7 +496,7 @@ c Piano
 d Romani/Lulu Voice    
 e Romani/Lulu Voice    
     
-Bank 0x14 (Woodfall Temple)    
+### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
 1 drum    
 2 drum    
@@ -503,7 +504,7 @@ Bank 0x14 (Woodfall Temple)
 4 Awk Bird (Monster noise)    
 5 Ethnic Singer    
     
-Bank 0x15 (Snowhead Temple)    
+### Bank 0x15 (Snowhead Temple)    
 0 Fantasia    
 1     
 2 Wind    
@@ -518,7 +519,7 @@ a Sureal Pad ( Metal Drum in an echo chamber )
 b Plucked E Bass    
 c Female Choir    
     
-Bank 0x16 (Aliens)    
+### Bank 0x16 (Aliens)    
 0 Wind    
 1 Metal Hit (Bell/Gong)    
 2 Cowbell    
@@ -528,7 +529,7 @@ Bank 0x16 (Aliens)
 6 Industrial Pad    
 7 Synth Bass (Aliens Lead bizare instrument)    
     
-Bank 0x17 (Astral Obvservatory/Final Hours)    
+### Bank 0x17 (Astral Obvservatory/Final Hours)    
 0 Synth Strings    
 1 Synth Strings     
 2 Iceland    
@@ -544,7 +545,7 @@ b
 c Piano    
 d Piano    
     
-Bank 0x18 (Sword School)    
+### Bank 0x18 (Sword School)    
 0     
 1     
 2     
@@ -557,7 +558,7 @@ Bank 0x18 (Sword School)
 9     
 a Sleighbells     
     
-Bank 0x19 (Clocktown/Stonetower)    
+### Bank 0x19 (Clocktown/Stonetower)    
 0 Dulcimer/Koto    
 1 Ocarina    
 2 Bagpipes    
@@ -575,19 +576,19 @@ d Male Choir
 e Elves    
 f Wind    
     
-Bank 0x1a (Cave)    
+### Bank 0x1a (Cave)    
 0 Deep Wind    
 1 Surreal Pad (Metal drum in echo chamber)    
 2 Tang    
 3 Cave Pad    
     
-Bank 0x1B (Mask Salesman theme)    
+### Bank 0x1B (Mask Salesman theme)    
 0 Sleighbells    
 1 Bagpipes    
 2 Cowbell    
 3 Banjo     
     
-Bank 0x1C (Southern Swamp)    
+###Bank 0x1C (Southern Swamp)    
 0 Dulcimer/Koto    
 1     
 2 Bagpipes    
@@ -601,7 +602,7 @@ Bank 0x1C (Southern Swamp)
 a Strings Ensemble    
 b Strings Ensemble    
     
-Bank 0x1D (Great Bay Coast)    
+### Bank 0x1D (Great Bay Coast)    
 0 e guitar (high)    
 1     
 2     
@@ -614,7 +615,7 @@ Bank 0x1D (Great Bay Coast)
 9     
 a Strings Ensemble    
     
-Bank 0x1E (Ikana Canyon)    
+### Bank 0x1E (Ikana Canyon)    
 0 Deep Wind    
 1 Piano    
 2 Cave Pad    
@@ -625,7 +626,7 @@ Bank 0x1E (Ikana Canyon)
 7 Romani/Lulu Voice    
 8 Romani/Lulu Voice    
 
-Bank 0x1F (Dancing Practice)    
+### Bank 0x1F (Dancing Practice)    
 0     
 1 drum    
 2 Bagpipes    
@@ -635,7 +636,7 @@ Bank 0x1F (Dancing Practice)
 6 Accordion    
 7 Sitar    
     
-Bank 0x20 (Milk Bar)    
+### Bank 0x20 (Milk Bar)    
 0 Bass (Rough)    
 1 Saxophone    
 2     
@@ -653,7 +654,7 @@ d
 e Glockenspiel    
 f Tamborine Kit (tamb/snare/drum)    
     
-Bank 0x21 (Ikana castle)    
+### Bank 0x21 (Ikana castle)    
 0 Piccolo/Flute    
 1 Oboe    
 2 Fem Choir    
@@ -671,11 +672,11 @@ d Giant Voice
 e Harp    
 f Male Choir    
     
-Bank 0x22 (Kamaro's Mask)    
+### Bank 0x22 (Kamaro's Mask)    
 0 Piccolo/Flute    
 (yes it is that empty)
     
-Bank 0x23 (Intro music)    
+### Bank 0x23 (Intro music)    
 0 Piccolo/Flute    
 1 Oboe    
 2 Clarinet    
@@ -693,7 +694,7 @@ d Bagpipes
 e Harp    
 f Gong kit (ding/gong/gong)    
     
-Bank 0x24 (Credit's bank 1)    
+### Bank 0x24 (Credit's bank 1)    
 0 Piccolo/Flute    
 1 Bass    
 2 Saxophone    
@@ -711,7 +712,7 @@ d Romani/Lulu Voice
 e Romani/Lulu Voice    
 f     
     
-Bank 0x25 (Credits bank 2)    
+### Bank 0x25 (Credits bank 2)    
 0 Piccolo/Flute    
 1 Oboe    
 2 French Horn    
@@ -729,14 +730,14 @@ d
 e Harp    
 f     
 
-Bank 0x26 (Goron city/race)   
+### Bank 0x26 (Goron city/race)   
  0 Bent Drum   
  1 Slap and Conga  
  2 Cuica   
  3 Kalimba   
  4 Kalimba   
 
-Bank 27 (GuruGuru's theme)   
+### Bank 27 (GuruGuru's theme)   
   0   
   1 Ethnic drums  
   2 Bagpipes  
@@ -746,7 +747,8 @@ Bank 27 (GuruGuru's theme)
   6 Accordion   
   7 Sitar  
 
-Bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
+### Bank 0x28 
+Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
 
 ### Percussion kits
 DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
