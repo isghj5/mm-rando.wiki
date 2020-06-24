@@ -526,7 +526,7 @@ c Female Choir
 3 Chink (Synthy sfx)    
 4 Electric Organ    
 5 Electric Organ    
-6 Industrial Pad    
+6 Industrial Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead bizare instrument)    
     
 ### Bank 0x17 (Astral Obvservatory/Final Hours)    
@@ -588,7 +588,7 @@ f Wind
 2 Cowbell    
 3 Banjo     
     
-###Bank 0x1C (Southern Swamp)    
+### Bank 0x1C (Southern Swamp)    
 0 Dulcimer/Koto    
 1     
 2 Bagpipes    
@@ -645,7 +645,7 @@ a Strings Ensemble
 5     
 6     
 7     
-8 pad (glass)    
+8 Electronic Organ   
 9     
 a     
 b     
