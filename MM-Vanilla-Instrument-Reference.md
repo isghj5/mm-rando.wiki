@@ -1,6 +1,38 @@
-You can identify what instruments exist in which bank by using DB's audiobank reference found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
+You can identify what instruments exist in which bank by using DeathBasket's audiobank reference found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
 
-Where the only issue is this page doesn't list the available percussion kit per bank. Through my own exploration I have concluded the following list.  
+### Mislabeled instruments
+
+There are some issues with this list, some instruments are not labeled correctly:
+
+0x20 Bass is not the same as 0x13 or 0x24 bass, I don't know if its a different sample or a different envelope, but its different.
+
+### Extra instrument sets
+
+This old list is missing a few banks that contain instrument we can use in custom instrument sets:
+
+bank 02 exploration  
+*  01-0e are birds  
+*  0f is some kind of whitenoise, water fall?  
+*  11 is east wind  
+*  12 is rain  
+*  13 is thunder  
+*  14 is another thunder sample  
+  
+bank 26 exploration  
+*
+*
+
+
+bank 27 exploration
+*  01 is ethnic drums
+*  bagpipes
+*  05 bent drum
+*  06 is accordion
+*  07 is crash (FLS)
+
+
+### Percussion kits
+DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
 
 Percussion Sets :  
   (I did not name these, these are names found already in popular soundfonts)   
