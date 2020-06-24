@@ -1,5 +1,7 @@
 You can identify what instruments exist in which bank by using DeathBasket's audiobank reference found here: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-lists   
 
+Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
+
 ### Mislabeled instruments
 
 There are some issues with this list, some instruments are not labeled correctly:
@@ -12,7 +14,7 @@ There are some issues with this list, some instruments are not labeled correctly
 
 This old list is missing a few banks that contain instrument we can use in custom instrument sets:
 
-Bank 00 exploration  
+Bank 0x00  
   00 dusty footsteps high: taps  
   01 sandy footsteps  
   02 road footsteps  
@@ -121,7 +123,7 @@ Bank 00 exploration
   78 Ikana king Egos (Woah!) elegy teach  
   79 Spider crawling around   
 
-bank 01 exploration   
+Bank 0x01  
   00 tingle balloon   
   01 wallmaster rising sfx, if you fail to kill it and it leaves  
   02 (Loud)inflating or exploding sound  
@@ -250,32 +252,32 @@ bank 01 exploration
   7C Slime turned to ice shatters (GBT BK fight)  
   7D Tatl flying sfx  
 
-bank 02 exploration  
-*  01-0e are birds  
-*  0f is some kind of whitenoise, water fall?  
-*  11 is east wind  
-*  12 is rain  
-*  13 is thunder  
-*  14 is another thunder sample  
+Bank 0x02  
+  01-0e Bird SFX   
+  0f is some kind of whitenoise, water fall?   
+  11 is east wind    
+  12 is rain    
+  13 is thunder    
+  14 is another thunder sample   
   
-bank 26 exploration  
-* 00 Bent Drum
-* 01 Slap and drum
-* 02 Cuica
-* 03 Kalimba
-* 04 Kalimba
+Bank 0x26   
+ 00 Bent Drum  
+ 01 Slap and Conga  
+ 02 Cuica  
+ 03 Kalimba  
+ 04 Kalimba  
 
 bank 27 exploration (GuruGuru's theme)
-*  00 
-*  01 is ethnic drums
-*  02 is Bassoon / Oboe of love
-*  03  
-*  04 Sleighbells
-*  05 Bent drum
-*  06 is Accordion
-*  07 is Sitar
+  00   
+  01 is Ethnic drums  
+  02 is Bagpipes
+  03   
+  04 Sleighbells  
+  05 Bent drum  
+  06 Accordion  
+  07 Sitar  
 
-bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
+Bank 28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
 
 ### Percussion kits
 DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
@@ -312,12 +314,12 @@ Percussion Sets :
   1d: ...  
   1e: ...  
   1f: ...  
-  20: Drum kit alt (kick replacement)   
+  20: Drum kit alt    
   21: Orchestra   
   22: ...  
   23: Orchestra  
-  24: Drum kit alt (kick replacement)  
-  25: Orchestra alt (snare replaced with unknown)   
+  24: Drum kit alt   
+  25: Orchestra
   26: ...  
   27: ...  
   28: ...  
@@ -351,4 +353,27 @@ For Tambourine kit (used in clocktown 0x19):
 
 For Chimes/Gong there are only those two instruments, separated at F4/G4 (0x0E)
 
+### Wave instruments
+
 The wave instruments seem to be static across all instrument sets:
+
+80: Saw wave (low to high)
+81: Triangle wave
+82: Sin wave
+83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat)
+84: buzz (no wave, random?)
+85: buzz (no wave, random?)
+86: Pulse wave - low duty pulse (~1/7 ?)
+87: Rectangle wave - medium duty pulse (~2/7 ?)
+88: buzz (no wave, random?)
+89: buzz (~60% duty)
+8A: buzz (~70% duty) ( might be a different sample but same duty as above)
+8B: Softer low to high saw? The low only goes to ~50% volume
+8C: Fluctuating mix of waves, cycles from saw to square to buzz
+8D: Buzz
+8E: Sharp Buzz
+8F: (Quiet) Step wave, all positive, with a down notch in the middle
+B0: 5 spikes with ~20% duty cycle
+
+Weirdly I don't see an standard square wave...?
+
