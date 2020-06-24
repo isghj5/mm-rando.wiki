@@ -122,6 +122,135 @@ Bank 00 exploration
 > 78 ikana king woah!  
   79 its spider crawling around   
 
+bank 01 exploration
+  00 tingle balloon   
+  01 wallmaster rising sfx, if you fail to kill it and it leaves  
+  02 (Loud)inflating or exploding sound  
+  03 High: enemy getting hit, low: machine running, GBT sfx?  
+  04 High: waves or running water, low: metal on metal ting, sword on metal?  
+? 05 Unknown short sfx, crashish?  
+  06 Long explosion, I think its woodfall surfacing, or turtle island  
+? 07 Unknown enemy cat/monster purring and screaming (the fuck is this)  
+  08 Thud sfx  
+R 09 Dodongo breath   
+  0A Monster roar, wasn't this a doom sfx?  
+R 0B Skulltulla/Gohma skitter sfx  
+R 0C Spider Egg Hatch  
+  0D Rock explosion sfx  
+  0E Creaking sfx or ribbit or cricket, not sure if used  
+? 0F Clickity sfx (monster/bug moving?)  
+  10 Chicken wing flapping sfx  
+  11 Volvagia suffering after hammer hit sfx  
+  12 Scratch or Electric sfx  
+  13 Crow or short chuckle sfx  
+  14 Short laugh, not poe not sure what enemy uses this  
+  15 Dinofos sfx  
+  16 Dying Deku sfx  
+> 17 Breaking glass sfx  
+  18 Swallow sfx  
+  19 Deku Baba Beak snap  
+  1A Wind/Low ambience  
+R 1B Crow/Eagle  
+  1C Egos swing sfx  
+> 1D Skullkid exclamation (Captain! or death in OOT)  
+> 1E OOT Stalfos laughing  
+  1F MM Garo springing from the ground, (low) OOT rotating blade spinning  
+  20 Thunder  
+  21 Lighting sfx  
+  22 Throw/Flying sfx, boomerang?  
+  23 Armos sfx  
+  24 Splash sfx  
+  25 High: light splash, Low: Octos submerge underwater  
+  26 Explosion  
+> 27 High: Goron falling asleep, Low: Pamelas father moaning  
+  28 Low: Garo leader lauging, High: Poe laughing  
+  29 Gyorg swimming during his intro cutscene sfx  
+  2A Poe death sfx  
+> 2B Low: Goron "Huh?" G4 High: Goron WhoaaaOO (B8)  
+  2C High: Frog ribbit, Low: Night wolf Howl  
+  2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)  
+  2E ... empty?  
+? 2F Light brush sfx, Deku moving?  
+  30 Wizrobe dies (C5)  
+  31 Thud sfx  
+  32 Thud sfx (more crunchy)  
+? 33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
+> 34 Cool synth star wars sound   
+  35 Delayed distant explosion  
+  36 Moon is speaking/moving  
+  37 Twinmold is moving/taking damage  
+  38 Laughing, used for poe?  
+  39 Bombchu sfx  
+  3A Bomb/Bombchu fuse  
+  3B Odolwa sfx when he calls down bugs "all-ah-wah-die!"  
+  3C Odolwa sfx taunting "huah-da-ya!"  
+  3D Odolwa sfx summoning moths "hah-dah-vah! hah-dah-vah!"  
+  3E Insect skittering or torch burning  
+  3F Majora Wrath coming up for air (c6)  
+  40 Gomess Birth by Bats  
+  41 Twinmold dies? Maybe a miniboss instead  
+  42 Laughing, pitched up its the boo laughing from SM64...???  
+  43 Hiploop charging you down sfx  
+  44 Wizrobe running in place  
+  45 Wizrobe commitee rising from the spawner  
+  46 Thunder/lighting? an attack?  
+  47 Snap/slap  
+  48 water/dirt running?  
+  49 Death armos sfx?  
+> 4A synthy "Ahh!" sfx? maybe used in a puzzle?  
+> 4B Synthy pipe hit (??? I know Ive heard it but where)  
+  4C Low ambient sfx  
+  4D Sword unshieth (garo becomes hostile?)  
+> 4E Nijiron Grunt "Bjeh!"  
+? 4F Slurpy through a straw, bit flutey, sfx  
+  50 Plumbing sfx, High end is popping, low end is gurgling  
+  51 Frog with slimes sfx  
+  52 Goron snoring sfx  
+  53 Frog slime bouncing  
+  54 Wizrobe casting ice  
+  55 Wizrobe take damage  
+  56 Witch dying? not sure what monster uses this  
+  57 Crunchy thunk  
+  58 Koume Hoi! (potion drinking and/or sending you on boat)  
+  59 Koume drinks potion  
+> 5A Two sound effects, both very short, laughy or chuckle  
+> 5B Laughing, Wizrobe got a hit on link and is laughing  
+> 5C Snapper idle sfx "Gagrap!"  
+  5D Snapper is on his back trying to get back on his feet "Mmmmmmm-Up!"  
+? 5E Unknown, curves up sfx  
+? 5F Unknown, sword swing sfx?  
+  60 Something being thrown or Gomess scyth  
+  61 Whip  
+  62 Poe hovering in the air (sharp)  
+  63 Gomess sfx (taunt)  
+  64 Another bombchu?  
+> 65 Majora Incantation clucking  
+> 66 Majora Incantation clucking 2  
+  66 Bird sfx (same as 02)  
+  67 Bird sfx (same as 02)  
+  68 Bird sfx (same as 02)  
+  69 Bird sfx (same as 02)  
+  6A BioBaba screach  
+> 6B Pad (used in blue warp I think)  
+  6C Timapi  
+  6D Majora whip sfx  
+  6E Majora whip sfx  
+  6F Majora whip sfx  
+  70 Majora masks come off walls  
+  71 Majora whip sfx  
+  72 Majora whip sfx  
+  73 baby goron wail  
+  74 Almost sounds like an organ?  
+  75  
+  76 Tinny drum  
+  77 Two Eeno sfx  
+  78 Adult link screaming  
+  79 Frog calling for turtle friend  
+  7A Frog takes damage  
+  7B Frog climbing the walls  
+  7C Slime turned to ice shatters (GBT BK fight)  
+  7D Tatl flying sfx  
+
 bank 02 exploration  
 *  01-0e are birds  
 *  0f is some kind of whitenoise, water fall?  
