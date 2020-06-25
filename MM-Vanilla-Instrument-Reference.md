@@ -814,7 +814,7 @@ For Conga kit (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
 * D5+ is slap
 * G3+ is a hollow sort of drum (softer)
-* Bottom is a deep and rough drum
+* Bottom is a deep and rough drum, like the big drum Bongo-Bongo starts playing in the shadow temple boss fight
 
 For Tambourine kit (used in clocktown 0x19):
 * The top two are hard to separate, the very top is a sort of tap, E3 is a edge on Tambourine hit
