@@ -48,7 +48,7 @@ Here is the new updated list of all instruments available:
   32 low is neigh, high is horse hrumph  
   33 water flowing, trickle stream, high is waterfall  
   34 is really echoey percussion flute synth (boop! or "woop")  
-  35 sounds like some kind of flute is this just 34 with reverb?  
+  35 Ocarina  
   36 is castle gate lowering/raising, and metal door  
   37 rock rolling in the mud  
   38 is lava bubbling, high is soup cooking  
@@ -59,7 +59,7 @@ Here is the new updated list of all instruments available:
   3d is crowing chicken, used for morning, high: wolf howling, for evening  
   3e is splash  
   3f is the pictures falling in spider house, high is sticks being slapped with something  
-  40 is maybe some sort of fairy flying sound effect?  
+  40 Fairly flying sfx  
   41 dawn of the first day stomp sfx  
   42 some sort of creeping hinge sound? maybe clock tower door? two of them  
   44 glass hum, (D7 sounds like the first note of cave exit)  
@@ -76,7 +76,7 @@ Here is the new updated list of all instruments available:
   4f low: arguing, I think its mayor meeting, high: ice shatter  
   50 is some sort of tearing stratching sound  
   51 low: dodongo fire groan, high: dog wuf  
-  52 is some sort of flutey thing, very cool if we can use it more whistly though, bird ambience?   
+  52 Whistling, flutey, old recording?   
   53 Accordion
   54 boop percussion thing, like a soft harp    
   55 Romani Singing    
@@ -107,7 +107,7 @@ Here is the new updated list of all instruments available:
   71 is small drum used by elder goron   
   72 Giant singing  
   73 Piano (without lowest sample)  
-  74 Bass  
+  74 Bass (Down Tuned 2 octaves) 
   75 Asian gong   
   76 Creaking metal leaver in great bay temple   
   77 Flute   
@@ -115,8 +115,8 @@ Here is the new updated list of all instruments available:
   79 Spider crawling around   
 
 ### Bank 0x01 (Actor sfx)   
-  00 tingle balloon   
-  01 wallmaster rising sfx, if you fail to kill it and it leaves  
+  00 Tingle balloon inflate   
+  01 Wallmaster rising sfx, if you fail to kill it and it leaves  
   02 (Loud)inflating or exploding sound  
   03 High: enemy getting hit, low: machine running, GBT sfx?  
   04 High: waves or running water, low: metal on metal ting, sword on metal?  
@@ -124,8 +124,8 @@ Here is the new updated list of all instruments available:
   06 Long explosion, I think its woodfall surfacing, or turtle island   
   07 Bombchu aggressive sound (~C7) lower notes are purring   
   08 Thud sfx  
-  09 Dodongo groan   
-  0A Monster roar, wasn't this a doom sfx?   
+  09 Dodongo roar/groan   
+  0A Monster roar, DOOM sfx, used by mask on title screen or the moon awakening?   
   0B Skulltulla/Gohma skitter sfx  
   0C Spider Egg Hatch  
   0D Rock explosion sfx  
@@ -166,7 +166,7 @@ Here is the new updated list of all instruments available:
   30 Wizrobe dies (C5)   
   31 Thud sfx  
   32 Thud sfx (more crunchy)  
-  33 Unknown monster sound effect, burp+roar, giant octo? Boss?  
+  33 Unknown monster sound effect, burp+roar, giant octo? Gyorg?  
   34 Cool synth star wars sound   
   35 Delayed distant explosion   
   36 Moon is speaking/moving   
@@ -215,7 +215,7 @@ Here is the new updated list of all instruments available:
   61 Whip  
   62 Poe hovering in the air (sharp)  
   63 Gomess sfx (taunt)  
-  64 Another bombchu?  
+  64 Another bombchu sfx or a spinnertop majora wrath sfx?  
   65 Majora Incantation clucking  
   66 Majora Incantation clucking 2  
   66 Bird sfx (same as 02)  
@@ -224,15 +224,15 @@ Here is the new updated list of all instruments available:
   69 Bird sfx (same as 02)  
   6A BioBaba screach  
   6B Pad (used in blue warp I think)  
-  6C Timpani  
+  6C Orchestra Timpani  
   6D Majora whip sfx  
   6E Majora whip sfx  
   6F Majora whip sfx  
   70 Majora masks come off walls  
   71 Majora whip sfx  
   72 Majora whip sfx  
-  73 baby goron wail  
-  74 Almost sounds like an organ?  
+  73 Baby Goron Crying    
+  74 Beamos beam? Synthy  
   75 Glass break-y like sfx   
   76 Some kind of drum?  
   77 Two Eeno sfx  
