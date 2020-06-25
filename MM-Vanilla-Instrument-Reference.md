@@ -313,7 +313,7 @@ c Pizzicato
 ### Bank 0x07 (Romani Ranch)    
 0 Romani/Lulu Voice    
 1 Romani/Lulu Voice    
-2 e guitar    
+2 Jazz Guitar     
 3 Glass Hum    
 4 Glass Hum    
 5     
@@ -484,7 +484,7 @@ c Giant Voice
 1 Saxophone    
 2 Plucked Bass    
 3 Guitar (Nylon)    
-4 e guitar    
+4 Jazz Guitar Alt 2    
 5 Bent Drum    
 6 Piano    
 7 Guitar (Nylon)    
@@ -508,12 +508,12 @@ e Romani/Lulu Voice
 0 Fantasia    
 1     
 2 Wind    
-3 e guitar    
+3 Jazz Guitar Alt 2    
 4 Deep Wind    
 5     
 6 Tang/Metal Cave Sfx     
-7 e guitar    
-8 e guitar    
+7 Jazz Guitar Alt 2    
+8 Jazz Guitar Alt 2    
 9     
 a Surreal Pad ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
@@ -524,8 +524,8 @@ c Female Choir
 1 Metal Hit (Bell/Gong)    
 2 Cowbell    
 3 Chink (Synthy sfx)    
-4 Electric Organ    
-5 Electric Organ    
+4 Electric Piano/Organ    
+5 Electric Piano/Organ    
 6 Industrial Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead bizare instrument)    
     
@@ -573,7 +573,7 @@ a Strings Ensemble
 b Strings Ensemble    
 c Fem Choir    
 d Male Choir    
-e Elves    
+e Elves (reversed voices used in inverted stone tower)   
 f Wind    
     
 ### Bank 0x1A (Cave)    
@@ -620,7 +620,7 @@ a Strings Ensemble
 1 Piano    
 2 Cave Pad    
 3 Synth Strings    
-4 Electric Organ    
+4 Electric Piano/Organ    
 5 Male Choir    
 6 Piccolo/Flute    
 7 Romani/Lulu Voice    
@@ -641,11 +641,11 @@ a Strings Ensemble
 1 Saxophone    
 2     
 3 Guitar (Nylon)    
-4 e guitar    
+4 Jazz Guitar Alt 2    
 5     
 6     
 7     
-8 Electronic Organ   
+8 Electronic Piano/Organ   
 9     
 a     
 b     
