@@ -252,7 +252,7 @@ Here is the new updated list of all instruments available:
   14 another thunder sample   
   
 ### Bank 0x03 (General Orchestral / Termina Field)    
-0 Piccolo    
+0 Piccolo/Flute    
 1 Oboe    
 2 Clarinet    
 3 Bassoon    
@@ -397,7 +397,7 @@ a Cowbell
     
 ### Bank 0x0E (Kotake/Koume)    
 0 Dulcimer/Koto    
-1 drum    
+1 Ethnic Drum    
 2     
 3     
 4     
