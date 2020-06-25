@@ -270,7 +270,7 @@ e Harp
 f Marimba/Xylophone    
     
 ### Bank 0x04 (Lost Woods music)    
-0 Dulcimer/Koto    
+0 Dulcimer/Koto (UNUSED)   
 1 Ocarina    
 2 Bassoon    
 3 Oboe    
