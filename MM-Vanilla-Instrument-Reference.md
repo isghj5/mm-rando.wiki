@@ -446,7 +446,7 @@ e Harp
 f     
     
 ### Bank 0x11 (Majora's Mask theme)    
-0 gong    
+0 Gong Mix (ding/gong/gong)    
 1 Bagpipes    
 2     
 3 Guitar (Nylon) (high)    
@@ -498,8 +498,8 @@ e Romani/Lulu Voice
     
 ### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
-1 drum    
-2 drum    
+1 Conga (not whole kit, just slap and Conga drum)    
+2 Cowbell/Tin Drum    
 3 Forest Tamborine/ Echo Brush    
 4 Awk Bird (Monster noise)    
 5 Ethnic Singer    
@@ -576,7 +576,7 @@ d Male Choir
 e Elves    
 f Wind    
     
-### Bank 0x1a (Cave)    
+### Bank 0x1A (Cave)    
 0 Deep Wind    
 1 Surreal Pad (Metal drum in echo chamber)    
 2 Tang    
@@ -603,7 +603,7 @@ a Strings Ensemble
 b Strings Ensemble    
     
 ### Bank 0x1D (Great Bay Coast)    
-0 e guitar (high)    
+0 Glass Hum    
 1     
 2     
 3 Steel drum    
@@ -628,11 +628,11 @@ a Strings Ensemble
 
 ### Bank 0x1F (Dancing Practice)    
 0     
-1 drum    
+1 Ethnic Drums    
 2 Bagpipes    
 3     
-4 bell    
-5 drum    
+4 Sleighbells    
+5 Cowbell    
 6 Accordion    
 7 Sitar    
     
@@ -732,7 +732,7 @@ f
 
 ### Bank 0x26 (Goron city/race)   
  0 Bent Drum   
- 1 Slap and Conga  
+ 1 Conga (not whole kit, just slap and Conga drum)  
  2 Cuica   
  3 Kalimba   
  4 Kalimba   
