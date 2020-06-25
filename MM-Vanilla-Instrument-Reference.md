@@ -524,8 +524,8 @@ c Female Choir
 1 Metal Hit (Bell/Gong)    
 2 Cowbell    
 3 Chink (Synthy sfx)    
-4 Electric Piano/Organ    
-5 Electric Piano/Organ    
+4 Electric Piano/Organ (Pad_Bass)    
+5 Electric Piano/Organ (Pad_Bass)   
 6 Industrial Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead bizare instrument)    
     
@@ -620,7 +620,7 @@ a Strings Ensemble
 1 Piano    
 2 Cave Pad    
 3 Synth Strings    
-4 Electric Piano/Organ    
+4 Electric Piano/Organ (Pad_Bass)   
 5 Male Choir    
 6 Piccolo/Flute    
 7 Romani/Lulu Voice    
