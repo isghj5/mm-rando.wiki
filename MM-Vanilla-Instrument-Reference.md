@@ -515,7 +515,7 @@ e Romani/Lulu Voice
 7 Jazz Guitar Alt 2    
 8 Jazz Guitar Alt 2    
 9     
-a Surreal Pad ( Metal Drum in an echo chamber )     
+a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
 c Female Choir    
     
