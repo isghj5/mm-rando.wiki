@@ -824,7 +824,19 @@ For Tambourine kit (used in clocktown 0x19):
 
 For Chimes/Gong there are only those two instruments, separated at F4/G4 (0x0E)
 
-### Wave instruments
+## Instrument Notes
+
+Some instruments are named after the closest sounding instrument known to us, some are named after the name of the actual sample that was used to make the instrument.
+
+Iceland, Fantasia, the "Ethnic" items are mostly named after their samples
+
+https://www.youtube.com/watch?v=Wpp7U-f5JD8
+
+Glass Hum uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched
+
+Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate.
+
+## Wave Instruments
 
 The wave instruments seem to be static across all instrument sets:
 
