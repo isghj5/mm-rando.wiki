@@ -12,67 +12,70 @@ Here is the new updated list of all instruments available:
   05 dirty footsteps.. 2?  
   07 unknown basey footsteps  
   08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light
-  09 splash? high:scratch  
+  09 Low Splash? High: Scratch  
   0b soft dull drum, might be the kick actually high: arrow into soft wood   
-  0c splash or spray   
+  0c splash or spray  
+  0d ? 
+  0e ?
   0f high: geurdo wind low: cracking egg, or scratchy insect  
-  10: ? spray?  
-  13: big splash  
-  14: high swim sfx  
-  15 high is race start gun, low weird drum  
+  10 ? spray?  
+  11 ?
+  12 ?
+  13 big splash  
+  14 high swim sfx  
+  15 high is race start gun (Gunshot), low weird drum  
   16 is woody kind of percussion  
-  18 low is fairy flying sfx  
-     high is tatl teaching you bell  
-  19 two different stepping sfx?  
-  1a two different sword clang  
+  18 Low: is fairy flying sfx, High: tatl teaching you bell  
+  19 Two different stepping sfx?  
+  1a Two different sword clang  
   1b is DJ record stratch (or sounds like it) no its the boomerang I think  
-  1c is locking mechanism, clicking  
-  1d is sword unshieth, or sword sharpening  
-  1e is boomerang  
+  1c Locking mechanism, clicking  
+  1d is Sword unshieth, or sword sharpening  
+  1e is Boomerang?  
   20 is metal clang industrial, like sword on metal pipe  
   21 high is empty bow twang, low is draw string, very low sounds like creaking wood ship  
   22 high is bird cry? mid is chain being drawn  
-  23 low bombchu fuse, high is bombchu running  
-  24 bank stamp  
-  26 is hammer on wood building festival stuff  
+  23 Low Bombchu Fuse, high: Bombchu running  
+  24 Bank Stamp on skin  
+  26 Festival Hammer on wood
   27 is something flying through the air, or a likelike   
   28 is crunchy metal on rock  
   29 is whip sound effect, high is twiangy flutey string?  
   2a is robotic buzzing, insect like?  
   2b high is clock tick during double time, low is another footstep?  
   2c is lens of truth, high is another fling/flying sfx  
-  2d is two different doors  
+  2d Two different door samples
   2e is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
-  2f is explosion  
-  30 is horse gallop  
-  32 low is neigh, high is horse hrumph  
-  33 water flowing, trickle stream, high is waterfall  
-  34 is really echoey percussion flute synth (boop! or "woop")  
+  2f Explosion  
+  30 Horse Galloping  
+  32 Low is neigh, high is horse hrumph  
+  33 Low: water flowing, trickle stream, high is waterfall  
+  34 Echoey percussion flute synth ("boop!" or "woop!")  
   35 Ocarina  
   36 is castle gate lowering/raising, and metal door  
   37 rock rolling in the mud  
-  38 is lava bubbling, high is soup cooking  
-  39 is chain gate mechanism  
-  3a is chicken (calm clucking)  
+  38 Low: Lava Bubbling, high: Soup Bubbling    
+  39 Chain gate mechanism  
+  3a Chicken (calm clucking)  
   3b gate thunk closed  
-  3c some kind of low-basey wind? maybe this is deep cave?  
-  3d is crowing chicken, used for morning, high: wolf howling, for evening  
-  3e is splash  
+  3c Another Wind? maybe this is deep cave?  
+  3d Low: Chicken Crowing, used for morning, high: wolf howling, for evening  
+  3e Water Splashing    
   3f is the pictures falling in spider house, high is sticks being slapped with something  
   40 Fairly flying sfx  
-  41 dawn of the first day stomp sfx  
+  41 Dawn of the First Day stomp sfx  
   42 some sort of creeping hinge sound? maybe clock tower door? two of them  
-  44 glass hum, (D7 sounds like the first note of cave exit)  
+  44 Glass Hum, (D7 sounds like the first note of cave exit)  
   45 is great fairy smaller circling inside of the fairy fountain  
   46 is electric sound effect, and pot smash  
-  47 is water droplet, used for water temple boss, maybe under clocktown  
+  47 Water Droplet, used for water temple boss, maybe under clocktown  
   48 is under water water temple boss camera sound effect  
-  49 is fire in fireplace, and high end is cow moo  
+  49 Low: Fireplace fire, High: Cow Mooing
   4a high is thunder and lightning, low end is balloon being inflated  
-  4b is another door mechanical mechanism   
+  4b Another door mechanical mechanism   
   4c Gate closing   
-  4D is background supressive ambience, high is motor    
-  4e is cape or flag fluttering, two samples  
+  4D is background supressive ambience, high is motor?    
+  4e Two samples of cloth (Flag/Cape) fluttering  
   4f low: arguing, I think its mayor meeting, high: ice shatter  
   50 is some sort of tearing stratching sound  
   51 low: dodongo fire groan, high: dog wuf  
@@ -84,18 +87,18 @@ Here is the new updated list of all instruments available:
   57 is DONG used to tell you fucked up the song input, high end is something else though   
   58 is some bird, owlish?  higher pitch is traffic whistle-like  
   59 Harp    
-  5A is camera re-align sound effect, high is the camera lock on sfx   
-  5B low sounds like a chain hitting sand     
-  5C Goron Drum   
-  5E Deku trumpets  
+  5A Low: Camera re-align sound effect, High: the Camera Lock-On sfx   
+  5B Low: sounds like a chain hitting sand     
+  5C Goron (Darmani) Drum   
+  5E Deku (Deku Link) Trumpets  
   5F Frog croak  
   61 low: Beaver talking, high: bird sfx   
-  62 is grandmother clock chime  
-  63 wave crashing on the seashore  
-  64 Cathedral bell  
+  62 Grandmother clock chime  
+  63 Wave Crashing on the seashore   
+  64 Cathedral bell (Harsh/Looping)   
   65 Eagle/Seagull  
-  66 Orchestra timpani  
-  67 glass break  
+  66 Orchestra Timpani   
+  67 Glass/Ice Shatter   
   68 is snow footstep crunch  
   69 arwing easter egg beam pew  
   6a bubble pop high is swallowing?  
@@ -270,7 +273,7 @@ e Harp
 f Marimba/Xylophone    
     
 ### Bank 0x04 (Lost Woods music)    
-0 Dulcimer/Koto (UNUSED)   
+0 Dulcimer/Santour (UNUSED)   
 1 Ocarina    
 2 Bassoon    
 3 Oboe    
@@ -326,7 +329,7 @@ b Strings Ensemble
 c Strings Ensemble    
 d Fiddle    
 e Fiddle    
-f Cathedral Bell (non-looping)    
+f Cathedral Bell (Soft, non-looping) (UNUSED)   
     
 ### Bank 0x08 (Horse race)    
 0 Banjo    
@@ -389,14 +392,14 @@ a Cowbell
 
     
 ### Bank 0x0D (Curiosity Shop)    
-0 Dulcimer/Koto    
+0 Dulcimer/Santour    
 1 Ethnic Drum    
 2     
 3 Bent Drum    
 4 Chimes/Gong    
     
 ### Bank 0x0E (Kotake/Koume)    
-0 Dulcimer/Koto    
+0 Dulcimer/Santour    
 1 Ethnic Drum    
 2     
 3     
@@ -559,7 +562,7 @@ d Piano
 a Sleighbells     
     
 ### Bank 0x19 (Clocktown/Stonetower)    
-0 Dulcimer/Koto    
+0 Dulcimer/Santour    
 1 Ocarina    
 2 Bagpipes    
 3 Oboe    
@@ -589,7 +592,7 @@ f Wind
 3 Banjo     
     
 ### Bank 0x1C (Southern Swamp)    
-0 Dulcimer/Koto    
+0 Dulcimer/Santour    
 1     
 2 Bagpipes    
 3 Oboe    
@@ -835,6 +838,10 @@ https://www.youtube.com/watch?v=Wpp7U-f5JD8
 Glass Hum uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate.
+
+Sleighbells is not quite accurate, there is a east asian instrument alternative that I do not know the name of, but I use it as sleighbells.
+
+Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played.
 
 ## Wave Instruments
 
