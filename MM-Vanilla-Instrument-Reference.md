@@ -373,7 +373,7 @@ c Pizzicato
     
 ### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
-1 pad (glass)    
+1 Glass Pad (Best Service Giga Pack Pad 36 C4 Sample)    
 2 Guitar (Nylon)    
 
     
