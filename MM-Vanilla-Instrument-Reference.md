@@ -273,7 +273,7 @@ e Harp
 f Marimba/Xylophone    
     
 ### Bank 0x04 (Lost Woods music)    
-0 Dulcimer/Santour (UNUSED)   
+0 Dulcimer/Santoor (UNUSED)   
 1 Ocarina    
 2 Bassoon    
 3 Oboe    
@@ -392,14 +392,14 @@ a Cowbell
 
     
 ### Bank 0x0D (Curiosity Shop)    
-0 Dulcimer/Santour    
+0 Dulcimer/Santoor    
 1 Ethnic Drum    
 2     
 3 Bent Drum    
 4 Chimes/Gong    
     
 ### Bank 0x0E (Kotake/Koume)    
-0 Dulcimer/Santour    
+0 Dulcimer/Santoor    
 1 Ethnic Drum    
 2     
 3     
@@ -562,7 +562,7 @@ d Piano
 a Sleighbells     
     
 ### Bank 0x19 (Clocktown/Stonetower)    
-0 Dulcimer/Santour    
+0 Dulcimer/Santoor    
 1 Ocarina    
 2 Bagpipes    
 3 Oboe    
@@ -592,7 +592,7 @@ f Wind
 3 Banjo     
     
 ### Bank 0x1C (Southern Swamp)    
-0 Dulcimer/Santour    
+0 Dulcimer/Santoor    
 1     
 2 Bagpipes    
 3 Oboe    
