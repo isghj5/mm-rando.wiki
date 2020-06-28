@@ -317,8 +317,8 @@ c Pizzicato
 0 Romani/Lulu Voice    
 1 Romani/Lulu Voice    
 2 Jazz Guitar     
-3 Glass Hum    
-4 Glass Hum    
+3 Jazz Guitar (hum)    
+4 Jazz Guitar (hum)    
 5     
 6     
 7     
@@ -487,7 +487,7 @@ c Giant Voice
 1 Saxophone    
 2 Plucked Bass    
 3 Guitar (Nylon)    
-4 Jazz Guitar Alt 2    
+4 Jazz Guitar 2    
 5 Bent Drum    
 6 Piano    
 7 Guitar (Nylon)    
@@ -501,7 +501,7 @@ e Romani/Lulu Voice
     
 ### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
-1 Conga (not whole kit, just slap and Conga drum)    
+1 Conga/Slap (not whole kit, just slap and Conga drum)    
 2 Cowbell/Tin Drum    
 3 Forest Tamborine/ Echo Brush    
 4 Awk Bird (Monster noise)    
@@ -511,12 +511,12 @@ e Romani/Lulu Voice
 0 Fantasia    
 1     
 2 Wind    
-3 Jazz Guitar Alt 2    
+3 Jazz Guitar 2 1   
 4 Deep Wind    
 5     
-6 Tang/Metal Cave Sfx     
-7 Jazz Guitar Alt 2    
-8 Jazz Guitar Alt 2    
+6 Tang/Metal Hit     
+7 Jazz Guitar 2 2    
+8 Jazz Guitar 2 3    
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
@@ -537,7 +537,7 @@ c Female Choir
 1 Synth Strings     
 2 Iceland    
 3 Harpsichord    
-4 Tang/Metal hit    
+4 Tang/Metal Hit    
 5 Strings Ensemble    
 6 Fantasia    
 7 Fem Choir    
@@ -582,7 +582,7 @@ f Wind
 ### Bank 0x1A (Cave)    
 0 Deep Wind    
 1 Surreal Pad (Metal drum in echo chamber)    
-2 Tang    
+2 Tang/Metal Hit    
 3 Cave Pad    
     
 ### Bank 0x1B (Mask Salesman theme)    
@@ -606,7 +606,7 @@ a Strings Ensemble
 b Strings Ensemble    
     
 ### Bank 0x1D (Great Bay Coast)    
-0 Glass Hum    
+0 Jazz Guitar (hum)    
 1     
 2     
 3 Steel drum    
@@ -735,7 +735,7 @@ f
 
 ### Bank 0x26 (Goron city/race)   
  0 Bent Drum   
- 1 Conga (not whole kit, just slap and Conga drum)  
+ 1 Conga/Slap (not whole kit, just slap and Conga drum)  
  2 Cuica   
  3 Kalimba   
  4 Kalimba   
@@ -835,7 +835,7 @@ Iceland, Fantasia, the "Ethnic" items are mostly named after their samples
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-Glass Hum uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched
+Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum.
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate.
 
