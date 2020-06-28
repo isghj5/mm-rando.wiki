@@ -753,6 +753,12 @@ f
 ### Bank 0x28 
 Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
 
+## Updated Seq64 Rom description file
+
+I have altered the Seq64 romdesc to match this list: 
+
+https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
+
 ### Percussion kits
 DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
 
@@ -866,4 +872,3 @@ The wave instruments seem to be static across all instrument sets:
 B0: 5 spikes with ~20% duty cycle   
 
 Weirdly I don't see an standard square wave...?   
-
