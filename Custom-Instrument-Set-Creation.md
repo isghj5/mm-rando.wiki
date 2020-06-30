@@ -176,18 +176,18 @@ To extract your instrument set from your test rom, use the mm_audiobank_ripper s
 
 ## Step 3 Experimental: Instrument Tweaking/Creation
 
-If all you wanted as a instrument set that contains instruments that already exist in MM as-is, you're ready for step 6, otherwise we're getting into experimental territory: You can modify the audiobank elements and data directly in Seq64 to change how instruments behave and possibly create new instruments.
+If all you wanted as a instrument set that contains instruments that already exist in MM as-is, you can skip to step 4, otherwise we're getting into experimental territory: You can modify the audiobank elements and data directly in Seq64 to change how instruments behave and possibly create new instruments.
 
 ### MIDI Envelopes
 
-z sequences aren't exactly like midi but there are similarities. Midi has four basic variables that determine how a sample is warped to form notes by the midi player, these are Attack, Decay, Sustain, and Release. Explained here: https://theproaudiofiles.com/synthesis-101-envelope-parameters-
+zSequences aren't exactly like midi but there are similarities. Midi has four basic variables that determine how a sample is warped to form notes by the midi player, these are Attack, Decay, Sustain, and Release. Explained here: https://theproaudiofiles.com/synthesis-101-envelope-parameters-
 
 In MM, instruments have some differences. Each instrument envelope has two attack values, rate and level, but no sustain. Instead we have two decay types with two values each. Release rate is a separate value in the instrument instead of the envelope. You can see all of this info by loading the bank into the audiobank tab, and exploring the data in the loaded Bank file system form in the top right.
 
 How do the two decays work? I'm still not sure, and not sure anyone in the community knows either. My own testing has had mixed results:
 I believe increasing the attackRate is the same as increasing attack, 2 is standard, but the jazz guitar is changed a lot by a value of 32.
 I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release.
-I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other.
+I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other. (I'm being vague because I lack the vocabulary to describe how they differ, you might want to try it yourself)
 
 ### Samples and Splits
 
@@ -197,7 +197,7 @@ Where these samples meet in the middle is a split, a note where one sample chang
 
 The Samples each instrument uses are assigned in the Instrument metadata. Each split/AbSound has a pointer to a sample stored in the current bank. If you wanted to change this, keep in mind you want the appropriate aladpcmbook and aladpcmloop for that sample in order for it to sound the same as it did previously.
 
-You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, I suspect that 1.000 is a tuning of one octave, although I haven't actually tested this.
+You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, I suspect that 1.000 is a tuning of one octave, although I haven't actually tested this, but this is how the low and high tuned guitar works.
 
 ### Books and loops
 
@@ -208,6 +208,8 @@ These are arrays of data that are likely required for adpcm to function, but I d
 I have found several songs that want to use multiple percussion kits, but each instrument set can only have one. Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a whole kit in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
 
 I managed to separate Orchestra Crash as a single instrument by starting with an instrument set with only the percussion kit that has what you want, and one instrument, then changing everything in the instrument metadata to point at the values for that one percussion instrument, where you have to count the values to identify which drum values are active, but I am concerned that drum and instrument values are not always equal, and this is a bit tricky, but doable.
+
+Note: with the percussion kit, each piano note has its own sample and tuning, so you'll want to look up the upper and lower most tuning of the sample from the drum kit and set those in your instrument too, so that you get the same range.
 
 ## Step 4: Modify your midi to use the instruments of your new bank  
 
