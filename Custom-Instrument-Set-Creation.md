@@ -199,9 +199,9 @@ The Samples each instrument uses are assigned in the Instrument metadata. Each s
 
 You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, I suspect that 1.000 is a tuning of one octave, although I haven't actually tested this, but this is how the low and high tuned guitar works.
 
-### Books and loops
+### ADPCM Books and Loops
 
-These are arrays of data that are likely required for adpcm to function, but I don't know how these work at all, only that I have never seen them modified by anyone, and if you transfer a sample without also matching to their old book/loop it can really mess up how that sample sounds, so I always leave it the same.
+These are arrays of data that are likely required for adpcm (our hardware accelerated wav alternative to streamed music, what our samples use) to function, but I don't know how these work at all, only that I have never seen them modified by anyone, and if you transfer a sample without also matching to their old book/loop it can really mess up how that sample sounds, so I always leave it the same.
 
 ### Experiment: Splitting up Percussion kits
 
@@ -209,7 +209,7 @@ I have found several songs that want to use multiple percussion kits, but each i
 
 I managed to separate Orchestra Crash as a single instrument by starting with an instrument set with only the percussion kit that has what you want, and one instrument, then changing everything in the instrument metadata to point at the values for that one percussion instrument, where you have to count the values to identify which drum values are active, but I am concerned that drum and instrument values are not always equal, and this is a bit tricky, but doable.
 
-Note: with the percussion kit, each piano note has its own sample and tuning, so you'll want to look up the upper and lower most tuning of the sample from the drum kit and set those in your instrument too, so that you get the same range.
+Note: with the percussion kit, each piano note has its own sample and tuning. You can get the full range of your instrument (and then some) of your extracted instrument by looking up the upper and lower most tuning of the sample from the drum kit and set those in your instrument too, where your instrument has two samples but they both point at your one sample, and set the tuning per sample to match, so that you get the same range. This gives you a full range, but it does NOT match the original instrument soundfont, you'll want to inject your new instrument into a test rom, extract the soundfont with soundfont tool and use that in your midi/DAW editor.
 
 ## Step 4: Modify your midi to use the instruments of your new bank  
 
