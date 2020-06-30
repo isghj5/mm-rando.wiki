@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-06-24  
+Isghj - 2020-06-29    
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -173,6 +173,41 @@ At this point your bank should have percussion you want, and the old instruments
 **WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize.
 
 To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
+
+## Step 3 Experimental: Instrument Tweaking/Creation
+
+If all you wanted as a instrument set that contains instruments that already exist in MM as-is, you're ready for step 6, otherwise we're getting into experimental territory: You can modify the audiobank elements and data directly in Seq64 to change how instruments behave and possibly create new instruments.
+
+### MIDI Envelopes
+
+z sequences aren't exactly like midi but there are similarities. Midi has four basic variables that determine how a sample is warped to form notes by the midi player, these are Attack, Decay, Sustain, and Release. Explained here: https://theproaudiofiles.com/synthesis-101-envelope-parameters-
+
+In MM, instruments have some differences. Each instrument envelope has two attack values, rate and level, but no sustain. Instead we have two decay types with two values each. Release rate is a separate value in the instrument instead of the envelope. You can see all of this info by loading the bank into the audiobank tab, and exploring the data in the loaded Bank file system form in the top right.
+
+How do the two decays work? I'm still not sure, and not sure anyone in the community knows either. My own testing has had mixed results:
+I believe increasing the attackRate is the same as increasing attack, 2 is standard, but the jazz guitar is changed a lot by a value of 32.
+I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release.
+I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other.
+
+### Samples and Splits
+
+Each instrument in Zelda64 maps one to three samples to specific key notes and every note between these sample notes is pitched modified to match what the key should sound like it each key had its own sample. Some instruments need all three for one instrument (eg Piano). Some single instruments have multiple instruments, where each instrument is one sample, as multiple samples are not required to cover a whole instrument (egTamborine kit in 0x25 and Conga/Slap in 0x26). 
+
+Where these samples meet in the middle is a split, a note where one sample changes over to another. Sometimes you want to move this split further up/down the piano roll (eg Dulcimer's lower or upper sample are different enough, crossing it sounds bad, same with the bottom piano sample), and you can do this  by Going to instrument-> (instrument you want to modify) -> splitpoint1/2 and changing the values. I think SP1 is the split between sample 1 and 2, where an increase in value raises the note into higher octaves (cutting out sample 1, offering more sample 2). 
+
+The Samples each instrument uses are assigned in the Instrument metadata. Each split/AbSound has a pointer to a sample stored in the current bank. If you wanted to change this, keep in mind you want the appropriate aladpcmbook and aladpcmloop for that sample in order for it to sound the same as it did previously.
+
+You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, I suspect that 1.000 is a tuning of one octave, although I haven't actually tested this.
+
+### Books and loops
+
+These are arrays of data that are likely required for adpcm to function, but I don't know how these work at all, only that I have never seen them modified by anyone, and if you transfer a sample without also matching to their old book/loop it can really mess up how that sample sounds, so I always leave it the same.
+
+### Experiment: Splitting up Percussion kits
+
+I have found several songs that want to use multiple percussion kits, but each instrument set can only have one. Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a whole kit in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
+
+I managed to separate Orchestra Crash as a single instrument by starting with an instrument set with only the percussion kit that has what you want, and one instrument, then changing everything in the instrument metadata to point at the values for that one percussion instrument, where you have to count the values to identify which drum values are active, but I am concerned that drum and instrument values are not always equal, and this is a bit tricky, but doable.
 
 ## Step 4: Modify your midi to use the instruments of your new bank  
 
