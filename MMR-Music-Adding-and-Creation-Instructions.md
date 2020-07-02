@@ -54,7 +54,7 @@ You will need the following:
 
 To create a testing rom, which allows you to inject your music into a rom with seq64 that you can listen directly, you need to decompress your regular MM U 1.0 rom. The only program I know of that correctly decompresses MM and not just OOT is nDEC, which is command line only, you need to run it as a command in a terminal with "./ndec.exe path to/your mm rom.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with ndec.
 
-nDEC: https://mega.nz/file/2CxVmJSJ
+nDEC: https://mega.nz/file/2CxVmJSJ#wOxj6oJs2UCMgZh-2UQnLVJXDbwJAUKM3QUboEehmC0
 
 # Step 1: Converting/Creating MIDI
 
