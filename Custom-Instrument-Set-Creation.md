@@ -136,13 +136,13 @@ In the Audiobank tab, in the bottom left corner is a instrument set library, the
 
 If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
 
-However the instrument still needs to be assigned a instrument channel slot. Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right.
+However the instrument still needs to be assigned a instrument channel slot. When your song sequence says "This channel should use Piano" its really saying "This channel uses instrument number #3" which is assigned in a list of instruments, this list has to be set by us, new instruments are not automatically assigned a slot.
+
+Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right. If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
 
 [[images/set_instrument_value.jpg]]
 
 **WARNING**: Do **NOT** leave a slot pointed at an instrument that does not exist, if a slot needs to be empty set it to -1, not 0 and not randomly at nothing. You can point a unused slot at a real instrument redundantly, though.
-
-If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
 
 [[images/create_new_slots.jpg]]
 
