@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-06-29    
+Isghj - 2020-07-03    
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -81,11 +81,11 @@ Orchestra Kit:
 0A: 10 slots + accordion + glock + flute  
 18: 14 slots  
 
-Drum kit with "kick drum":  
+Drum kit with "acoustic bass drum":  
 24: 2 slots + flute + bass + trumpet + guitar + piano + accordion + string (overused)   
 20: 7 slots + bass + guitar + glock    
 
-Drum kit with "bass drum":  
+Drum kit with "regular bass drum":  
 13: 2 slots + bass + guitar    
 
 Tambourine and drum sets:  
@@ -186,7 +186,7 @@ In MM, instruments have some differences. Each instrument envelope has two attac
 
 How do the two decays work? I'm still not sure, and not sure anyone in the community knows either. My own testing has had mixed results:
 I believe increasing the attackRate is the same as increasing attack, 2 is standard, but the jazz guitar is changed a lot by a value of 32.
-I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release.
+I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release. 255 is off, and some samples ignore release rate entirely (cath bell in romani ranch for one).
 I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other. (I'm being vague because I lack the vocabulary to describe how they differ, you might want to try it yourself)
 
 ### Samples and Splits
