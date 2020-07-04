@@ -286,6 +286,8 @@ Then rename your MY-MUSIC.zip to MY-MUSIC.mmrs for the randomizer to use it, whe
 
 [[images/mmrs_example.jpg]]
 
+If you want to make sure your MMRS is working, you can add "songtest" to your mmrs filename and randomize a MMR seed and MMR should always force it into the File select screen.
+
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)  
 
 If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
