@@ -239,6 +239,12 @@ It should be fairly straight forward to use:
 
 The script should export any modified sequences and banks from the test rom and place them into a new folder based on the date. There is a minor issue: if the rom is too far away from the script in the file system, it won't work (windows pathing issues) just move the rom to the same folder first.
 
+The seqences and banks will be named based on the slot in which they were extracted from, if you put a song in slot 13 it should extract to 13.zseq, if you used bank 24 it should create 24.zbank and 24.bankmeta.
+
+You'll get some false positive files extracted that you don't want, like if you shrank or nullified a song slot to make space for your testing song slot, that broken slot will be extracted too, feel free to delete it.  It should not rip files that were not modified.
+
+Then you can just select the bank, bankmeta, and sequence and hit F2 to rename them, and rename them to the bank they are supposed to work with.
+
 ## Step 8: Saving and file packing
 
 As of April 2020, MMR uses a new file called MMRS to combine the sequence and bank objects into one file for ease of sharing, and organization.
