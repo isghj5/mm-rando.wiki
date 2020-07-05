@@ -501,9 +501,9 @@ e Romani/Lulu Voice
     
 ### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
-1 Conga/Slap (not whole kit, just slap and Conga drum)    
+1 Bongo/Slap        
 2 Cowbell/Tin Drum    
-3 Forest Tamborine/ Echo Brush    
+3 Forest Tamborine/ Echo Brush         
 4 Awk Bird (Monster noise)    
 5 Ethnic Singer    
     
