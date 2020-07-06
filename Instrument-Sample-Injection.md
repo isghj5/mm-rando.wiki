@@ -4,17 +4,25 @@ It is now possible to inject new samples to use to create new instruments in MMR
 
 This is harder and more tedious that making a regular custom instrument set, this guide assumes you are already very familiar with that process.
 
-Steps:
+### Sample ripping from N64
 
 For OOT and other N64 games, to get our sample we rip sound file as raw from OOT with N64-Tool/Sound Tool. Open the game file, find the bank that has your instrument, find the instrument in that bank, you should be able to hit the play button to play the sample to know you're on the right one. Per sound in Sounds, hit the Export-> 16-Bit Raw button in the bottom right.
+
+### Building a test rom that has our sample
 
 We'll want to inject this into a sample rom so we can work with it to get finishing touches from our songs that need to use the instrument. Do this BEFORE you open the rom in seq64 or it will get overwritten when you save your rom again.
 
 To do this, I open both the rom and the sample in HxD, select the whole raw hex contents of the sample with ctrl-a and copy with ctrl-c, then find a nice spot in my testing rom that is blank for long enough to put the sample, I use 0x03000000. Select the first byte there, and use ctrl-v to inject the sample into the rom, save.
 
+### Getting the rest of the N64 sample data
+
+We need more than just the sample, each instrument has a envelope that describes how the sample is manipulated by the soundchip, and these raw samples have ADPCM book/loops that help the chip read them. For OOT this is already provided for us since both MM and OOT use the same audiobank instrument set format, we just need to rip it.
+
 Open the original rom of the game you extracted from, open a/multiple audiobank instrument sets that use that instrument you want, and save them as xml for later, this is useful, as you want to be able to read that data in a text editor later without having to switch seq64 back from MM. Also you'll want one of these banks to be reduced to only have that one instrument you want, make sure you don't nuke the instrument pointer, but you want to limit how many instruments because sometimes seq64 mixes up which envelopes/books/loops/samples belong to each instrument when you save a bank cross-game, with only one it's not an issue it seems. 
 
 Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
+
+### Pointing your instrument sample at the right spot in memory
 
 To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in 0x03000000, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write 0x2F68090 to your sampleaddr. 
 
@@ -26,7 +34,7 @@ Now that you have your new instrument set loaded you can inject it into your set
 
 To use your instrument in a custom bank that needs a percussion kit, Save your single instrument bank to the test slot for temporary storage, then build the bank you want as normal until you need the instrument, then you can load that one instrument from the storage slot just like you would a MM instrument from a vanilla slot. Don't try this if there is more than one instrument, it sometimes breaks, I'm not sure why, single instrument is the safest way. If you need more than one of these special instruments, save to multiple storage banks or save the bank you are building to a XML and load a new instrument bank and store before restoring your building bank from XML, which is tedious but should work.
 
-### Change the address to a unique Marker
+### Change the address to a Unique Marker
 
 Now before you export the bank with the bankripper script, you need to change the address again. Currently your address should be pointed at the sample in your test rom, but in MMR that sample could be anywhere (it moves based on what needs to be in the rom), we need a way to tell MMR which sample in the song is which, and for that we use markers. Markers are unique numbers that do not already appear in the bank, so MMR can identify which bytes to change to match the sample filename.
 
