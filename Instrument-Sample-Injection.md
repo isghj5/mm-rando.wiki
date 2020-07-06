@@ -22,16 +22,18 @@ Save this for the future when you need to use that instrument.
 
 Switch back to MM, reload the instrument set if you want to use it, the set loaded into memory from the other game will have a bug and if you try to write it wont work, reload the saved bank now before you waste time filling that bank.
 
-Now that you have your new instrument set loaded you can inject it into your set bank slot and load a test sequence to make sure its working.
+Now that you have your new instrument set loaded you can inject it into your set bank slot and load a test sequence to make sure it's working. (I have several sequences that only need one instrument, load one, point it at the instrument, inject like you would any custom instrument set). If you hear noise/static then the game is trying to load the instrument from the wrong spot and is reading garbage.
 
 To use your instrument in a custom bank that needs a percussion kit, Save your single instrument bank to the test slot for temporary storage, then build the bank you want as normal until you need the instrument, then you can load that one instrument from the storage slot just like you would a MM instrument from a vanilla slot. Don't try this if there is more than one instrument, it sometimes breaks, I'm not sure why, single instrument is the safest way. If you need more than one of these special instruments, save to multiple storage banks or save the bank you are building to a XML and load a new instrument bank and store before restoring your building bank from XML, which is tedious but should work.
 
-, change name and add to mmrs along side the rest, rip the audio bank for that one instrument from oot, save, inject the sound file into test rom at specific location in test rom, reload into seq64 while looking at MM test file, load oot bank that had your instrument data, change sample address to (new address - offset) play with it until it sounds good, then change the address last second to a marker that will be in the filename of the sample in the mmrs so rando knows which sample is which
+### Change the address to a unique Marker
 
 Now before you export the bank with the bankripper script, you need to change the address again. Currently your address should be pointed at the sample in your test rom, but in MMR that sample could be anywhere (it moves based on what needs to be in the rom), we need a way to tell MMR which sample in the song is which, and for that we use markers. Markers are unique numbers that do not already appear in the bank, so MMR can identify which bytes to change to match the sample filename.
 
 Rename your sample to Filename_MarkerIn32bitHex.zsound where the filename is optional but helps us remember what the sample is called and the marker is some hex representation of a 32 bit unsigned number. Example: WoodChimes_51525300.zsound the filename tells us this is the OOT water temple wood chimes sample, 51525300 is a unique number that does not show up in the bank already, so when we search for it we'll find the only spot that is used in the bank for the sample address. 
 
 Change the sample address to match your marker, so 0x51525300, remember to set the seq64 field into hex mode to make that easier.
+
+### Merge files together into MMRS
 
 Rip the bank, bankmeta, and seq from the rom, and put them in the same zip file with the categories and your sample and rename to a MMRS file, where the only difference here from a regular custom instrument set is that this one has a sound sample file.
