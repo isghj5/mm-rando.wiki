@@ -14,15 +14,15 @@ We'll want to inject this into a sample rom so we can work with it to get finish
 
 To do this, I open both the rom and the sample in HxD, select the whole raw hex contents of the sample with ctrl-a and copy with ctrl-c, then find a nice spot in my testing rom that is blank for long enough to put the sample, I use 0x03000000. Select the first byte there, and use ctrl-v to inject the sample into the rom, save.
 
-### Getting the rest of the N64 sample data
+### Getting the rest of the N64 instrument data
 
 We need more than just the sample, each instrument has a envelope that describes how the sample is manipulated by the soundchip, and these raw samples have ADPCM book/loops that help the chip read them. For OOT this is already provided for us since both MM and OOT use the same audiobank instrument set format, we just need to rip it.
 
 Open the original rom of the game you extracted from, open a/multiple audiobank instrument sets that use that instrument you want, and save them as xml for later, this is useful, as you want to be able to read that data in a text editor later without having to switch seq64 back from MM. Also you'll want one of these banks to be reduced to only have that one instrument you want, make sure you don't nuke the instrument pointer, but you want to limit how many instruments because sometimes seq64 mixes up which envelopes/books/loops/samples belong to each instrument when you save a bank cross-game, with only one it's not an issue it seems. 
 
-Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
+### Pointing your instrument sample at the right spot in your testing rom
 
-### Pointing your instrument sample at the right spot in memory
+Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
 
 To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in 0x03000000, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write 0x2F68090 to your sampleaddr. 
 
