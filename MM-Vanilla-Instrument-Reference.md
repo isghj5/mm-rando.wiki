@@ -489,16 +489,17 @@ c Giant Voice
 3 Guitar (Nylon)    
 4 Jazz Guitar 2    
 5 Bent Drum    
-6 Piano    
+6 Piano 1   
 7 Guitar (Nylon)    
 8     
 9     
 a Cowbell/Tin Drum    
-b Piano    
-c Piano    
+b Piano 2   
+c Piano 3    
 d Romani/Lulu Voice    
 e Romani/Lulu Voice    
-    
+These three pianos are all slightly different, b and c share an envelope, and all three have different splits between the lowest and second sample    
+
 ### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
 1 Bongo/Slap        
@@ -640,7 +641,7 @@ a Strings Ensemble
 7 Sitar    
     
 ### Bank 0x20 (Milk Bar)    
-0 Bass (Rough)    
+0 Bass    
 1 Saxophone    
 2     
 3 Guitar (Nylon)    
@@ -848,6 +849,8 @@ Guitar is sometimes pitched up/down one octave, you can raise/lower all of your 
 Sleighbells is not quite accurate, there is a east asian instrument alternative that I do not know the name of, but I use it as sleighbells.
 
 Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played.
+
+When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack.
 
 ## Wave Instruments
 
