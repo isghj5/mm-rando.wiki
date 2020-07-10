@@ -14,7 +14,7 @@ seq64 found here: https://github.com/sauraen/seq64
 
 We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
 
-Updated RomDesc: https://mega.nz/file/He5wTQiR#Gy2pJy7eGx3QlMGXlxca6Pm8rVZKMFYSNICjHeDy6AE
+Updated RomDesc: https://mega.nz/file/zWYRAAAD#9By3GZz1iieA7l0FAdDCAJYbKVdN-Da2TN3NgecgBDk
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
@@ -280,11 +280,11 @@ MY-MUSIC.zip
 - 18.zseq
 - 18.zbank             
 - 18.bankmeta       
-- a.zseq        (optional)
+- a.zseq        (optional) (redundant 1)
 - a.zbank       (optional)
 - a.bankmeta    (optional)
-- 2.zseq        (optional)
-- 2.zbank       (optional)
+- 2.zseq        (optional) (redundant 2)
+- 2.zbank       (optional)   
 - 2.bankmeta    (optional)
 - ...         
 
