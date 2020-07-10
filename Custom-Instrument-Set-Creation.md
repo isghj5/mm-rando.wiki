@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-07-03    
+Isghj - 2020-07-10    
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
