@@ -758,7 +758,7 @@ Bank 0x28 is a real bank, but it has instruments that have bad pointers to broke
 
 I have altered the Seq64 romdesc to match this list: 
 
-https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
+https://mega.nz/file/zWYRAAAD#9By3GZz1iieA7l0FAdDCAJYbKVdN-Da2TN3NgecgBDk
 
 ### Percussion kits
 DB's list does not include the percussion kits each instrument set has, which I've explored myself found here:
