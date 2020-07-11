@@ -44,4 +44,15 @@ Change the sample address to match your marker, so 0x51525300, remember to set t
 
 ### Merge files together into MMRS
 
-Rip the bank, bankmeta, and seq from the rom, and put them in the same zip file with the categories and your sample and rename to a MMRS file, where the only difference here from a regular custom instrument set is that this one has a sound sample file.
+Rip the bank, bankmeta, and seq from the rom, and put them in the same zip file with the categories and your sample(s) and rename to a MMRS file, where the only difference here from a regular custom instrument set is that this one has a sound sample file, and your bank has marker-pointed instruments.
+
+Our MMRS doesn't look much different, only the new samples are visibly added. The bank is modified to have a new instrument pointed at empty space (our marker) and would make it play garbage if not for the feature, but otherwise the MMRS file system is the same:
+
+MY-MUSIC.zip   
+    categories.txt   
+    18.zseq   
+    18.zbank    
+    18.bankmeta    
+    OOT_WoodChimes_51525300.zsound    
+    
+
