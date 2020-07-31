@@ -22,13 +22,15 @@ To do this, I open both the rom and the sample in HxD, select the whole raw hex 
 
 We need more than just the sample, each instrument has a envelope that describes how the sample is manipulated by the soundchip which we want if we want our instrument to sound exactly the same as OOT, and these raw samples have ADPCM book/loops that help the chip read them, predictors, which if we don't match will make the sample sound really bad. For OOT this is already provided for us since both MM and OOT use the same audiobank instrument set format, we just need to rip it.
 
-Open the original rom of the game you extracted from, open a/multiple audiobank instrument sets that use that instrument you want, and save them as xml for later, this is useful, as you want to be able to read that data in a text editor later without having to switch seq64 back from MM. Also you'll want one of these banks to be reduced to only have that one instrument you want, make sure you don't nuke the instrument pointer, but you want to limit how many instruments because sometimes seq64 mixes up which envelopes/books/loops/samples belong to each instrument when you save a bank cross-game, with only one it's not an issue it seems. 
+We want the audiobank data from those games saved as xml data. Open the original rom of the game you extracted from, open a/multiple audiobank instrument sets that use that instrument you want, and save them as xml for later. You can save them as-is, with all instruments as a backup, but eventually you'll want to remove all other instruments in that bank, all other samples/envelopes/adpcmbook/adpcmloops because of an annoying bug in seq64 having a bank with just that one instrument will be valuable.
+
+The bug is: if you take any bank modified, save over a current MM bank, and then try to load an instrument from this newly saved bank into another bank, seq64 will sometimes read the wrong information from the bank, EG if you have three instruments (flute/accordion/bongo) and save it over a MM bank, then try to load one of them (accordion) seq64 might load the data from bongo instead, your accordion becomes a bongo. Having only one in the bank fixes this bug. Removing all of the other instruments can be done last second, but doing it once, then saving as a xml, saves you tedious re-work in the future.
 
 ### Pointing your instrument sample at the right spot in your testing rom
 
 Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
 
-To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in 0x03000000, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write 0x2F68090 to your sampleaddr. 
+To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in 0x03000000, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write 0x2F68090 to your sampleaddr value in your bank's sample data.
 
 Save this for the future when you need to use that instrument.
 
@@ -40,15 +42,15 @@ To use your instrument in a custom bank that needs a percussion kit, Save your s
 
 ### Change the address to a Unique Marker
 
-Now before you export the bank with the bankripper script, you need to change the address again. Currently your address should be pointed at the sample in your test rom, but in MMR that sample could be anywhere (it moves based on what needs to be in the rom). Because there can be multiple custom samples, we need a way to tell MMR which sample in the song is which, and for that we use markers. Markers are unique numbers that do not already appear in the bank, so MMR can identify which bytes to change to match the sample filename.
+Now **before you export the bank** with the bankripper script, you need to change the address again. Currently your address should be pointed at the sample in your test rom, but in MMR that sample could be anywhere on the rom (it moves based on what needs to be in the rom). Because there can be multiple custom samples, we need a way to tell MMR which sample in the song is which, and for that we use markers. Markers are unique numbers that do not already appear in the bank, so MMR can identify which bytes to change to match the sample filename.
 
-Rename your sample to Filename_MarkerIn32bitHex.zsound where the filename is optional but helps us remember what the sample is called and the marker is a hex representation of a 32 bit unsigned number. Example: WoodChimes_51525300.zsound the filename tells us this is the OOT water temple wood chimes sample, 51525300 is a unique number that does not show up in the bank already, so when we search for it we'll find the only spot that is used in the bank for the sample address, and MMR can then change the marker to match the exact location in the rom that the woodchimes sample was placed after MMR shifts the rom around.
+Rename your sample to Filename_MarkerIn32bitHex.zsound where the filename is optional but helps us remember what the sample is called (imagine a song that needs not one but 10 or 20 samples) and the marker is a hex representation of a 32 bit unsigned number. Example: WoodChimes_51525300.zsound the filename tells us this is the OOT Water Temple wood chimes sample, 51525300 is a unique number that does not show up in the bank already, so when we search for it we'll find the only spot that is used in the bank for the sample address, and MMR can then change the marker to match the exact location in the rom that the woodchimes sample was placed after MMR shifts the rom around.
 
-Change the sample address pointer in your audiobank to match your marker, so 0x51525300, remember to set the seq64 field into hex mode to make that easier.
+Change the sample address pointer in your audiobank to match your marker, so 0x51525300 in this example but any unique number can be used as a marker. Remember to set the seq64 field into hex mode to make that easier. Save the bank again and to the rom, and rip.
 
 ### Merge files together into MMRS
 
-Rip the bank, bankmeta, and seq from the rom, and put them in the same zip file with the categories and your sample(s) and rename to a MMRS file, where the only difference here from a regular custom instrument set is that this one has a sound sample file, and your bank has marker-pointed instruments.
+Rip the bank, bankmeta, and seq from the rom, and put them in the same zip file with the categories and your sample(s) and rename to a MMRS file, where the only difference here from a regular custom instrument set is that this one has sound sample file(s), and your bank has marker-pointed instruments.
 
 Our MMRS doesn't look much different, only the new samples are visibly added. The bank is modified to have a new instrument pointed at empty space (our marker) and would make it play garbage if not for the feature, but otherwise the MMRS file system is the same:
 
