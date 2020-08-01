@@ -1,6 +1,6 @@
 MMR Sequence Music Creation Instructions  
 
-Isghj - 2020-06-06  
+Isghj - 2020-07-31  
 
 Adding new music to MMR is now easy: just drag and drop zseq and mmrs music files into your Resources/music folder and MMR will automatically find and use them. You do **NOT** need to unpack mmrs files, treat them as a regular file and leave them intact.  
 
@@ -8,7 +8,7 @@ Making new MMR music is much more involved: This is my attempt to document my ow
 
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk   
 
-As of May/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
+As of July/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM is somewhere between MP3 and WAV, using WAV music is unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
 
 The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.  
 
@@ -25,15 +25,19 @@ There are several limitations to converting MIDI music to Zelda64:
 
 ### Limited Instruments
 
-As of May/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no theramin, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
+As of July/2020 it is difficult to inject new instrument samples into Zelda64, possible but not easy, and not available in the randomizer. We are fundamentally limited by the available instruments already in the game, so no church organ (OOT castle but not in MM), no theramin, no panflute, no finger snapping or clapping percussion, ect. Sometimes you can find alternative instruments that still sound good, depends on the song. In my opinion, any song that relies on basic orchestrated instruments translates easier than atmospheric songs that relies on very specific tuned instrument samples to sound good.  
+
+Beta: The ability to inject new instrument samples to make new instruments is being experimented with, currently copying over OOT only instruments like gannon's organ was successful, adding completely new instruments is still not available.
 
 ### Limited Instrument channels
  
-Seq64 will only read a maximum of 15 instrument channels from a midi, and if you have more in your midi will attempt to load the midi anyway and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
+Seq64 will only read a maximum of 15 instrument channels from a midi, and if your midi has more channels seq64 will attempt to load the midi without those channels and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
 
 ### Limited Banks
 
 Each sequence song used by the game is allowed to use one and only one instrument set, containing all the music instruments that song needs to play. The randomizer can now read custom instrument sets with songs, but it requires extra work, and because it overwrites the old instrument set, it introduces a compatibility issue. This is a hindrance because each bank only has 1-15 instruments, there are only 37 banks in total.  
+
+Edit: The ability to use two or more instrument sets has been discovered but not fully explored, for now you only have one to work with.
 
 ### Vanilla bank information:
 
@@ -49,10 +53,10 @@ You will need the following:
 - a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
 - a midi editor (if it cannot add loop markers, you'll need a second one for that function), 
 - seq64, which converts midi to zseq and back, found here: https://github.com/sauraen/seq64
-- emulator or hardware that can play MM roms.
+- emulator or hardware that can play MM rom (to listen, for testing/adjusting)
 - if you need custom instrument sets, you need my audiobank ripper script (https://github.com/isghj5/mm_audiobank_ripper)
 
-To create a testing rom, which allows you to inject your music into a rom with seq64 that you can listen directly, you need to decompress your regular MM U 1.0 rom. The only program I know of that correctly decompresses MM and not just OOT is nDEC, which is command line only, you need to run it as a command in a terminal with "./ndec.exe path to/your mm rom.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with ndec.
+To create a testing rom, which allows you to inject your music into a rom with seq64 that you can listen directly, you need to decompress your regular MM U 1.0 rom. The only program I know of that correctly decompresses MM and not just OOT is nDEC, which is command line only, you need to run it as a command in a terminal with "./ndec.exe path to/your mm rom.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with the nDEC download below.
 
 nDEC: https://mega.nz/file/2CxVmJSJ#wOxj6oJs2UCMgZh-2UQnLVJXDbwJAUKM3QUboEehmC0
 
@@ -65,7 +69,7 @@ You need a midi editor or DAW that does the following:
 4) Easy modification of Automations. Automations are a MIDI feature defined as a track of events that describe changes to make to a single channel at a given time. For instance, you can lower or raise the volume of all notes one instrument makes by using the automation for volume, or change the speed of all instruments by using the automation for tempo. If modifying automations is tedious or difficult, it’s not worth using the software. This is MEGA important if you want to convert MIDI, rather than create from scratch, as most midi you will find are loaded with automations that you need to modify or erase.   
 5) Allows you to listen to a reference copy/samples in a different music player (looking at you JACK). The ability to listen to reference music at the same time as your editor can play the song. This is extra important for music converting, especially because after working on one song for a long time can skew your "sense of smell" and prevent you from finding flaws with your music. This is probably not as big of an issue for you as it was for me, but JACK based DAW/Editors can mess with system audio, causing my music player to stop working so I had to juggle the two, not fun or worth it.   
 
-I ended up using Fruity Loops Studio 12 because all the other programs I found were missing one or more requirements, but any editor that has the above should be fine. All of my examples of modifications will use FLS12 because it’s what I know, but I'm sure most MIDI software has similar features and can be used.  
+I ended up using Fruity Loops Studio 12 (FLS 12) because all the other programs I found were missing one or more requirements, but any editor that has the above should be fine. All of my examples of modifications will use FLS12 because it’s what I know, but I'm sure most MIDI software has similar features and can be used.  
 
 In order to listen to a close approximation of what your midi will sound like, you need to find a Majora's mask sound font. You can find one created by DezZival on the Hylian Modding discord. There are at least two available through a quick google but I haven't checked how accurate they are.
 
@@ -112,7 +116,7 @@ There are several programs for decompressing OOT roms, but if you try to use the
 
 ### Load the MM Romdesc 
 
-In to seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
+In seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
 
 [[images/romdesc_example.jpg]]
 
@@ -126,6 +130,8 @@ Switch to the Audioseq tab and you should see data in the middle under "Loaded S
 
 [[images/load_midi.jpg]]
 
+Really big MIDIs can take awhile for seq64 to convert, seq64 should have a console window and you can see it working in there if you want to see visible proof its not frozen
+
 ### Pointing the end song branch at your loop
 
 If your song is not naturally looping, and you added a loop marker, you need to align this marker in the zSequence header. In the Loaded Sequence window, select the Seq section, which is the header, on the right you should see two bunches of "Absolute Chn Ptr commands". You should also see a "Branch Abs Always" command at the bottom of the header. You need to change the value of the branch to the first command of the second section of absolute Chn Ptrs in order for the song to branch to that location, where it’s normally set to the address of the first section, which loops the whole song. 
@@ -134,7 +140,7 @@ If your song is not naturally looping, and you added a loop marker, you need to 
 
 ### Shortening the sequence to match the song length
 
-If your song does not end at the end of a MIDI bar, Majora’s Mask will try to play the whole bar and there will be a gap at the end of your song, which is especially bad if you want your song to loop. You will need to shorten the song by changing the song length. In the Sequence Header section, you should see at least one "Timestamp" command near the bottom, right before the "Branch Abs Always" This describes the gap between the last big marker and the end of the song, and if you shorten it you will shorten the song. How much needs to be removed depends on where the song ends relative to the bar, Zelda sequences use a bar that is 48 parts long per quarter bar, which is 192 per bar, or 0xC0 in hexadecimal. That makes a quarter bar 0x30 in hex, and an eighth of a bar 0x18. You can choose any length in increments of 0x01 but it's rare to need song lengths that unique.
+If your song does not end at the end of a MIDI bar, seq64 will make the song play until the end of the bar and there will be a gap at the end of your song, which is especially bad if you want your song to loop. You will need to shorten the song by changing the song length. In the Sequence Header section, you should see at least one "Timestamp" command near the bottom, right before the "Branch Abs Always" This describes the gap between the last big marker and the end of the song, and if you shorten it you will shorten the song. How much needs to be removed depends on where the song ends relative to the bar, Zelda sequences use a bar that is 48 parts long per quarter bar, which is 192 per bar, or 0xC0 in hexadecimal. That makes a quarter bar 0x30 in hex, and an eighth of a bar 0x18. You can choose any length in increments of 0x01 but it's rare to need song lengths that unique.
 
 [[images/sequence_length.jpg]]
 
@@ -172,7 +178,9 @@ If you did everything right, you should be able to load your audio testing rom i
 
 ## Step 3a: Creating a custom instrument set
 
-Moved to another page: https://github.com/isghj5/mm-rando/wiki/Custom-Instrument-Set-Creation
+If you can't find a vanilla instrument set in MM that has all of the instruments your song needs, you need to make a custom instrument set.
+
+Here is a guide on making custom instrument sets: https://github.com/isghj5/mm-rando/wiki/Custom-Instrument-Set-Creation
 
 ## Troubleshooting songs:
 
@@ -201,8 +209,12 @@ Once everything sounds good, you can save your file as zseq in the Audioseq tab,
 To play in the randomizer there are three options: 
 
 1) (recommended) Combine your zseq and extras into a MMRS File.
-2) If your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project leader specifically requested we find an alternative, but never forced us to move, so this might not be an option one day)
+2) If your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the mmrs solution (also the project founder specifically requested we find an alternative, but haven't yet forced us to move, so this might not be an option one day)
 3) (not recommended) move your zseq file to the Resources/music folder with or without a file extension, then add the file to the Utils/SEQS.txt file using SEQS.txt fileformat (See the advanced MMR music guide in the side bar to learn how to edit this file) (This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.)
+
+### MMRS File Format (very easy to make, and prefered)
+
+Make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. 
 
 Categories describe which places your music can show up here is the list we have (Feb/2020):  
  0 = Field  
@@ -220,10 +232,6 @@ Categories describe which places your music can show up here is the list we have
 thanks to darkychao for gathering this for us, since DB didn't write it down  
 
 E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:  
-
-### MMRS File Format (very easy to make, and prefered)
-
-Make a new zip archive containing a file called "categories.txt" that contains your categories separated by '-' or ','. Rename your zseq file to the instrument set it uses (if it uses instrument set 0x03 rename it to 03.zseq), and add to the archive. 
 
 MY-MUSIC.zip  
 - categories.txt = 0,2 (in this example)  
@@ -244,10 +252,10 @@ MY-MUSIC.zip
 - 18.zseq
 - 18.zbank   
 - 18.bankmeta       
-- a.zseq        (optional)  
+- a.zseq        (optional)  (redundancy #1)
 - a.zbank       (optional)  
 - a.bankmeta    (optional)  
-- 2.zseq        (optional)  
+- 2.zseq        (optional)  (redundancy #2)
 - 2.zbank       (optional)  
 - 2.bankmeta    (optional)  
 - ...         
