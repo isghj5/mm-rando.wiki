@@ -4,6 +4,8 @@ Here you can see which vanilla songs use these banks: https://sites.google.com/s
 
 Here is the new updated list of all instruments available:
 
+[PRESS HERE TO SKIP TO BANK 3](https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference#bank-0x03-general-orchestral--termina-field) 
+
 ### Bank 0x00  
 (mostly sound effects, some have multiple instrument samples at different octaves)   
   00 dusty footsteps high: taps  
@@ -805,20 +807,22 @@ Percussion Sets :
   27: ...  
   28: ...  
 
-For Orchestral Kit (most common percussion kit used in the game, like 0x03):
+
+
+For Drum kit alt used in (first half of credits 0x24)
+* Ride Cymbal: A#3 and North  
+* Hi Hat: G#3 to A3  
+* Snare: D#3 to G2  
+* Shaker: D3 to C#3  
+* Acoustic Bass Drum: C3 and South  
+
+Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (Indigo-Gos band 0x13).
+
+For Orchestral Kit (most common percussion kit used in the game, like in 0x03):
 * G4 and higher is Timpani
 * G3+ is Crash
 * D3+ is Acoustic snare 
 * Bottom is a similar bass drum to Tijo's drum
-
-For Drum kit alt used in 0x13
-* Ride Cymbal: A#3 and North  
-* Hi Hat: G#3 and A3  
-* Snare: D#3 to G2  
-* Shaker: D3 and C#3  
-* Acoustic Bass Drum: C3 and South  
-
-Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (0x13).
 
 For Conga kit (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
@@ -827,12 +831,11 @@ For Conga kit (used in Zora Hall 0x0B):
 * Bottom is a deep and rough drum, like the big drum Bongo-Bongo starts playing in the shadow temple boss fight
 
 For Tambourine kit (used in clocktown 0x19):
-* The top two are hard to separate, the very top is a sort of tap, E3 is a edge on Tambourine hit
 * D4 and above is Tambourine 
 * C4/C#4 are Snare
 * Bottom is an unknown drum, starting drum of CTD1 theme
 
-For Chimes/Gong there are only those two instruments, separated at F4/G4 (0x0E)
+For Chimes/Gong there are only those two instruments, separated at F4/G4 (Konami and Kotaku 0x0E)
 
 ## Instrument Notes
 
