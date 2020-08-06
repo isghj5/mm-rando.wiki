@@ -55,18 +55,27 @@ So we can't increase the number of instrument sets, but the majority of Majora's
 
 2) Songs that only need one instrument can stuff an extra instrument into almost any bank, but songs that need +12 instruments can only use maybe 3 banks total. Therefore, songs that require few instruments should self restrict themselves to banks with fewer available slots to save the limited big banks for songs that need them.
 
-3) Songs that do not require percussion, only regular instruments, can go in any bank with enough free instrument slots (+30), but banks that require percussion kits are more limited (17). Therefore, songs that do not require percussion kits should self restrict themselves to banks that have less useful percussion sets first.
+3) Songs that do not require percussion kits, only regular instruments, can go in any bank with enough free instrument slots (+30), but banks that require percussion kits are more limited (17). Therefore, songs that do not require percussion kits should self restrict themselves to banks that have less useful percussion sets first (or use one of the common orchestral kit sets).
 
-4) I avoid filling banks to the brim, all 15 instruments and a kit, because (while I have no evidence) I believe having each song and fanfare using different and full banks causes issues with the sound engine. In vanilla MM often the combat music and the BGM use the same instrument set, needing to load two separate sets might require more ram, and might be the cause of BGM death.
+4) I avoid filling banks to the brim, all 15 instruments and a kit, because (while I have no evidence) I believe having each song and fanfare using different and full banks causes issues with the sound engine. In vanilla MM often the combat music and the BGM use the same instrument set, needing to load two separate sets might require more ram, and might be the cause of BGM death. (This is a soft rule, feel free to bend it)
 
-Logically what follows from the above is that I never use 28, which is the only completely empty slot with no percussion or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options.
+Logically what follows from the above is that I never use 28 (to keep it free), which is the only completely empty slot with no percussion or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options. I do focus too much on sets in the middle, sets that have 6-10 instruments available, so feel free to dip a bit higher from time to time
 
 ### Stuff-able banks sorted by percussion and slot
 
-Weird percussion set banks: (useless/rare perc kits, for music that doesn't need one)  
+Conga kit banks: (useless/rare perc kits, for music that doesn't need one)  
 0C: 9 slots + guitar + accordion + bass + t2  
-0E: 9 slots + string + flute + dulcimer  
 0B: 12 slots + guitar   
+
+Chimes and Gong kit bank:    
+0E: 9 slots + string + flute + dulcimer  
+
+Tambourine and drum sets:  
+19: 1 slots (just no, don't bother)   
+05: 7 slots  
+04: 10 slots  
+
+The three kits above are the least useful as percussion kits: Tambourine is its own instrument, so is chimes and gong, and once I separate the two other pieces of Conga kit, it will be fairly useless.
 
 Orchestra Kit:  
 03: FULL  
@@ -88,14 +97,7 @@ Drum kit with "acoustic bass drum":
 Drum kit with "regular bass drum":  
 13: 2 slots + bass + guitar    
 
-Tambourine and drum sets:  
-19: 1 slots (just no, don't bother)   
-05: 7 slots  
-04: 10 slots  
-
-Because there are only 2 Tambourine sets that can be stuffed, they get overused, I think those two are the most stuffed sets in my conversions, pick at least one set without a percussion kit and add tamb to it as a backup to avoid starvation.
-
-instrument sets without a percussion kit:     
+Instrument Sets without a Percussion kit:     
 07: 5 slots + string  
 15: 5 slots + fchoir  
 17: 5 slots + piano  
