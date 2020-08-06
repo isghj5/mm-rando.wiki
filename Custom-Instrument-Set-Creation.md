@@ -39,7 +39,7 @@ Your song should NEVER need more than 15 instruments because it can only have 15
 
 ## Step 2: Looking for a good candidate replacement set
 
-Instrument reference here https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference   
+Vanilla Bank and Instrument reference here https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference   
 
 Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
 
