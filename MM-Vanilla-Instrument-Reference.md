@@ -845,7 +845,7 @@ Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named aft
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum.
+We're not sure what the instrument really is, Jazz Guitar is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum.
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate.
 
@@ -857,7 +857,9 @@ Dulcimer/Santoor/Koto has two samples, the upper sample is played like a dulcime
 
 Bank 0x13 has three pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
 
-When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack. You can see this in Seq64 by loading the bank and looking at the envelope and the instrument meta data in the audiobank tab. 
+When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack. The differences are always fairly minor, you might not notice unless a song is very string heavy/focused. You can see this in Seq64 by loading the bank and looking at the envelope and the instrument meta data in the audiobank tab. 
+
+Drum naming is fubar, if you have a better recommendation please feel free to offer some.
 
 ## Wave Instruments
 
