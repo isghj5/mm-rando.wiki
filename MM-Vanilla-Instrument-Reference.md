@@ -6,6 +6,8 @@ Here is the new updated list of all instruments available:
 
 [PRESS HERE TO SKIP TO BANK 3](https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference#bank-0x03-general-orchestral--termina-field) 
 
+[PRESS HERE TO SKIP TO PERCUSSION REFERENCE](https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference#percussion-kits) 
+
 ### Bank 0x00  
 (mostly sound effects, some have multiple instrument samples at different octaves)   
   00 dusty footsteps high: taps  
@@ -584,9 +586,9 @@ f Wind
     
 ### Bank 0x1A (Cave)    
 0 Deep Wind    
-1 Surreal Pad (Metal drum in echo chamber)    
+1 Pit Hit (Metal drum in echo chamber)    
 2 Tang/Metal Hit    
-3 Cave Pad    
+3 Cave Pad (Infamous cave sound)   
     
 ### Bank 0x1B (Mask Salesman theme)    
 0 Sleighbells    
@@ -807,7 +809,11 @@ Percussion Sets :
   27: ...  
   28: ...  
 
-
+For Orchestral Kit (most common percussion kit used in the game, like in 0x03):
+* G4 and higher is Timpani
+* G3+ is Crash
+* D3+ is Acoustic snare 
+* Bottom drum is the same bass drum in Tijo's drums
 
 For Drum kit alt used in (first half of credits 0x24)
 * Ride Cymbal: A#3 and North  
@@ -818,11 +824,10 @@ For Drum kit alt used in (first half of credits 0x24)
 
 Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (Indigo-Gos band 0x13).
 
-For Orchestral Kit (most common percussion kit used in the game, like in 0x03):
-* G4 and higher is Timpani
-* G3+ is Crash
-* D3+ is Acoustic snare 
-* Bottom is a similar bass drum to Tijo's drum
+For Tambourine kit (used in clocktown 0x19):
+* D4 and above is Tambourine 
+* C4/C#4 are Snare
+* Bottom is an unknown drum, starting drum of CTD1 theme
 
 For Conga kit (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
@@ -830,18 +835,13 @@ For Conga kit (used in Zora Hall 0x0B):
 * G3+ is a hollow sort of drum (softer)
 * Bottom is a deep and rough drum, like the big drum Bongo-Bongo starts playing in the shadow temple boss fight
 
-For Tambourine kit (used in clocktown 0x19):
-* D4 and above is Tambourine 
-* C4/C#4 are Snare
-* Bottom is an unknown drum, starting drum of CTD1 theme
-
 For Chimes/Gong there are only those two instruments, separated at F4/G4 (Konami and Kotaku 0x0E)
 
 ## Instrument Notes
 
 Some instruments are named after the closest sounding instrument known to us, some are named after the name of the actual sample that was used to make the instrument.
 
-Iceland, Fantasia, the "Ethnic" items are mostly named after their samples
+Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named after their samples
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
@@ -853,16 +853,20 @@ Sleighbells is not quite accurate, there is a east asian instrument alternative 
 
 Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played.
 
-When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack.
+Dulcimer/Santoor/Koto has two samples, the upper sample is played like a dulcimer in OOT:Market place music, but the lower sample is played and sounds completely different, I'm not sure what the instrument is. In Kotake/Koume its played like a mandoline or a marxophone, but too low of an octave, and it sounds like it has a drone string embedded per note. CDI-Fails used only the lower sample in his Dawn and Dusk song: Dusk gardens, but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
+
+Bank 0x13 has three pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
+
+When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack. You can see this in Seq64 by loading the bank and looking at the envelope and the instrument meta data in the audiobank tab. 
 
 ## Wave Instruments
 
-The wave instruments seem to be static across all instrument sets:
+The wave instruments seem to be static across all instrument sets, you can index them and use them regardless of what the assigned instrument set is.
 
 80: Saw wave (low to high)   
 81: Triangle wave   
 82: Sin wave   
-83: Step wave? (Zero, Medium, High, Medium, Zero, like Ziggurat)   
+83: Step wave? (Negative -> Zero -> High -> Zero -> Negative (repeat), like a Ziggurat)   
 84: buzz (no wave, random?)   
 85: buzz (no wave, random?)   
 86: Pulse wave - low duty pulse (~1/7 ?)   
