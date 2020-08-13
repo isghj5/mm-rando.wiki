@@ -1,6 +1,6 @@
 MMR Custom Instrument Set Creation
 
-Isghj - 2020-07-10    
+Isghj - 2020-08-13    
 
 So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
 
@@ -14,7 +14,7 @@ seq64 found here: https://github.com/sauraen/seq64
 
 We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
 
-Updated RomDesc: https://mega.nz/file/zWYRAAAD#9By3GZz1iieA7l0FAdDCAJYbKVdN-Da2TN3NgecgBDk
+Updated RomDesc: https://mega.nz/file/iTZmlaYA#CKB7nQUSWsPOxqFbqIYm7qQTmaiy81q3dD5rvUV6yVI
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
