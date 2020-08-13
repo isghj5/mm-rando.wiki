@@ -13,18 +13,20 @@ Here is the new updated list of all instruments available:
   00 dusty footsteps high: taps  
   01 sandy footsteps  
   02 road footsteps  
+  03 wet footsteps   
+  04 splashy footsteps   
   05 dirty footsteps.. 2?  
   07 unknown basey footsteps  
   08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light
   09 Low Splash? High: Scratch  
   0b soft dull drum, might be the kick actually high: arrow into soft wood   
-  0c splash or spray  
-  0d ? 
-  0e ?
-  0f high: geurdo wind low: cracking egg, or scratchy insect  
-  10 ? spray?  
-  11 ?
-  12 ?
+  0c splash or spray    
+  0d dirty shaker/ running sand     
+  0e leaver sand dig?     
+  0f high: geurdo wind low: cracking egg, or scratchy insect   
+  10 monster on sand     
+  11 wave crashing?     
+  12 small splash?
   13 big splash  
   14 high swim sfx  
   15 high is race start gun (Gunshot), low weird drum  
@@ -520,7 +522,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 4 Deep Wind    
 5     
 6 Tang/Metal Hit     
-7 Snowhead Guitar 1    
+7 Snowhead Guitar 1 (Same as Above)    
 8 Snowhead Guitar 2 (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
@@ -534,13 +536,13 @@ Jazz Guitar
 2 Cowbell    
 3 Chink (Synthy sfx)    
 4 Electric Piano/Organ (Pad_Bass)    
-5 Electric Piano/Organ (Pad_Bass)   
+5 Electric Piano/Organ (Pad_Bass) (Same as Above)   
 6 Industrial Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead bizare instrument)    
     
-### Bank 0x17 (Astral Obvservatory/Final Hours)    
-0 Synth Strings    
-1 Synth Strings     
+### Bank 0x17 (Astral Observatory/Final Hours)    
+0 Synth Strings 1 (High Release)   
+1 Synth Strings 2    
 2 Iceland    
 3 Harpsichord    
 4 Tang/Metal Hit    
@@ -551,8 +553,8 @@ Jazz Guitar
 9     
 a     
 b     
-c Piano    
-d Piano    
+c Piano 1 (High Release, Moved Split Point, one more decay)  
+d Piano 2   
     
 ### Bank 0x18 (Sword School)    
 0     
@@ -579,7 +581,7 @@ a Sleighbells
 8 Guitar (Nylon)    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)   
 c Fem Choir    
 d Male Choir    
 e Elves (reversed voices used in inverted stone tower)   
@@ -609,7 +611,7 @@ f Wind
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)    
     
 ### Bank 0x1D (Great Bay Coast)    
 0 Jazz Guitar (hum)    
@@ -632,8 +634,8 @@ a Strings Ensemble
 4 Electric Piano/Organ (Pad_Bass)   
 5 Male Choir    
 6 Piccolo/Flute    
-7 Romani/Lulu Voice    
-8 Romani/Lulu Voice    
+7 Romani/Lulu Voice (Release: 248)    
+8 Romani/Lulu Voice (Release: 247)   
 
 ### Bank 0x1F (Dancing Practice)    
 0     
@@ -650,7 +652,7 @@ a Strings Ensemble
 1 Saxophone    
 2     
 3 Guitar (Nylon)    
-4 Jazz Guitar Alt 2    
+4 Snowhead Guitar    
 5     
 6     
 7     
@@ -675,7 +677,7 @@ f Tambourine Kit (tamb/snare/drum)
 8 Glockenspiel    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)    
 c Pizzicato    
 d Giant Voice    
 e Harp    
@@ -697,7 +699,7 @@ f Male Choir
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)    
 c Pizzicato    
 d Bagpipes    
 e Harp    
@@ -715,10 +717,10 @@ f Gong kit (ding/gong/gong)
 8 Fiddle    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)    
 c     
-d Romani/Lulu Voice    
-e Romani/Lulu Voice    
+d Romani/Lulu Voice (Release: 248)   
+e Romani/Lulu Voice (Release: 247)    
 f     
     
 ### Bank 0x25 (Credits bank 2)    
@@ -733,8 +735,8 @@ f
 8 Fiddle    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
-c Fem Choir    
+b Strings Ensemble (Same as Above)   
+c Female Choir    
 d     
 e Harp    
 f     
