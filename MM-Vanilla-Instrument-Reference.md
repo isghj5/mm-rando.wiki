@@ -464,7 +464,7 @@ f
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)   
 c Marimba/Xylophone    
 d Synth Strings    
 e Harp    
@@ -476,7 +476,7 @@ f Piano
 2 Guitar (Nylon)    
 3 Drum    
 4 Strings Ensemble    
-5 Strings Ensemble    
+5 Strings Ensemble (Same as Above)   
 6 Pizzicato    
 7 Harp    
 8 Baby Goron Singing Voice    
@@ -500,8 +500,8 @@ c Giant Voice
 a Cowbell/Tin Drum    
 b Piano 2   
 c Piano 3    
-d Romani/Lulu Voice    
-e Romani/Lulu Voice    
+d Romani/Lulu Voice 1 (Release: 248)   
+e Romani/Lulu Voice 2 (Release: 247)   
 These three pianos are all slightly different, b and c share an envelope, and all three have different splits between the lowest and second sample    
 
 ### Bank 0x14 (Woodfall Temple)    
@@ -516,17 +516,18 @@ These three pianos are all slightly different, b and c share an envelope, and al
 0 Fantasia    
 1     
 2 Wind    
-3 Jazz Guitar 2 1   
+3 Snowhead Guitar 1   
 4 Deep Wind    
 5     
 6 Tang/Metal Hit     
-7 Jazz Guitar 2 2    
-8 Jazz Guitar 2 3    
+7 Snowhead Guitar 1    
+8 Snowhead Guitar 2 (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
 c Female Choir    
-    
+Jazz Guitar
+
 ### Bank 0x16 (Aliens)    
 0 Wind    
 1 Metal Hit (Bell/Gong)    
