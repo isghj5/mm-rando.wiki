@@ -270,7 +270,7 @@ Here is the new updated list of all instruments available:
 8 Glockenspiel    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)   
 c Pizzicato    
 d Piano    
 e Harp    
@@ -294,11 +294,11 @@ c Pizzicato
 ### Bank 0x05 (Minigame music)    
 0 Harmonica    
 1 Guitar (Nylon)    
-2 Guitar (Nylon)    
+2 Guitar (Nylon)(Same as Above)    
 3 Ocarina    
 4 Glockenspiel    
 5 Accordion    
-6 Accordion    
+6 Accordion (Same as Above)   
 7 Tuba    
     
 ### Bank 0x06 (Fairy Fountain)    
@@ -354,17 +354,17 @@ e Fiddle
     
 ### Bank 0x09 (Breman Mask)    
 0 Harp    
-1 Harp    
+1 Harp (Same as Above)   
 2     
 3     
-4 Strings Ensemble    
+4 Strings Ensemble 1 (High Attack)  
 5 Ocarina    
 6     
 7     
 8 Glockenspiel    
 9     
-a Strings Ensemble    
-b Strings Ensemble    
+a Strings Ensemble 2   
+b Strings Ensemble 2   
 c Pizzicato    
     
 ### Bank 0x0A (Minigame Shop Ambience)    
@@ -743,7 +743,7 @@ f
  1 Conga/Slap (not whole kit, just slap and Conga drum)  
  2 Cuica   
  3 Kalimba   
- 4 Kalimba   
+ 4 Kalimba (Same as Above)  
 
 ### Bank 27 (GuruGuru's theme)   
   0   
