@@ -305,15 +305,15 @@ c Pizzicato
 0 Harp    
 1 Harp    
 2 Harp    
-3 Harp    
-4 Strings Ensemble    
+3 Harp 2 (Upper Sample Only)   
+4 Strings Ensemble 1 (High Attack)  
 5 Ocarina    
 6 Male Choir    
 7 Male Choir    
 8 Glockenspiel    
 9     
-a Strings Ensemble    
-b Strings Ensemble    
+a Strings Ensemble 2   
+b Strings Ensemble 2   
 c Pizzicato    
 
     
@@ -364,13 +364,13 @@ e Fiddle
 8 Glockenspiel    
 9     
 a Strings Ensemble 2   
-b Strings Ensemble 2   
+b Strings Ensemble 2 (Same as above)  
 c Pizzicato    
     
 ### Bank 0x0A (Minigame Shop Ambience)    
 0 Piccolo/Flute    
 1 Clarinet    
-2 Clarinet    
+2 Clarinet (Same as above)   
 3 Accordion    
 4 Glockenspiel    
 
@@ -410,11 +410,11 @@ a Cowbell
 4     
 5 Piccolo/Flute    
 6     
-7 Piccolo/Flute    
+7 Piccolo/Flute (Same as above)   
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as above)    
     
 ### Bank 0x0F (Fanfares)    
 0     
@@ -428,7 +428,7 @@ b Strings Ensemble
 8 Glockenspiel    
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as above)   
 c     
 d     
 e Harp    
