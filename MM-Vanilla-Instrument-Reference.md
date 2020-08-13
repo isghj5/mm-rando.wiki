@@ -303,26 +303,26 @@ c Pizzicato
     
 ### Bank 0x06 (Fairy Fountain)    
 0 Harp    
-1 Harp    
-2 Harp    
+1 Harp (Same as Above)   
+2 Harp (Same as Above)   
 3 Harp 2 (Upper Sample Only)   
 4 Strings Ensemble 1 (High Attack)  
 5 Ocarina    
 6 Male Choir    
-7 Male Choir    
+7 Male Choir (Same as Above)   
 8 Glockenspiel    
 9     
 a Strings Ensemble 2   
-b Strings Ensemble 2   
+b Strings Ensemble 2 (Same as Above)  
 c Pizzicato    
 
     
 ### Bank 0x07 (Romani Ranch)    
-0 Romani/Lulu Voice    
-1 Romani/Lulu Voice    
+0 Romani/Lulu Voice 1 (248)  
+1 Romani/Lulu Voice 2 (Incremental Release Increase: 247)  
 2 Jazz Guitar     
-3 Jazz Guitar (hum)    
-4 Jazz Guitar (hum)    
+3 Jazz Guitar (hum) (High Attack)   
+4 Jazz Guitar (hum) (High Attack) (Same as Above)  
 5     
 6     
 7     
@@ -330,14 +330,14 @@ c Pizzicato
 9     
 a     
 b Strings Ensemble    
-c Strings Ensemble    
+c Strings Ensemble (Same as Above)   
 d Fiddle    
-e Fiddle    
+e Fiddle (Same as Above)   
 f Cathedral Bell (Soft, non-looping) (UNUSED)   
     
 ### Bank 0x08 (Horse race)    
 0 Banjo    
-1 Banjo    
+1 Banjo (Same as Above)   
 2     
 3     
 4     
@@ -350,7 +350,7 @@ a
 b     
 c     
 d Fiddle    
-e Fiddle    
+e Fiddle (Same as Above)   
     
 ### Bank 0x09 (Breman Mask)    
 0 Harp    
@@ -446,7 +446,7 @@ f
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble    
+b Strings Ensemble (Same as Above)   
 c Pizzicato    
 d     
 e Harp    
