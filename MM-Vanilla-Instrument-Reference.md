@@ -493,7 +493,7 @@ c Giant Voice
 1 Saxophone    
 2 Plucked Bass    
 3 Guitar (Nylon)    
-4 Jazz Guitar 2    
+4 Snowhead Guitar    
 5 Bent Drum    
 6 Piano 1   
 7 Guitar (Nylon)    
@@ -528,7 +528,6 @@ These three pianos are all slightly different, b and c share an envelope, and al
 a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
 c Female Choir    
-Jazz Guitar
 
 ### Bank 0x16 (Aliens)    
 0 Wind    
@@ -848,13 +847,13 @@ Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named aft
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-We're not sure what the instrument really is, Jazz Guitar is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum.
+We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is an acceptable bass alternative.
 
-Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate.
+Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
 
-Sleighbells is not quite accurate, there is a east asian instrument alternative that I do not know the name of, but I use it as sleighbells.
+"Sleighbells" is not quite accurate, it's really an east asian instrument that I do not know the name of, but I use it as sleighbells.
 
-Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played.
+Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon".
 
 Dulcimer/Santoor/Koto has two samples, the upper sample is played like a dulcimer in OOT:Market place music, but the lower sample is played and sounds completely different, I'm not sure what the instrument is. In Kotake/Koume its played like a mandoline or a marxophone, but too low of an octave, and it sounds like it has a drone string embedded per note. CDI-Fails used only the lower sample in his Dawn and Dusk song: Dusk gardens, but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
 
@@ -862,7 +861,7 @@ Bank 0x13 has three pianos, where B and C use a different envelope from 6, and a
 
 When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack. The differences are always fairly minor, you might not notice unless a song is very string heavy/focused. You can see this in Seq64 by loading the bank and looking at the envelope and the instrument meta data in the audiobank tab. 
 
-Drum naming is fubar, if you have a better recommendation please feel free to offer some.
+Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
 ## Wave Instruments
 
