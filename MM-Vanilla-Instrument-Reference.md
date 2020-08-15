@@ -17,24 +17,24 @@ Here is the new updated list of all instruments available:
   04 splashy footsteps   
   05 dirty footsteps.. 2?  
   07 unknown basey footsteps  
-  08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light
+  08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light    
   09 Low Splash? High: Scratch  
-  0A Dusty kicking footstep (fast, slightly sliding in the dirt/dust)
-  0B soft dull drum, might be the kick actually high: arrow into soft wood   
+  0A Dusty kicking footstep (fast, slightly sliding in the dirt/dust)    
+  0B soft dull drum, might be the kick actually high: arrow into soft wood    
   0C splash or spray    
   0D dirty shaker/ running sand     
   0E leaver sand dig?     
   0f high: geurdo wind low: cracking egg, or scratchy insect   
   10 monster on sand     
-  11 wave crashing?     
-  12 small splash?
-  13 big splash  
-  14 high swim sfx  
+  11 wave crashing?      
+  12 small splash?   
+  13 big splash   
+  14 high swim sfx   
   15 high is race start gun (Gunshot), low weird drum  
   16 is woody kind of percussion  
-  18 Low: is fairy flying sfx, High: tatl teaching you bell  
+  18 Low: is fairy flying sfx, High: tatl teaching you bell   
   19 Two different stepping sfx?  
-  1A Two different sword clang  
+  1A Two different sword clang   
   1B is DJ record stratch (or sounds like it) no its the boomerang I think  
   1C Locking mechanism, clicking  
   1D is Sword unshieth, or sword sharpening  
@@ -45,14 +45,14 @@ Here is the new updated list of all instruments available:
   22 high is bird cry? mid is chain being drawn  
   23 Low Bombchu Fuse, high: Bombchu running  
   24 Bank Stamp on skin  
-  26 Festival Hammer on wood
+  26 Festival Hammer on wood   
   27 is something flying through the air, or a likelike   
   28 is crunchy metal on rock  
   29 is whip sound effect, high is twiangy flutey string?  
   2A is robotic buzzing, insect like?  
   2B high is clock tick during double time, low is another footstep?  
   2C is lens of truth, high is another fling/flying sfx  
-  2D Two different door samples
+  2D Two different door samples    
   2E is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
   2F Explosion  
   30 Horse Galloping     
@@ -78,19 +78,19 @@ Here is the new updated list of all instruments available:
   44 Glass Hum, (D7 sounds like the first note of cave exit)  
   45 is great fairy smaller circling inside of the fairy fountain  
   46 is electric sound effect, and pot smash  
-  47 Water Droplet, used for water temple boss, maybe under clocktown  
-  48 is under water water temple boss camera sound effect  
-  49 Low: Fireplace fire, High: Cow Mooing
-  4A high is thunder and lightning, low end is balloon being inflated  
+  47 Water Droplet, used for water temple boss, maybe under clocktown    
+  48 is under water water temple boss camera sound effect   
+  49 Low: Fireplace fire, High: Cow Mooing    
+  4A high is thunder and lightning, low end is balloon being inflated   
   4B Another door mechanical mechanism   
   4C Gate closing   
   4D is background supressive ambience, high is motor?    
   4E Two samples of cloth (Flag/Cape) fluttering  
-  4F low: arguing, I think its mayor meeting, high: ice shatter  
-  50 is some sort of tearing stratching sound  
+  4F low: arguing, I think its mayor meeting, high: ice shatter   
+  50 is some sort of tearing stratching sound   
   51 low: dodongo fire groan, high: dog wuf  
   52 Whistling, flutey, old recording?   
-  53 Accordion
+  53 Accordion    
   54 boop percussion thing, like a soft harp    
   55 Romani Singing    
   56 Tatl bell when she teaches you Oath    
@@ -103,15 +103,15 @@ Here is the new updated list of all instruments available:
   5D Mikau's Guitar    
   5E Deku Link's Trumpets    
   5F Frog croak   
-  61 low: Beaver talking, high: bird sfx   
-  62 Grandmother clock chime  
-  63 Wave Crashing on the seashore   
+  61 low: Beaver talking, high: bird sfx    
+  62 Grandmother clock chime   
+  63 Wave Crashing on the seashore    
   64 Cathedral bell (Harsh/Looping)   
   65 Eagle/Seagull  
   66 Orchestra Timpani   
   67 Glass/Ice Shatter   
   68 is snow footstep crunch  
-  69 arwing easter egg beam pew  
+  69 arwing easter egg beam pew   
   6A bubble pop high is swallowing?  
   6B is monkey bep, high is monkey scream   
   6C low: engine, bombchu? high: ???    
@@ -120,9 +120,9 @@ Here is the new updated list of all instruments available:
   6F skid sound effect? sounds like multiuse  
   70 egg crack, oot mini spiders  
   71 is small drum used by elder goron   
-  72 Giant singing  
-  73 Piano (without lowest sample)  
-  74 Bass (Down Tuned 2 octaves) 
+  72 Giant singing   
+  73 Piano (without lowest sample)   
+  74 Bass (Down Tuned 2 octaves)   
   75 Asian gong   
   76 Creaking metal leaver in great bay temple   
   77 Flute   
