@@ -543,12 +543,12 @@ c Female Choir
 4 Electric Piano/Organ (Pad_Bass)    
 5 Electric Piano/Organ (Pad_Bass) (Same as Above)   
 6 Industrial Pad (SYN_127 sample)    
-7 Synth Bass (Aliens Lead bizare instrument)    
+7 Synth Bass (Aliens Lead Techno instrument)    
     
 ### Bank 0x17 (Astral Observatory/Final Hours)    
 0 Synth Strings 1 (High Release)   
 1 Synth Strings 2    
-2 Iceland    
+2 Iceland (Infamous Final Hours Sound)    
 3 Harpsichord    
 4 Tang/Metal Hit    
 5 Strings Ensemble    
@@ -833,6 +833,7 @@ For Drum kit alt used in (first half of credits 0x24)
 Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (Indigo-Gos band 0x13).
 
 For Tambourine kit (used in clocktown 0x19):
+* (pitch bending makes it sound like there is a fourth sample here, but only three)
 * D4 and above is Tambourine 
 * C4/C#4 are Snare
 * Bottom is an unknown drum, starting drum of CTD1 theme
@@ -849,23 +850,21 @@ For Chimes/Gong there are only those two instruments, separated at F4/G4 (Konami
 
 Some instruments are named after the closest sounding instrument known to us, some are named after the name of the actual sample that was used to make the instrument.
 
-Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named after their samples
+Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named after their samples, I didn't name them.
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiney hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is an acceptable bass alternative.
+We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is possibly an acceptable bass alternative.
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
 
-"Sleighbells" is not quite accurate, it's really an east asian instrument that I do not know the name of, but I use it as sleighbells.
+"Sleighbells" is not quite accurate, it's really an East Asian instrument that I do not know the name of (makes me think of kabuki or ninjas), but I use it as Sleighbells.
 
-Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon".
+Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon". Deathbasket, the one who first explored the list, called it "English Horn" and later when asked again said she thought it might be related to the Oboe d'amore.
 
 Dulcimer/Santoor/Koto has two samples, the upper sample is played like a dulcimer in OOT:Market place music, but the lower sample is played and sounds completely different, I'm not sure what the instrument is. In Kotake/Koume its played like a mandoline or a marxophone, but too low of an octave, and it sounds like it has a drone string embedded per note. CDI-Fails used only the lower sample in his Dawn and Dusk song: Dusk gardens, but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
 
-Bank 0x13 has three pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
-
-When you see two strings in a bank, sometimes they are exactly the same, sometimes one has higher release, sometimes one has higher attack. The differences are always fairly minor, you might not notice unless a song is very string heavy/focused. You can see this in Seq64 by loading the bank and looking at the envelope and the instrument meta data in the audiobank tab. 
+Bank 0x13 has three different pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
 
 Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
@@ -885,7 +884,7 @@ The wave instruments seem to be static across all instrument sets, you can index
 89: buzz (~60% duty)   
 8A: buzz (~70% duty) ( might be a different sample but same duty as above)   
 8B: Softer low to high saw? The low only goes to ~50% volume   
-8C: Fluctuating mix of waves, cycles from saw to square to buzz   
+8C: Fluctuating mix of waves, cycles from saw to square to buzz, repeating   
 8D: Buzz   
 8E: Sharp Buzz   
 8F: (Quiet) Step wave, all positive, with a down notch in the middle   
