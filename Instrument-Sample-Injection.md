@@ -67,4 +67,4 @@ I have only attempted to rip one sample from SM64: Dx7, the lead instrument of D
 
 ### New Custom samples from scratch
 
-Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data.
+Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data. edit: OR THE SOUNDTOOLS IS A LYING CUNT and doesn't actually create real predictors, just guesses them, and thats why some sounds sound like garbage in soundtool. Great.
