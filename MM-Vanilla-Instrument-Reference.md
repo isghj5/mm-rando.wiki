@@ -283,7 +283,8 @@ c Pizzicato
 d Piano    
 e Harp    
 f Marimba/Xylophone    
-    
+**Percussion Kit:** Orchestra Kit      
+
 ### Bank 0x04 (Lost Woods music)    
 0 Dulcimer/Santoor (UNUSED)   
 1 Ocarina    
@@ -298,6 +299,7 @@ f Marimba/Xylophone
 a     
 b     
 c Pizzicato    
+**Percussion Kit:** Tambourine Kit      
      
 ### Bank 0x05 (Minigame music)    
 0 Harmonica    
@@ -308,6 +310,7 @@ c Pizzicato
 5 Accordion    
 6 Accordion (Same as Above)   
 7 Tuba    
+**Percussion Kit:** Tambourine Kit      
     
 ### Bank 0x06 (Fairy Fountain)    
 0 Harp    
@@ -323,7 +326,7 @@ c Pizzicato
 a Strings Ensemble 2   
 b Strings Ensemble 2 (Same as Above)  
 c Pizzicato    
-
+**Percussion Kit:** Orchestra Kit      
     
 ### Bank 0x07 (Romani Ranch)    
 0 Romani/Lulu Voice 1 (248)  
@@ -341,7 +344,8 @@ b Strings Ensemble
 c Strings Ensemble (Same as Above)   
 d Fiddle    
 e Fiddle (Same as Above)   
-f Cathedral Bell (Soft, non-looping) (UNUSED)   
+f Cathedral Bell (Soft, non-looping) (UNUSED)     
+**Percussion Kit:** < Empty >       
     
 ### Bank 0x08 (Horse race)    
 0 Banjo    
@@ -358,7 +362,8 @@ a
 b     
 c     
 d Fiddle    
-e Fiddle (Same as Above)   
+e Fiddle (Same as Above)     
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x09 (Breman Mask)    
 0 Harp    
@@ -374,20 +379,21 @@ e Fiddle (Same as Above)
 a Strings Ensemble 2   
 b Strings Ensemble 2 (Same as above)  
 c Pizzicato    
-    
+**Percussion Kit:** Orchestra Kit           
+
 ### Bank 0x0A (Minigame Shop Ambience)    
 0 Piccolo/Flute    
 1 Clarinet    
 2 Clarinet (Same as above)   
 3 Accordion    
 4 Glockenspiel    
-
+**Percussion Kit:** Orchestra Kit           
     
 ### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
 1 Surreal Pad (Best Service Giga Pack Pad 36 C4 Sample)    
 2 Guitar (Nylon)    
-
+**Percussion Kit:** Conga Kit           
     
 ### Bank 0x0C (Shop music)    
 0 Guitar (Nylon)    
@@ -401,7 +407,7 @@ c Pizzicato
 8     
 9     
 a Cowbell    
-
+**Percussion Kit:** Conga Kit           
     
 ### Bank 0x0D (Curiosity Shop)    
 0 Dulcimer/Santoor    
@@ -409,6 +415,7 @@ a Cowbell
 2     
 3 Bent Drum    
 4 Chimes/Gong    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x0E (Kotake/Koume)    
 0 Dulcimer/Santoor    
@@ -423,6 +430,7 @@ a Cowbell
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as above)    
+**Percussion Kit:** Chimes and Gong Kit          
     
 ### Bank 0x0F (Fanfares)    
 0     
@@ -441,6 +449,7 @@ c
 d     
 e Harp    
 f     
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x10 (Would you like to hear that again?)    
 0     
@@ -459,6 +468,7 @@ c Pizzicato
 d     
 e Harp    
 f     
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x11 (Majora's Mask theme)    
 0 Gong Mix (ding/gong/gong)    
@@ -477,6 +487,7 @@ c Marimba/Xylophone
 d Synth Strings    
 e Harp    
 f Piano    
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x12 (Giants theme)    
 0 Ocarina    
@@ -492,7 +503,7 @@ f Piano
 a Male Choir    
 b Female Choir    
 c Giant Voice    
-
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x13 (Zora's music)    
 0 Bass    
@@ -511,6 +522,7 @@ c Piano 3
 d Romani/Lulu Voice 1 (Release: 248)   
 e Romani/Lulu Voice 2 (Release: 247)   
 These three pianos are all slightly different, b and c share an envelope, and all three have different splits between the lowest and second sample    
+**Percussion Kit:** Drum Kit (Tijo's Drums)          
 
 ### Bank 0x14 (Woodfall Temple)    
 0 Two similar drums, Wood     
@@ -519,6 +531,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 3 Forest Tamborine/ Echo Brush         
 4 Awk Bird (Monster noise)    
 5 Ethnic Singer    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x15 (Snowhead Temple)    
 0 Fantasia    
@@ -534,6 +547,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked E Bass    
 c Female Choir    
+**Percussion Kit:** < Empty >          
 
 ### Bank 0x16 (Aliens)    
 0 Wind    
@@ -544,6 +558,7 @@ c Female Choir
 5 Electric Piano/Organ (Pad_Bass) (Same as Above)   
 6 Industrial Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead Techno instrument)    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x17 (Astral Observatory/Final Hours)    
 0 Synth Strings 1 (High Release)   
@@ -560,6 +575,7 @@ a
 b     
 c Piano 1 (High Release, Moved Split Point, one more decay)  
 d Piano 2   
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x18 (Sword School)    
 0     
@@ -573,6 +589,7 @@ d Piano 2
 8     
 9     
 a Sleighbells     
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x19 (Clocktown/Stonetower)    
 0 Dulcimer/Santoor    
@@ -591,18 +608,21 @@ c Fem Choir
 d Male Choir    
 e Elves (reversed voices used in inverted stone tower)   
 f Wind    
+**Percussion Kit:** Tambourine Kit          
     
 ### Bank 0x1A (Cave)    
 0 Deep Wind    
 1 Pit Hit (Metal drum in echo chamber)    
 2 Tang/Metal Hit    
 3 Cave Pad (Infamous cave sound)   
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x1B (Mask Salesman theme)    
 0 Sleighbells    
 1 Bagpipes    
 2 Cowbell    
 3 Banjo     
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x1C (Southern Swamp)    
 0 Dulcimer/Santoor    
@@ -617,6 +637,7 @@ f Wind
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x1D (Great Bay Coast)    
 0 Jazz Guitar (hum)    
@@ -630,6 +651,7 @@ b Strings Ensemble (Same as Above)
 8     
 9     
 a Strings Ensemble    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x1E (Ikana Canyon)    
 0 Deep Wind    
@@ -641,6 +663,7 @@ a Strings Ensemble
 6 Piccolo/Flute    
 7 Romani/Lulu Voice (Release: 248)    
 8 Romani/Lulu Voice (Release: 247)   
+**Percussion Kit:** < Empty >          
 
 ### Bank 0x1F (Dancing Practice)    
 0     
@@ -651,6 +674,7 @@ a Strings Ensemble
 5 Cowbell    
 6 Accordion    
 7 Sitar    
+**Percussion Kit:** < Empty >          
     
 ### Bank 0x20 (Milk Bar)    
 0 Bass    
@@ -669,6 +693,7 @@ c Harpsichord
 d     
 e Glockenspiel    
 f Tambourine Kit (tamb/snare/drum)    
+**Percussion Kit:** Drum Kit Alternate           
     
 ### Bank 0x21 (Ikana castle)    
 0 Piccolo/Flute    
@@ -687,10 +712,12 @@ c Pizzicato
 d Giant Voice    
 e Harp    
 f Male Choir    
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x22 (Kamaro's Mask)    
 0 Piccolo/Flute    
-(yes it is that empty)
+**Percussion Kit:** < Empty >          
+(yes it is that empty)      
     
 ### Bank 0x23 (Intro music)    
 0 Piccolo/Flute    
@@ -709,6 +736,7 @@ c Pizzicato
 d Bagpipes    
 e Harp    
 f Gong kit (ding/gong/gong)    
+**Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x24 (Credit's bank 1)    
 0 Piccolo/Flute    
@@ -727,6 +755,7 @@ c
 d Romani/Lulu Voice (Release: 248)   
 e Romani/Lulu Voice (Release: 247)    
 f     
+**Percussion Kit:** Drum Kit Alternate           
     
 ### Bank 0x25 (Credits bank 2)    
 0 Piccolo/Flute    
@@ -745,6 +774,7 @@ c Female Choir
 d     
 e Harp    
 f     
+**Percussion Kit:** Orchestra Kit         
 
 ### Bank 0x26 (Goron city/race)   
  0 Bent Drum   
@@ -752,6 +782,7 @@ f
  2 Cuica   
  3 Kalimba   
  4 Kalimba (Same as Above)  
+**Percussion Kit:** < Empty >          
 
 ### Bank 27 (GuruGuru's theme)   
   0   
@@ -762,6 +793,7 @@ f
   5 Bent drum   
   6 Accordion   
   7 Sitar  
+**Percussion Kit:** < Empty >          
 
 ### Bank 0x28 
 Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
