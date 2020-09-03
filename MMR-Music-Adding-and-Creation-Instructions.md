@@ -110,11 +110,13 @@ Note: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0,
 # Step 3: Converting to zseq
 Now it's time for seq64. This program is a bit unintuitive to use, there are a lot of features we don't need, so I'll explain the exact steps you need to take.
 But first, if you intend to load the zseq into a game to make sure it sounds fine, which you should, you need to decompress your MM rom to 64MB or you cannot inject sequences into MM with seq64.
-There are several programs for decompressing OOT roms, but if you try to use them on MM some of them will fail. (one of them will make start button crash). The one I know works is NDEC.
+There are several programs for decompressing OOT roms, but if you try to use them on MM some of them will fail. (one of them will make start button crash). The one I know works is NDEC. A link was posted up at the pre-req part of this guide.
 
 ### Load the MM Romdesc 
 
-In seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
+In Seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
+
+The version that comes with Seq64 is old, I've fixed and added more content to my version which can be found in the audiobank guide, in the sidebar.
 
 [[images/romdesc_example.jpg]]
 
@@ -123,7 +125,7 @@ Now load your decompressed MM into the program with ROM->Load...
 
 ### Load your Midi into seq64 
 
-Switch to the Midi tab and import your midi with the purple Import MIDI button in the top left.
+Switch to the Midi tab and import your MIDI with the purple Import MIDI button in the top left.
 Switch to the Audioseq tab and you should see data in the middle under "Loaded Sequence" which means seq64 has already converted your midi to zSequence.
 
 [[images/load_midi.jpg]]
