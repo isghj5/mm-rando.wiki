@@ -1,5 +1,3 @@
-# MMR Sequence Music Creation Instructions  
-
 Adding new music to MMR is now easy: just drag and drop ZSEQ and MMRS music files into your Resources/music folder and MMR will automatically find and use them. You do **NOT** need to unpack MMRS files, treat them as a regular file and leave them intact.  
 
 Making new MMR music is much more involved: This is my attempt to document my own method, which might not be the most optimal, and in the future faster/easier methods might be available.   
@@ -8,7 +6,7 @@ A lot of info regarding zSequence and bank creation can be gleaned from this ins
 
 As of Sept/2020 Majora's Mask's game engine can only play two kinds of music: streamed ADPCM music and sequenced zSequence(.zseq) files. Considering the entire n64 MM rom is only 32MB, and the average Bandcamp mp3 music album is larger than that, ADPCM (compressed AIFF) is somewhere between MP3 and WAV, using streaming music is considered unacceptable (N64 emulators might take 256mb roms in theory, but most carts are locked to 64). zSequence is Nintendo's proprietary sequence format which is mostly compatible with MIDI, and one can be converted into the other with minimal data loss.  
 
-The tool we use to convert MIDI to zSequence is Seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. Seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.  
+The tool we use to convert MIDI to zSequence is Seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. Seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer. (A link to download is provided below)  
 
 The basic workflow follows:  
 1) Start by creating(or convert) a MIDI in a MIDI editor program  
@@ -18,6 +16,8 @@ The basic workflow follows:
  3a) create a custom instrument set if needed, to match the sequence  
 4) Save the file as a ZSEQ
 5) Pack/Name the file so that it is readable by the randomizer  
+
+(alternatively, once you learn custom instrument set creation I usually make the song first, but make the custom set before I export the midi, so I can set the instruments in FL studio instead of Seq64)
 
 There are several limitations to converting MIDI music to Zelda64:  
 
