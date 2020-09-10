@@ -353,7 +353,7 @@ f Cathedral Bell (Soft, non-looping) (UNUSED)
 2     
 3     
 4     
-5 Bass    
+5 Pizzicato Bass    
 6 Harmonica    
 7 Guitar (Nylon)    
 8     
