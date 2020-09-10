@@ -508,7 +508,7 @@ c Giant Voice
 ### Bank 0x13 (Zora's music)    
 0 Bass    
 1 Saxophone    
-2 Plucked Bass    
+2 Plucked Muted Bass    
 3 Guitar (Nylon)    
 4 Snowhead Guitar    
 5 Bent Drum    
@@ -545,7 +545,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 8 Snowhead Guitar 2 (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
-b Plucked E Bass    
+b Plucked Muted Bass    
 c Female Choir    
 **Percussion Kit:** < Empty >          
 
