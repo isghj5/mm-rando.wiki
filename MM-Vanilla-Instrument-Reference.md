@@ -353,7 +353,7 @@ f Cathedral Bell (Soft, non-looping) (UNUSED)
 2     
 3     
 4     
-5 Pizzicato Bass    
+5 Pizzicato Double Bass    
 6 Harmonica    
 7 Guitar (Nylon)    
 8     
@@ -398,7 +398,7 @@ c Pizzicato
 ### Bank 0x0C (Shop music)    
 0 Guitar (Nylon)    
 1 Accordion    
-2 Pizzicato Bass     
+2 Pizzicato Double Bass     
 3 Trombone    
 4 Trumpet    
 5     
