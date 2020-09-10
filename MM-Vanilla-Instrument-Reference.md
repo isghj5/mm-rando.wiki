@@ -398,7 +398,7 @@ c Pizzicato
 ### Bank 0x0C (Shop music)    
 0 Guitar (Nylon)    
 1 Accordion    
-2 Banjo Bass     
+2 Pizzicato Bass     
 3 Trombone    
 4 Trumpet    
 5     
@@ -886,9 +886,7 @@ Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named aft
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is possibly an acceptable bass alternative.
-
-The "Banjo bass" is called that because the highest notes (in the soundfont, might not exist in-game) gave off a banjo like twang, it's used as a bass in the shop music it's used for. Again, there is probably a better name, feel free to offer reasons to change it.
+We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is possibly an acceptable bass alternative. 
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
 
