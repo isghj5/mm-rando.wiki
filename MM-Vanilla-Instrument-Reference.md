@@ -721,18 +721,18 @@ f Male Choir
     
 ### Bank 0x23 (Intro music)    
 0 Piccolo/Flute    
-1 Oboe    
+1 Oboe (UNUSED)   
 2 Clarinet    
 3 Bagpipes    
-4 French Horn    
-5 Trumpet    
-6 Trombone    
+4 French Horn (UNUSED)   
+5 Trumpet (UNUSED)   
+6 Trombone (UNUSED)   
 7 Tuba    
 8     
 9     
 a Strings Ensemble    
-b Strings Ensemble (Same as Above)    
-c Pizzicato    
+b Strings Ensemble (Same as Above)   
+c Pizzicato (UNUSED)   
 d Bagpipes    
 e Harp    
 f Gong kit (ding/gong/gong)    
