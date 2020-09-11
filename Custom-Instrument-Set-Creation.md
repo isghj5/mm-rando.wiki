@@ -80,10 +80,10 @@ The three kits above are the least useful as percussion kits: Tambourine is its 
 Orchestra Kit:  
 03: FULL  
 21: FULL  
-23: 1 slot (lets not)  
 25: 2 slots + flute + guitar + accordion + string + fchoir + harp  
 11: 2 slots + string + guitar + piano + t2 + accordion  
 06: 3 slots + string + harp + pizz + glock  
+23: 6 slots + flute + strings + harp (unused instruments are replacable) 
 09: 7 slots + string + pizz + glock + harp   
 0F: 8 slots + string + harp + trumpet + trombone   
 1B: 11 slots  
