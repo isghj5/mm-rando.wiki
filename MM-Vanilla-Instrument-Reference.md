@@ -733,7 +733,7 @@ f Male Choir
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
 c Pizzicato (UNUSED)   
-d Bagpipes    
+d Bagpipes ALT (lower release)   
 e Harp    
 f Gong kit (ding/gong/gong)    
 **Percussion Kit:** Orchestra Kit          
