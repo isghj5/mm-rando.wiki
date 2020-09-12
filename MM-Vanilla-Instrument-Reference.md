@@ -344,7 +344,7 @@ b Strings Ensemble
 c Strings Ensemble (Same as Above)   
 d Fiddle    
 e Fiddle (Same as Above)   
-f Cathedral Bell (Soft, non-looping) (UNUSED)     
+f Clocktown Bell (Soft, non-looping) (UNUSED)     
 **Percussion Kit:** < Empty >       
     
 ### Bank 0x08 (Horse race)    
