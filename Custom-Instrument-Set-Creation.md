@@ -14,7 +14,7 @@ seq64 found here: https://github.com/sauraen/seq64
 
 We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
 
-Updated RomDesc: https://mega.nz/file/iTZmlaYA#CKB7nQUSWsPOxqFbqIYm7qQTmaiy81q3dD5rvUV6yVI
+Updated RomDesc: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
@@ -136,7 +136,7 @@ In the Audiobank tab, in the bottom left corner is a instrument set library, the
 
 [[images/add_instrument_from_rom.jpg]]
 
-If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: https://mega.nz/file/3K5mmara#6bvOh_PGJmZRHsO626Y45tuhy9qUhPOr7-7QgvFeU9U
+If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA
 
 However the instrument still needs to be assigned a instrument channel slot. When your song sequence says "This channel should use Piano" its really saying "This channel uses instrument number #3" which is assigned in a list of instruments, this list has to be set by us, new instruments are not automatically assigned a slot.
 
