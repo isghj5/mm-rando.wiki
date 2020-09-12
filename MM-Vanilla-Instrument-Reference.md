@@ -122,7 +122,7 @@ Here is the new updated list of all instruments available:
   71 is small drum used by elder goron   
   72 Giant singing   
   73 Piano (without lowest sample)   
-  74 Bass (Down Tuned 2 octaves)   
+  74 Acoustic Bass (Down Tuned 2 octaves)   
   75 Asian gong   
   76 Creaking metal leaver in great bay temple   
   77 Flute   
@@ -316,15 +316,15 @@ c Pizzicato
 0 Harp    
 1 Harp (Same as Above)   
 2 Harp (Same as Above)   
-3 Harp 2 (Upper Sample Only)   
-4 Strings Ensemble 1 (High Attack)  
+3 Harp ALT (Upper Sample Only)   
+4 Strings Ensemble ALT (High Attack)  
 5 Ocarina    
 6 Male Choir    
 7 Male Choir (Same as Above)   
 8 Glockenspiel    
 9     
-a Strings Ensemble 2   
-b Strings Ensemble 2 (Same as Above)  
+a Strings Ensemble    
+b Strings Ensemble   
 c Pizzicato    
 **Percussion Kit:** Orchestra Kit      
     
@@ -332,8 +332,8 @@ c Pizzicato
 0 Romani/Lulu Voice 1 (248)  
 1 Romani/Lulu Voice 2 (Incremental Release Increase: 247)  
 2 Jazz Guitar     
-3 Jazz Guitar (hum) (High Attack)   
-4 Jazz Guitar (hum) (High Attack) (Same as Above)  
+3 Jazz Guitar ALT (High Attack)   
+4 Jazz Guitar ALT (High Attack) (Same as Above)  
 5     
 6     
 7     
@@ -370,14 +370,14 @@ e Fiddle (Same as Above)
 1 Harp (Same as Above)   
 2     
 3     
-4 Strings Ensemble 1 (High Attack)  
+4 Strings Ensemble ALT (High Attack)  
 5 Ocarina    
 6     
 7     
 8 Glockenspiel    
 9     
-a Strings Ensemble 2   
-b Strings Ensemble 2 (Same as above)  
+a Strings Ensemble   
+b Strings Ensemble (Same as above)  
 c Pizzicato    
 **Percussion Kit:** Orchestra Kit           
 
@@ -506,19 +506,19 @@ c Giant Voice
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x13 (Zora's Band music)    
-0 Bass    
+0 Acoustic Bass    
 1 Saxophone    
 2 Plucked Muted Bass    
 3 Guitar (Nylon)    
 4 Snowhead Guitar    
 5 Bent Drum    
-6 Piano 1   
+6 Piano    
 7 Guitar (Nylon)    
 8     
 9     
 a Cowbell/Tin Drum    
-b Piano 2   
-c Piano 3    
+b Piano ALT    
+c Piano ALT 2    
 d Romani/Lulu Voice 1 (Release: 248)   
 e Romani/Lulu Voice 2 (Release: 247)   
 These three pianos are all slightly different, b and c share an envelope, and all three have different splits between the lowest and second sample    
@@ -537,12 +537,12 @@ These three pianos are all slightly different, b and c share an envelope, and al
 0 Fantasia    
 1     
 2 Wind    
-3 Snowhead Guitar 1   
+3 Snowhead Guitar   
 4 Deep Wind    
 5     
 6 Tang/Metal Hit     
-7 Snowhead Guitar 1 (Same as Above)    
-8 Snowhead Guitar 2 (More Release, Much lower Decay)   
+7 Snowhead Guitar (Same as Above)    
+8 Snowhead Guitar ALT (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
 b Plucked Muted Bass    
@@ -644,7 +644,7 @@ b Strings Ensemble (Same as Above)
 1     
 2     
 3 Steel drum    
-4 Bass    
+4 Acoustic Bass    
 5 Sitar    
 6     
 7     
@@ -677,7 +677,7 @@ a Strings Ensemble
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x20 (Milk Bar)    
-0 Bass    
+0 Acoustic Bass    
 1 Saxophone    
 2     
 3 Guitar (Nylon)    
@@ -740,7 +740,7 @@ f Gong kit (ding/gong/gong)
     
 ### Bank 0x24 (Credit's bank 1)    
 0 Piccolo/Flute    
-1 Bass    
+1 Acoustic Bass    
 2 Saxophone    
 3 Guitar (Nylon) (low tuning)    
 4 Tambourine Kit (tamb/snare/drum)    
