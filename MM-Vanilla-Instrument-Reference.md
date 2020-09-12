@@ -873,8 +873,8 @@ For Tambourine kit (used in clocktown 0x19):
 For Conga kit (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
 * D5+ is slap
-* G3+ is a hollow sort of drum (softer)
-* Bottom is a deep and rough drum, like the big drum Bongo-Bongo starts playing in the shadow temple boss fight
+* G3+ is a Conga drum (softer)
+* Deeper conga drum, like the big drum Bongo-Bongo starts playing in the shadow temple boss fight
 
 For Chimes/Gong there are only those two instruments, separated at F4/G4 (Konami and Kotaku 0x0E)
 
