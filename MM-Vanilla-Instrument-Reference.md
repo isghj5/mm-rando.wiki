@@ -640,7 +640,7 @@ b Strings Ensemble (Same as Above)
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x1D (Great Bay Coast)    
-0 Jazz Guitar (hum)    
+0 Jazz Guitar ALT (High attack)    
 1     
 2     
 3 Steel drum    
