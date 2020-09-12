@@ -671,7 +671,7 @@ a Strings Ensemble
 2 Bagpipes    
 3     
 4 Sleighbells    
-5 Cowbell    
+5 Bent Drum    
 6 Accordion    
 7 Sitar    
 **Percussion Kit:** < Empty >          
