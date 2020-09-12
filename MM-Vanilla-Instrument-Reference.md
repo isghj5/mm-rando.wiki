@@ -735,7 +735,7 @@ b Strings Ensemble (Same as Above)
 c Pizzicato (UNUSED)   
 d Bagpipes ALT (lower release)   
 e Harp    
-f Gong kit (ding/gong/gong)    
+f Chinese Gong Mix (hand/opera shaking/opera ringing)      
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x24 (Credit's bank 1)    
