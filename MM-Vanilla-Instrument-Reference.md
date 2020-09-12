@@ -505,7 +505,7 @@ b Female Choir
 c Giant Voice    
 **Percussion Kit:** < Empty >          
     
-### Bank 0x13 (Zora's music)    
+### Bank 0x13 (Zora's Band music)    
 0 Bass    
 1 Saxophone    
 2 Plucked Muted Bass    
