@@ -471,7 +471,7 @@ f
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x11 (Majora's Mask theme)    
-0 Gong Mix (ding/gong/gong)    
+0 Chinese Gong Mix (hand/opera shaking/opera ringing)    
 1 Bagpipes    
 2     
 3 Guitar (Nylon) (high)    
