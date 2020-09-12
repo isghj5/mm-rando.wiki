@@ -391,7 +391,7 @@ c Pizzicato
     
 ### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
-1 Surreal Pad (Best Service Giga Pack Pad 36 C4 Sample)    
+1 Voice Pad (Best Service Giga Pack Pad 36 C4 Sample)    
 2 Guitar (Nylon)    
 **Percussion Kit:** Conga Kit           
     
