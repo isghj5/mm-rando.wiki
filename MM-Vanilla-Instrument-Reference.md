@@ -568,7 +568,7 @@ c Female Choir
 4 Tang/Metal Hit    
 5 Strings Ensemble    
 6 Fantasia    
-7 Fem Choir    
+7 Female Choir    
 8     
 9     
 a     
@@ -604,7 +604,7 @@ a Sleighbells
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
-c Fem Choir    
+c Female Choir    
 d Male Choir    
 e Elves (reversed voices used in inverted stone tower)   
 f Wind    
@@ -698,7 +698,7 @@ f Tambourine Kit (tamb/snare/drum)
 ### Bank 0x21 (Ikana castle)    
 0 Piccolo/Flute    
 1 Oboe    
-2 Fem Choir    
+2 Female Choir    
 3 Bagpipes    
 4 French Horn    
 5 Trumpet    
