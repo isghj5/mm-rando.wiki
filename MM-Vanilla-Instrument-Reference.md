@@ -195,7 +195,7 @@ Here is the new updated list of all instruments available:
   3E Insect skittering or torch burning  
   3F Majora Wrath coming up for air (c6)  
   40 Gomess Birth by Bats  
-  41 Twinmold dies? Maybe a miniboss instead  
+  41 Bowser from SM64 pained scream after defeat, why in MM?
   42 Laughing, pitched up its the boo laughing from SM64...???  
   43 Hiploop charging you down sfx  
   44 Wizrobe running in place  
