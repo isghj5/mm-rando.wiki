@@ -411,7 +411,7 @@ a Cowbell
     
 ### Bank 0x0D (Curiosity Shop)    
 0 Dulcimer/Santoor    
-1 Ethnic Drum    
+1 Djembe Drum    
 2     
 3 Bent Drum    
 4 Chimes/Gong    
@@ -419,7 +419,7 @@ a Cowbell
     
 ### Bank 0x0E (Kotake/Koume)    
 0 Dulcimer/Santoor    
-1 Ethnic Drum    
+1 Djembe Drum    
 2     
 3     
 4     
@@ -667,7 +667,7 @@ a Strings Ensemble
 
 ### Bank 0x1F (Dancing Practice)    
 0     
-1 Ethnic Drums    
+1 Djembe Drum    
 2 Bagpipes    
 3     
 4 Sleighbells    
@@ -786,7 +786,7 @@ f
 
 ### Bank 27 (GuruGuru's theme)   
   0   
-  1 Ethnic drums  
+  1 Djembe Drum  
   2 Bagpipes  
   3   
   4 Sleighbells   
