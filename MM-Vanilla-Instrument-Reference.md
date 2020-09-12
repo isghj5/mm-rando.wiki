@@ -902,6 +902,8 @@ Bank 0x13 has three different pianos, where B and C use a different envelope fro
 
 Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
+Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
+
 ## Wave Instruments
 
 The wave instruments seem to be static across all instrument sets, you can index them and use them regardless of what the assigned instrument set is.
