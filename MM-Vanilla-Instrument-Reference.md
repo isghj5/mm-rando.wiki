@@ -888,6 +888,8 @@ https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
 We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is possibly an acceptable bass alternative. 
 
+The electric piano/organ sounds organ-ish at lower notes, piano ish at higher pitches, but gets used as a really weird synth ambience in ikana canyon
+
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
 
 "Sleighbells" is not quite accurate, it's really an East Asian instrument that I do not know the name of (makes me think of kabuki or ninjas), but I use it as Sleighbells.
