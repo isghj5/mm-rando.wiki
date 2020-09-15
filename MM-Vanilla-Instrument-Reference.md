@@ -267,11 +267,11 @@ Here is the new updated list of all instruments available:
   14 another thunder sample   
   
 ### Bank 0x03 (General Orchestral / Termina Field)    
-0 Piccolo/Flute    
+0 Piccolo   
 1 Oboe    
 2 Clarinet    
 3 Bassoon    
-4 French Horn    
+4 Horn    
 5 Trumpet    
 6 Trombone    
 7 Tuba    
@@ -279,13 +279,13 @@ Here is the new updated list of all instruments available:
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
-c Pizzicato    
+c Pizzicato Strings   
 d Piano    
 e Harp    
-f Marimba/Xylophone    
+f Marimba      
 **Percussion Kit:** Orchestra Kit      
 
-### Bank 0x04 (Lost Woods music)    
+### Bank 0x04 (Mystery Woods)    
 0 Dulcimer/Santoor (UNUSED)   
 1 Ocarina    
 2 Bassoon    
@@ -298,19 +298,19 @@ f Marimba/Xylophone
 9     
 a     
 b     
-c Pizzicato    
-**Percussion Kit:** Tambourine Kit      
+c Pizzicato Strings   
+**Percussion Kit:** Tambourine       
      
 ### Bank 0x05 (Minigame music)    
 0 Harmonica    
-1 Guitar (Nylon)    
-2 Guitar (Nylon)(Same as Above)    
+1 Nylon Guitar    
+2 Nylon Guitar(Same as Above)    
 3 Ocarina    
 4 Glockenspiel    
 5 Accordion    
 6 Accordion (Same as Above)   
 7 Tuba    
-**Percussion Kit:** Tambourine Kit      
+**Percussion Kit:** Tambourine       
     
 ### Bank 0x06 (Fairy Fountain)    
 0 Harp    
@@ -325,15 +325,15 @@ c Pizzicato
 9     
 a Strings Ensemble    
 b Strings Ensemble   
-c Pizzicato    
+c Pizzicato Strings   
 **Percussion Kit:** Orchestra Kit      
     
 ### Bank 0x07 (Romani Ranch)    
 0 Romani/Lulu Voice 1 (248)  
 1 Romani/Lulu Voice 2 (Incremental Release Increase: 247)  
-2 Jazz Guitar     
-3 Jazz Guitar ALT (High Attack)   
-4 Jazz Guitar ALT (High Attack) (Same as Above)  
+2 Sustain Guitar     
+3 Sustain Guitar ALT (High Attack)   
+4 Sustain Guitar ALT (High Attack) (Same as Above)  
 5     
 6     
 7     
@@ -345,7 +345,7 @@ c Strings Ensemble (Same as Above)
 d Fiddle    
 e Fiddle (Same as Above)   
 f Clocktown Bell (Soft, non-looping) (UNUSED)     
-**Percussion Kit:** < Empty >       
+**Percussion Kit:** ...       
     
 ### Bank 0x08 (Horse race)    
 0 Banjo    
@@ -353,9 +353,9 @@ f Clocktown Bell (Soft, non-looping) (UNUSED)
 2     
 3     
 4     
-5 Pizzicato Double Bass    
+5 Double Bass Pizz    
 6 Harmonica    
-7 Guitar (Nylon)    
+7 Nylon Guitar    
 8     
 9     
 a     
@@ -363,7 +363,7 @@ b
 c     
 d Fiddle    
 e Fiddle (Same as Above)     
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x09 (Breman Mask)    
 0 Harp    
@@ -378,7 +378,7 @@ e Fiddle (Same as Above)
 9     
 a Strings Ensemble   
 b Strings Ensemble (Same as above)  
-c Pizzicato    
+c Pizzicato Strings   
 **Percussion Kit:** Orchestra Kit           
 
 ### Bank 0x0A (Minigame Shop Ambience)    
@@ -392,13 +392,13 @@ c Pizzicato
 ### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
 1 Voice Pad (Best Service Giga Pack Pad 36 C4 Sample)    
-2 Guitar (Nylon)    
-**Percussion Kit:** Conga Kit           
+2 Nylon Guitar     
+**Percussion Kit:** Conga / Shaker           
     
 ### Bank 0x0C (Shop music)    
-0 Guitar (Nylon)    
+0 Nylon Guitar     
 1 Accordion    
-2 Pizzicato Double Bass     
+2 Double Bass Pizz     
 3 Trombone    
 4 Trumpet    
 5     
@@ -407,25 +407,25 @@ c Pizzicato
 8     
 9     
 a Cowbell    
-**Percussion Kit:** Conga Kit           
+**Percussion Kit:** Conga / Shaker          
     
 ### Bank 0x0D (Curiosity Shop)    
 0 Dulcimer/Santoor    
-1 Djembe Drum    
+1 Djembe     
 2     
 3 Bent Drum    
 4 Chimes/Gong    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...         
     
 ### Bank 0x0E (Kotake/Koume)    
 0 Dulcimer/Santoor    
-1 Djembe Drum    
+1 Djembe     
 2     
 3     
 4     
-5 Piccolo/Flute    
+5 Piccolo     
 6     
-7 Piccolo/Flute (Same as above)   
+7 Piccolo (Same as above)   
 8     
 9     
 a Strings Ensemble    
@@ -464,17 +464,17 @@ f
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
-c Pizzicato    
+c Pizzicato Strings     
 d     
 e Harp    
 f     
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x11 (Majora's Mask theme)    
-0 Chinese Gong Mix (hand/opera shaking/opera ringing)    
+0 Chinese Gong    
 1 Bagpipes    
 2     
-3 Guitar (Nylon) (high)    
+3 Nylon Guitar     
 4 Accordion    
 5 Trumpet    
 6 Trombone    
@@ -483,7 +483,7 @@ f
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
-c Marimba/Xylophone    
+c Marimba     
 d Synth Strings    
 e Harp    
 f Piano    
@@ -491,81 +491,81 @@ f Piano
     
 ### Bank 0x12 (Giants theme)    
 0 Ocarina    
-1 Trombone    
-2 Guitar (Nylon)    
-3 Drum    
+1 Trumpet Low (Different Trumpet Sample)
+2 Acoustic Guitar         
+3 Rawhide Drum
 4 Strings Ensemble    
 5 Strings Ensemble (Same as Above)   
-6 Pizzicato    
+6 Pizzicato Strings   
 7 Harp    
 8 Baby Goron Singing Voice    
 9     
 a Male Choir    
 b Female Choir    
 c Giant Voice    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x13 (Zora's Band music)    
-0 Acoustic Bass    
+0 Bass Guitar    
 1 Saxophone    
-2 Plucked Muted Bass    
-3 Guitar (Nylon)    
-4 Snowhead Guitar    
+2 Plucked Bass    
+3 Acoustic Guitar    
+4 Jazz Guitar    
 5 Bent Drum    
 6 Piano    
-7 Guitar (Nylon)    
+7 Acoustic Guitar ALT    
 8     
 9     
-a Cowbell/Tin Drum    
-b Piano ALT    
-c Piano ALT 2    
+a Cowbell    
+b Piano ALT 2    
+c Piano ALT    
 d Romani/Lulu Voice 1 (Release: 248)   
 e Romani/Lulu Voice 2 (Release: 247)   
 These three pianos are all slightly different, b and c share an envelope, and all three have different splits between the lowest and second sample    
 **Percussion Kit:** Drum Kit (Tijo's Drums)          
 
 ### Bank 0x14 (Woodfall Temple)    
-0 Two similar drums, Wood     
+0 Metal Water Drum     
 1 Bongo/Slap        
-2 Cowbell/Tin Drum    
-3 Forest Tamborine/ Echo Brush         
-4 Awk Bird (Monster noise)    
-5 Ethnic Singer    
-**Percussion Kit:** < Empty >          
+2 Surdo    
+3 Leaves Brush / Forest Tambourine         
+4 AwkBird (Monster noise)    
+5 African Singer   
+**Percussion Kit:** ...          
     
 ### Bank 0x15 (Snowhead Temple)    
 0 Fantasia    
 1     
 2 Wind    
-3 Snowhead Guitar   
-4 Deep Wind    
+3 Jazz Guitar ALT   
+4 Wind Cave    
 5     
-6 Tang/Metal Hit     
-7 Snowhead Guitar (Same as Above)    
-8 Snowhead Guitar ALT (More Release, Much lower Decay)   
+6 High Hat Noise     
+7 Jazz Guitar ALT (Same as Above)    
+8 Jazz Guitar (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
-b Plucked Muted Bass    
+b Plucked Bass    
 c Female Choir    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
 
-### Bank 0x16 (Aliens)    
-0 Wind    
-1 Metal Hit (Bell/Gong)    
-2 Cowbell    
-3 Chink (Synthy sfx)    
-4 Electric Piano/Organ (Pad_Bass)    
-5 Electric Piano/Organ (Pad_Bass) (Same as Above)   
-6 Industrial Pad (SYN_127 sample)    
+### Bank 0x16 (Aliens and GBT)    
+0 Water Wind    
+1 Metal Bang    
+2 Metal Knock    
+3 Chip Sfx    
+4 Electric Piano    
+5 Electric Piano (Same as Above)   
+6 Bass Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead Techno instrument)    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x17 (Astral Observatory/Final Hours)    
-0 Synth Strings 1 (High Release)   
-1 Synth Strings 2    
+0 Synth Strings      
+1 Synth Strings ALT (Low Release   
 2 Iceland (Infamous Final Hours Sound)    
 3 Harpsichord    
-4 Tang/Metal Hit    
+4 High Hat Noise       
 5 Strings Ensemble    
 6 Fantasia    
 7 Female Choir    
@@ -573,8 +573,8 @@ c Female Choir
 9     
 a     
 b     
-c Piano 1 (High Release, Moved Split Point, one more decay)  
-d Piano 2   
+c Piano 1   
+d Piano ALT 2   
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x18 (Sword School)    
@@ -584,13 +584,13 @@ a Kagura Suza
 ### Bank 0x19 (Clocktown/Stonetower)    
 0 Dulcimer/Santoor    
 1 Ocarina    
-2 Bagpipes    
+2 Bassoon ALT
 3 Oboe    
 4 Fiddle    
 5 Harmonica    
-6 Piccolo/Flute    
+6 Piccolo    
 7     
-8 Guitar (Nylon)    
+8 Nylon Guitar    
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
@@ -598,62 +598,62 @@ c Female Choir
 d Male Choir    
 e Elves (reversed voices used in inverted stone tower)   
 f Wind    
-**Percussion Kit:** Tambourine Kit          
+**Percussion Kit:** Tambourine    
     
 ### Bank 0x1A (Cave)    
-0 Deep Wind    
+0 Wind Cave    
 1 Pit Hit (Metal drum in echo chamber)    
-2 Tang/Metal Hit    
+2 High Hat Noise ALT    
 3 Cave Pad (Infamous cave sound)   
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x1B (Mask Salesman theme)    
 0 Kagura Suza    
 1 Bagpipes    
-2 Cowbell    
+2 Metal Knock    
 3 Banjo     
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x1C (Southern Swamp)    
 0 Dulcimer/Santoor    
 1     
-2 Bagpipes    
+2 Bassoon ALT    
 3 Oboe    
 4     
 5     
-6 Piccolo/Flute    
-7 French Horn    
+6 Piccolo    
+7 Horn    
 8     
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x1D (Great Bay Coast)    
-0 Jazz Guitar ALT (High attack)    
+0 Sustain Guitar ALT (High attack)    
 1     
 2     
 3 Steel drum    
-4 Acoustic Bass    
+4 Bass Guitar    
 5 Sitar    
 6     
 7     
 8     
 9     
 a Strings Ensemble    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x1E (Ikana Canyon)    
-0 Deep Wind    
+0 Cave Wind    
 1 Piano    
 2 Cave Pad    
 3 Synth Strings    
-4 Electric Piano/Organ (Pad_Bass)   
+4 Electric Piano/Organ   
 5 Male Choir    
-6 Piccolo/Flute    
+6 Piccolo      
 7 Romani/Lulu Voice (Release: 248)    
 8 Romani/Lulu Voice (Release: 247)   
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
 
 ### Bank 0x1F (Dancing Practice)    
 0     
@@ -661,17 +661,17 @@ a Strings Ensemble
 2 Bagpipes    
 3     
 4 Kagura Suza   
-5 Bent Drum    
+5 Surdo    
 6 Accordion    
 7 Sitar    
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
     
 ### Bank 0x20 (Milk Bar)    
-0 Acoustic Bass    
+0 Bass Guitar    
 1 Saxophone    
 2     
-3 Guitar (Nylon)    
-4 Snowhead Guitar    
+3 Acoustic Guitar    
+4 Jazz Guitar    
 5     
 6     
 7     
@@ -682,15 +682,15 @@ b
 c Harpsichord    
 d     
 e Glockenspiel    
-f Tambourine Kit (tamb/snare/drum)    
+f Tambourine    
 **Percussion Kit:** Drum Kit Alternate           
     
-### Bank 0x21 (Ikana castle)    
-0 Piccolo/Flute    
+### Bank 0x21 (Epic Orchestra)    
+0 Piccolo    
 1 Oboe    
 2 Female Choir    
-3 Bagpipes    
-4 French Horn    
+3 Bassoon ALT
+4 Horn    
 5 Trumpet    
 6 Trombone    
 7 Tuba    
@@ -698,23 +698,23 @@ f Tambourine Kit (tamb/snare/drum)
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)    
-c Pizzicato    
+c Pizzicato Strings    
 d Giant Voice    
 e Harp    
 f Male Choir    
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x22 (Kamaro's Mask)    
-0 Piccolo/Flute    
-**Percussion Kit:** < Empty >          
+0 Piccolo    
+**Percussion Kit:** ...          
 (yes it is that empty)      
     
-### Bank 0x23 (Intro music)    
-0 Piccolo/Flute    
+### Bank 0x23 (Title screen)    
+0 Piccolo    
 1 Oboe (UNUSED)   
 2 Clarinet    
-3 Bagpipes    
-4 French Horn (UNUSED)   
+3 Bassoon ALT
+4 Horn (UNUSED)   
 5 Trumpet (UNUSED)   
 6 Trombone (UNUSED)   
 7 Tuba    
@@ -722,19 +722,19 @@ f Male Choir
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
-c Pizzicato (UNUSED)   
-d Bagpipes ALT (lower release)   
+c Pizzicato Strings (UNUSED)   
+d Bagpipes (lower release)   
 e Harp    
 f Chinese Gong Mix (hand/opera shaking/opera ringing)      
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x24 (Credit's bank 1)    
-0 Piccolo/Flute    
-1 Acoustic Bass    
+0 Piccolo    
+1 Bass Guitar    
 2 Saxophone    
-3 Guitar (Nylon) (low tuning)    
+3 Acoustic Guitar    
 4 Tambourine Kit (tamb/snare/drum)    
-5 Trumpet    
+5 Trombone    
 6 Piano    
 7 Accordion    
 8 Fiddle    
@@ -748,12 +748,12 @@ f
 **Percussion Kit:** Drum Kit Alternate           
     
 ### Bank 0x25 (Credits bank 2)    
-0 Piccolo/Flute    
+0 Piccolo    
 1 Oboe    
-2 French Horn    
-3 Guitar (Nylon) (low tuning)    
-4 Tambourine Kit (tamb/snare/drum)    
-5 Trumpet    
+2 Horn    
+3 Acoustic Guitar    
+4 Tambourine      
+5 Trombone    
 6 Piano    
 7 Accordion    
 8 Fiddle    
@@ -767,12 +767,12 @@ f
 **Percussion Kit:** Orchestra Kit         
 
 ### Bank 0x26 (Goron city/race)   
- 0 Bent Drum   
+ 0 Bent Drum  
  1 Conga/Slap (not whole kit, just slap and Conga drum)  
  2 Cuica   
- 3 Kalimba   
- 4 Kalimba (Same as Above)  
-**Percussion Kit:** < Empty >          
+ 3 Bass Marimba   
+ 4 Bass Marimba (Same as Above)  
+**Percussion Kit:** ...          
 
 ### Bank 27 (Keaton's quiz)   
   0   
@@ -780,10 +780,10 @@ f
   2 Bagpipes  
   3   
   4 Kagura Suza    
-  5 Bent drum   
+  5 Surdo   
   6 Accordion   
   7 Sitar  
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...          
 
 ### Bank 0x28 
 Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
@@ -801,8 +801,8 @@ Percussion Sets :
   (I did not name these, these are names found already in popular soundfonts)   
   00: Odd collection of sfx between A1 -> C3    
   03: Orchestra kit   
-  04: Tambourine kit   
-  05: Tambourine kit   
+  04: Tambourine   
+  05: Tambourine   
   06: Orchestra kit   
   07: ...  
   08: ...  
@@ -822,7 +822,7 @@ Percussion Sets :
   16: ...  
   17: ...  
   18: Orchestra kit   
-  19: Tambourine kit   
+  19: Tambourine   
   1a: ...  
   1b: Orchestra kit   
   1c: ...    
@@ -854,13 +854,13 @@ For Drum kit alt used in (first half of credits 0x24)
 
 Tijo's Drums (Called Drum kit in some Soundfonts) is almost identical to Drum kit alt except the bass drum is not acoustic (Indigo-Gos band 0x13).
 
-For Tambourine kit (used in clocktown 0x19):
+For Tambourine percussion kit (used in clocktown 0x19):
 * (pitch bending makes it sound like there is a fourth sample here, but only three)
 * D4 and above is Tambourine 
 * C4/C#4 are Snare
-* Bottom is an unknown drum, starting drum of CTD1 theme
+* Bottom is an a drum, we think its just a large tambourine with shak rings removed and hit edge on
 
-For Conga kit (used in Zora Hall 0x0B):
+For Conga kit (Conga with a shaker) (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
 * D5+ is slap
 * G3+ is a Conga drum (softer)
@@ -876,23 +876,23 @@ Iceland, Fantasia, Pit hit, Awkbird, and the "Ethnic" items are mostly named aft
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Jazz Guitar (hum) uses the same sample as Jazz Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for Snowhead Guitar, again we don't have a better name for any of its samples, although the lowest sample is possibly an acceptable bass alternative. 
+We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Sustain Guitar is named after its sample filename, Sustain Guitar ALT uses the same sample as Sustain Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for the now Jazz Guitar. 
 
 The electric piano/organ sounds organ-ish at lower notes, piano ish at higher pitches, but gets used as a really weird synth ambience in ikana canyon
 
-Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
-
-"Kagura Suza" is a japanese cerimonia wand containing many small bells, or at least we think its that considering how its used in sword school. It passable as Sleighbells though.
+"Kagura Suza" is a Japanese ceremonial wand containing many small bells, or at least we think its that considering how its used in sword school. It passable as Sleighbells though.
 
 Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon". Deathbasket, the one who first explored the list, called it "English Horn" and later when asked again said she thought it might be related to the Oboe d'amore.
 
-Dulcimer/Santoor/Koto has two samples, the upper sample is played like a dulcimer in OOT:Market place music, but the lower sample is played and sounds completely different, I'm not sure what the instrument is. In Kotake/Koume its played like a mandoline or a marxophone, but too low of an octave, and it sounds like it has a drone string embedded per note. CDI-Fails used only the lower sample in his Dawn and Dusk song: Dusk gardens, but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
+Dulcimer/Santoor has two samples, the upper sample is played like a dulcimer in OOT:Market place music, but the lower sample is played and sounds completely different, I'm not sure what the instrument is. In Kotake/Koume its played like a mandoline or a marxophone, but too low of an octave, and it sounds like it has a drone string embedded per note. CDI-Fails used only the lower sample in his Dawn and Dusk song: Dusk gardens, but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
 
 Bank 0x13 has three different pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
 
 Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
 Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
+
+Plucked Bass, I think, is a pizzicato action on an electric bass, but I haven't found an exact match, but I think its an amp/guitar make issue, not the wrong instrument.
 
 ## Wave Instruments
 
