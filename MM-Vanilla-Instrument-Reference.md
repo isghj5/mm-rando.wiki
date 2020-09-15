@@ -578,17 +578,7 @@ d Piano 2
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x18 (Sword School)    
-0     
-1     
-2     
-3     
-4     
-5     
-6     
-7     
-8     
-9     
-a Sleighbells     
+a Kagura Suza     
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x19 (Clocktown/Stonetower)    
@@ -618,7 +608,7 @@ f Wind
 **Percussion Kit:** < Empty >          
     
 ### Bank 0x1B (Mask Salesman theme)    
-0 Sleighbells    
+0 Kagura Suza    
 1 Bagpipes    
 2 Cowbell    
 3 Banjo     
@@ -670,7 +660,7 @@ a Strings Ensemble
 1 Djembe Drum    
 2 Bagpipes    
 3     
-4 Sleighbells    
+4 Kagura Suza   
 5 Bent Drum    
 6 Accordion    
 7 Sitar    
@@ -784,12 +774,12 @@ f
  4 Kalimba (Same as Above)  
 **Percussion Kit:** < Empty >          
 
-### Bank 27 (GuruGuru's theme)   
+### Bank 27 (Keaton's quiz)   
   0   
   1 Djembe Drum  
   2 Bagpipes  
   3   
-  4 Sleighbells   
+  4 Kagura Suza    
   5 Bent drum   
   6 Accordion   
   7 Sitar  
@@ -892,7 +882,7 @@ The electric piano/organ sounds organ-ish at lower notes, piano ish at higher pi
 
 Guitar is sometimes pitched up/down one octave, you can raise/lower all of your notes before saving your midi to compensate sometimes, but often it only has one sample, you cannot use the higher sample at all because it's missing.
 
-"Sleighbells" is not quite accurate, it's really an East Asian instrument that I do not know the name of (makes me think of kabuki or ninjas), but I use it as Sleighbells.
+"Kagura Suza" is a japanese cerimonia wand containing many small bells, or at least we think its that considering how its used in sword school. It passable as Sleighbells though.
 
 Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon". Deathbasket, the one who first explored the list, called it "English Horn" and later when asked again said she thought it might be related to the Oboe d'amore.
 
