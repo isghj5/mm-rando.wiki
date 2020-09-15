@@ -8,6 +8,8 @@ Here is the new updated list of all instruments available:
 
 [PRESS HERE TO SKIP TO PERCUSSION REFERENCE](https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference#percussion-kits) 
 
+[Click here to download my Seq64 ROMDESC (rom description) file that has the same instruments](https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA) 
+
 ### Bank 0x00  
 (mostly sound effects, some have multiple instrument samples at different octaves)   
   00 dusty footsteps high: taps  
