@@ -158,13 +158,13 @@ img
 
 ### Setting up a testing song slot
 
-Now that instrument channels have been assigned and the song has been looped, we need to test it in-game. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order. 
+We need to test our new music in-game to make sure there are no issues. We can use seq64 to inject our song into a testing rom without MMR. If you add "songtest" to the filename of a song MMR will always force it into file select every seed, if you do have an issue that takes longer to export->rename->regenerate seed, directly injecting into a test rom should be faster, especially later if you want to use a custom instrument set. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order loaded on the left. 
 
-The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to play, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom we don't need to hear the credits music, and its huge, you can make your test song slot any size you want with that much extra space.
+The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to test, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom so we don't need to hear the credits music, and its a huge song that takes a lot of space, you can make your test song slot any size you want with that much extra space after removing it.
 
-Starting at the Files tab, load the Audioseq index and go to the very end and select the credits music and pointerize it. Now all of the space used by credits can be used anywhere as songs in the middle can be shuffled down into that dead space. Select the song you want to make big enough for a song slot and use "Make Room" in the bottom left after selecting the new slot size you want. 0x2800 is the biggest BGM can be for almost all songs in the game, I unless you want to make credits music.
+Starting at the Files tab (see image below), select the Audioseq index(1) to load all songs and go to the very end and select the credits music(2) and pointerize it(3). Now all of the space used by credits can be used anywhere as songs in the middle can be shuffled down into that dead space. Select the song you want to make big enough for a song slot(4) and use "Make Room" in the bottom left(5) after typing in how much space you want the new slot to take. 0x2800 is the biggest BGM can be for almost all BGM in the game, unless you want to make credits music. Some songs have smaller space requirements, like the owl's theme, and the dancing mask music, but in general I prefer to use the one largest slot for everything and just keep the song size in mind.
 
-In vanilla MM, the Fileselect song slot is just a pointer to fairy fountain, and is not marked in Seq64 as file select with the old romdesc, and is slot 0x18. Titlescreen is 0x76. Clocktown day 1 is 0x15. Termina Field is 0x02
+In vanilla MM, the Fileselect song slot is just a pointer to fairy fountain, and is not marked in Seq64 as file select with the old romdesc, and is slot 0x18. Titlescreen is 0x76. Clocktown day 1 is 0x15. Termina Field is 0x02, Combat music is 0x1A, those are the most useful testing slots in my opinion, but you can test in any slot.
 
 [[images/big_slot_make.jpg]]
 
@@ -172,7 +172,7 @@ In vanilla MM, the Fileselect song slot is just a pointer to fairy fountain, and
 
 Save the sequence to the slot by selecting the entry on the left and hitting the purple "save sequence" button in the bottom left, and then you need to change the bank pointer for that sequence, so that it plays the right instruments. This is done by selecting the bank in the bottom right of the window. 
 
-Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM->Save
+Saving the sequence only saves the sequence to the audioseq file in ram, it has not be saved to the rom yet, you need to now save the whole rom under ROM(top menu)->Save
 
 If you did everything right, you should be able to load your audio testing rom in any emulator of your choice and it should play the music where you put it (don't touch anything and titlescreen will play, hit A twice for file select)
 
