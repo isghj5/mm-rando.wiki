@@ -58,7 +58,7 @@ Here is the new updated list of all instruments available:
   2E is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
   2F Explosion  
   30 Horse Galloping     
-  31 <empty>      
+  31 ...      
   32 Low is neigh, high is horse hrumph  
   33 Low: water flowing, trickle stream, high is waterfall  
   34 Echoey percussion flute synth ("boop!" or "woop!")  
@@ -577,7 +577,7 @@ a
 b     
 c Piano 1   
 d Piano ALT 2   
-**Percussion Kit:** < Empty >          
+**Percussion Kit:** ...           
     
 ### Bank 0x18 (Sword School)    
 a Kagura Suza     
