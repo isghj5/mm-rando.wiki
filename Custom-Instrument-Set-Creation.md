@@ -1,8 +1,4 @@
-MMR Custom Instrument Set Creation
-
-Isghj - 2020-08-13    
-
-So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, but its not that hard.
+So you wanted to convert or create a song, but it need a Banjo, but then you looked at the list of instruments available in vanilla instrument sets and realized banjo is only available in two small sets and you can't make your song work with them. Or Sitar. Or Steel drums. Or some other rarely used instrument in MM. You need to make your own custom instrument set for your song to use, which MMR can inject.
 
 This guide will attempt to explain/summarize the process of making a custom instrument set for your songs to use in Majora's Mask Randomizer.
 
@@ -16,7 +12,7 @@ We need a more updated Romdesc because it includes information about the instrum
 
 Updated RomDesc: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA
 
-While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
+While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom, you cannot save from seq64 itself. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
 To make a test rom, you need to decompress your regular majora rom (Seq64 doesn't come with a yaz0 decoder) to make a decompressed rom from your current rom download nDEC below. nDEC is a command line program, you need to run it as a command in a terminal with "./ndec.exe *path to/your mm rom*.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with ndec.
 
@@ -207,11 +203,15 @@ These are arrays of data that are likely required for adpcm (our hardware accele
 
 ### Experiment: Splitting up Percussion kits
 
-I have found several songs that want to use multiple percussion kits, but each instrument set can only have one. Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a whole kit in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
+I have found several songs that want to use multiple percussion kits, but each instrument set can only have one percussion kit (maybe one day we can put a percussion kit in the unused sfx bank, but that's very experimental). Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a whole kit in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
 
-I managed to separate Orchestra Crash as a single instrument by starting with an instrument set with only the percussion kit that has what you want, and one instrument, then changing everything in the instrument metadata to point at the values for that one percussion instrument, where you have to count the values to identify which drum values are active, but I am concerned that drum and instrument values are not always equal, and this is a bit tricky, but doable.
+I have extracted most of the instruments in the other percussion kits here:
 
-Note: with the percussion kit, each piano note has its own sample and tuning. You can get the full range of your instrument (and then some) of your extracted instrument by looking up the upper and lower most tuning of the sample from the drum kit and set those in your instrument too, where your instrument has two samples but they both point at your one sample, and set the tuning per sample to match, so that you get the same range. This gives you a full range, but it does NOT match the original instrument soundfont, you'll want to inject your new instrument into a test rom, extract the soundfont with soundfont tool and use that in your midi/DAW editor.
+https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+
+To use these, copy any channel that uses the instrument you wish to use, load the new soundfont for that instrument into the copied channel, then tweak the notes to match your original. I cannot easily make a instrument match the pitch of a percussion kit because percussion kits get per-note pitch tuning, and instruments only get a max of 3 tuning.
+
+After fixing your music to use the new instruments, you mearly need to load those instruments as xml files into seq64 and save them temporarily to another bank on rom, then load the one instrument back into the bank you want to build. 
 
 ## Step 4: Modify your midi to use the instruments of your new bank  
 
