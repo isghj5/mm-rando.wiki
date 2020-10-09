@@ -138,7 +138,9 @@ If you don't see instrument names in the Instruments field, it's because your ro
 
 However the instrument still needs to be assigned a instrument channel slot. When your song sequence says "This channel should use Piano" its really saying "This channel uses instrument number #3" which is assigned in a list of instruments, this list has to be set by us, new instruments are not automatically assigned a slot.
 
-Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the tab. navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here. Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right. If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
+Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the audiobank tab. Hit the Up button multipe times to exit the instruments folder until you hit the top "/". Navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here, although there can be as few as 1 at any time.
+
+Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right. If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
 
 [[images/set_instrument_value.jpg]]
 
@@ -148,9 +150,9 @@ Instrument channel slots are modifiable in the Loaded bank file system in the up
 
 **WARNING**:Do **NOT** fill slot 9, this is a cursed slot you will regret it.
 
-**WARNING**:Do **NOT** fill more than 15 slots (higher than instlist[15]) it will often fail.
+**WARNING**:Do **NOT** fill more than 15 slots (higher than instlist[15]), it is not usable.
 
-**WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they will be wrong.
+**WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they wont have the right name if the rom was saved and re-loaded.
 
 ### Removing content from an Instrument set
 
