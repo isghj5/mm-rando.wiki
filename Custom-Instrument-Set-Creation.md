@@ -271,13 +271,15 @@ Categories describe which places your music can show up here is the list we have
 10 = Area Clear  
 16 = Special (Just Ending CS and Title Screen)  
 
-For songs with custom instrument sets, just name the bank and metadata same as the sequence and place all three in the file with the categories.txt
+For songs with custom instrument sets, just name the bank and metadata same as the sequence and place all three in the file with the categories.txt. 
 
 MY-MUSIC.zip  
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank             
 - 18.bankmeta         
+
+**Banks and bankmeta have to be spelled the exact same as their zseq** The parser accepts 0B.zseq, B.zseq and 0xB.zseq as all valid ways to identify the bank a zseq should accept, but the bank detection relies on using the exact same name as the song, you **can not** mix the types between the zseq and the two bank files.
 
 If you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.  
 
