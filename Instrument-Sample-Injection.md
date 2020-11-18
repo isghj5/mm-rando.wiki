@@ -6,6 +6,16 @@ This is harder and more tedious that making a regular custom instrument set, thi
 
 Right now this only works with ripped OOT instruments, because we rely on the audiobank already being made for the instruments, custom samples has not been fully explored yet, and I'm not convinced ripping samples from games like sm64/mk64 is working perfectly yet.
 
+### Summary:
+
+Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification.
+
+Each sample has predictors which help the hardware render the sound, these have to be created or ripped.
+
+We need to modify (or rip if already exists in a game) an audiobank metadata for the instrument that will use this sample. Sometimes this is as easy as ripping straight from the game (OOT) but often modifications are required. We need to inject our predictors into this bank for the instrument to use, for instance. 
+
+Then the instrument has to added to the final bank for any music you want, and that bank ripped to make a mmrs.
+
 ### Sample ripping from N64
 
 For OOT and other N64 games, to get our sample we rip sound file as raw from OOT with N64-Tool/Sound Tool. Open the game file, find the bank that has your instrument, find the instrument in that bank, you should be able to hit the play button to play the sample to know you're on the right one. Per sound in Sounds, hit the Export-> 16-Bit Raw button in the bottom right.
