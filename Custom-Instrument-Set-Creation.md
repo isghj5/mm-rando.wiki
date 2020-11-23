@@ -2,6 +2,8 @@ So you wanted to convert or create a song, but it need a Banjo, but then you loo
 
 This guide will attempt to explain/summarize the process of making a custom instrument set for your songs to use in Majora's Mask Randomizer.
 
+For Clarity, I try to use "Instrument set" instead of "Bank" to describe these objects because they contain instrument meta data, but do not contain the actual sounds, and some people confuse "bank" with "soundbank" which stores the sound files themselves (officially called the Audiotable for Zelda64) but if I call them banks here, I'm referring to the same thing as the instrument set.
+
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk  
 
 The tool we use to convert MIDI to zSequence is seq64, a tool that lets us rip/inject sequence files from several N64 games, including Zelda64. seq64 also allows us to convert midi to zseq and visa versa, and the zseq files are usable by the randomizer.  
