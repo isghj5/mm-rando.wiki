@@ -131,6 +131,8 @@ Here is the new updated list of all instruments available:
   78 Ikana king Egos (Woah!) elegy teach   
   79 Spider crawling around   
 
+**Note**: In addition to having a percussion kit, banks 00 and 01 have a special sound effect instrument too, that behaves like percussion, use 0x7E as the instrument to access them.
+
 ### Bank 0x01 (Actor sfx)   
   00 Tingle balloon inflate   
   01 Wallmaster rising sfx, if you fail to kill it and it leaves  
@@ -259,6 +261,8 @@ Here is the new updated list of all instruments available:
   7B Frog climbing the walls  
   7C Slime turned to ice shatters (GBT BK fight)  
   7D Tatl flying sfx  
+
+**Note**: In addition to having a percussion kit, banks 00 and 01 have a special sound effect instrument too, that behaves like percussion, use 0x7E as the instrument to access them.
 
 ### Bank 0x02 (Nature sfx) 
   01-0e Bird SFX   
