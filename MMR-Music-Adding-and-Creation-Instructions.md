@@ -17,7 +17,7 @@ The basic workflow follows:
 4) Save the file as a ZSEQ
 5) Pack/Name the file so that it is readable by the randomizer  
 
-(alternatively, once you learn custom instrument set creation I usually make the song first, but make the custom set before I export the midi, so I can set the instruments in FL studio instead of Seq64)
+(alternatively, once you learn custom instrument set creation I usually make the song first, but make the custom set before I export the midi, so I can set the instruments in FL Studio instead of Seq64)
 
 There are several limitations to converting MIDI music to Zelda64:  
 
@@ -29,11 +29,11 @@ Beta: The ability to inject new instrument samples to make new instruments is be
 
 ### Limited Instrument channels
  
-Seq64 will only read a maximum of 16 instrument channels from a midi (if the 10th isn't percussion, only 15 will be read), and if your midi has more channels seq64 will attempt to load the midi without those channels and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
+Seq64 will only read a maximum of 16 instrument channels from a midi, and if your midi has more channels seq64 will attempt to load the midi without those channels and fail to tell you it dropped those instruments out of the file, so make sure you are under that threshold before importing.  
 
 ### Limited Banks
 
-Each sequence song used by the game is allowed to use one and only one instrument set, containing all the music instruments that song needs to play. The randomizer can now read custom instrument sets with songs, but it requires extra work, and because it overwrites the old instrument set, it introduces a compatibility issue. This is a hindrance because each bank only has 1-15 instruments, there are only 37 banks in total.  
+Each sequence song used by the game is allowed to use one and only one instrument set, containing all the music instruments that song needs to play. The randomizer can now read custom instrument sets with songs, but it requires extra work, and because it overwrites the old instrument set, it introduces a compatibility issue. This is a hindrance because each bank only has 1-15 instruments and sometimes a percussion kit, there are only 37 banks in total.  
 
 Edit: The ability to use two or more instrument sets has been discovered but not fully explored and not easy to use, for now you only have one to work with.
 
@@ -46,12 +46,12 @@ Here you can see which vanilla songs use these banks: https://sites.google.com/s
 ### Requirements
 
 You will need the following: 
-- a USA (U0) N64 Majora's Mask rom (or collectors edition, see side bar to convert), 
+- a USA (U0) N64 Majora's Mask rom to use as a testing rom (listening and fixing/tweaking), 
 - a rom decompressor (seq64 cannot decompress yaz0 files) (a link to nDEC is provided below), 
 - a MM sound font (or N64-Tools to rip your own, and a soundfont editor to convert to sf2), 
 - a MIDI editor (if it cannot add loop markers, you'll need a second one for that function), 
 - Seq64, which converts midi to zseq and back, found here: https://github.com/sauraen/seq64
-- emulator or hardware that can play MM rom (to listen, for testing/adjusting)
+- an Emulator or hardware that can play MM rom (to listen, for testing/adjusting)
 - if you need custom instrument sets, you need my audiobank ripper script (https://github.com/isghj5/mm_audiobank_ripper)
 
 To create a testing rom, which allows you to inject your music into a rom with seq64 that you can listen directly, you need to decompress your regular MM U 1.0 rom. The only program I know of that correctly decompresses MM and not just OOT is nDEC, which is command line only, you need to run it as a command in a terminal with "./ndec.exe path to/your mm rom.z64 majora_decompressed.z64 \clean". Alternatively, you can move your rom to the same folder, rename it to "input.z64" and double click the bat file that comes with the nDEC download below.
@@ -64,12 +64,12 @@ You need a MIDI editor or DAW (full music suite program) that does the following
 1) Accept MIDI imports. Even if you only intend to create music from scratch, you might want to take tracks/samples for reference from already existing data to assist in creation.  
 2) Accurate MIDI export. Any editor that destroys/corrupts the midi data should be avoided (looking at you LMMS, how is your MIDI export that bad).  
 3) The ability to use SF2/DLS Soundfonts for playback. The editor needs to let you preview what the music sounds like before you go through the effort of adding it to the game. This is a time saver, and priority for quality of life.  
-4) Easy modification of Automations. Automations are a MIDI feature defined as a track of events that describe changes to make to a single channel at a given time. For instance, you can lower or raise the volume of all notes one instrument makes by using the automation for volume, or change the speed of all instruments by using the automation for tempo. If modifying automations is tedious or difficult, it’s not worth using the software. This is MEGA important if you want to convert MIDI, rather than create from scratch, as most midi you will find are loaded with automations that you need to modify or erase.   
+4) Easy modification of Events. MIDI allows for programmable changes to almost everything, normally found in a track of events that describe changes to make to a single channel at a given time. For instance, you can lower or raise the volume of all notes one instrument makes by using the automation for volume, or change the speed of all instruments by using the automation for tempo. If modifying automations is tedious or difficult, it’s not worth using the software. This is MEGA important if you want to convert MIDI, rather than create from scratch, as most midi you will find are loaded with automations that you need to modify or erase.   
 5) Allows you to listen to a reference copy/samples in a different music player (looking at you JACK). The ability to listen to reference music at the same time as your editor can play the song. This is extra important for music converting, especially because after working on one song for a long time can skew your "sense of smell" and prevent you from finding flaws with your music. This is probably not as big of an issue for you as it was for me, but JACK based DAWs can mess with system audio, causing my music player to stop working so I had to juggle the two, not fun or worth it.   
 
 I ended up using Fruity Loops Studio 12 (FLS 12) because all the other programs I found were missing one or more requirements, but any editor that has the above should be fine. All of my examples of modifications will use FLS12 because it’s what I know, but I'm sure most MIDI software has similar features and can be used.  
 
-In order to listen to a close approximation of what your midi will sound like, you need to find a Majora's mask sound font. You can find one created by DezZival on the Hylian Modding discord. There are at least two available through a quick google but I haven't checked how accurate they are.
+In order to listen to a close approximation of what your midi will sound like, you need to find a Majora's mask sound font. You can find one created by DezZival on the Hylian Modding discord and website. There are at least two others available through a quick google but I haven't checked how accurate they are.
 
 You can rip them straight from the game with N64-Tools Soundbank tool... but those are incomplete. The envelopes are dropped for some instruments, and so you'll hear samples without their adjustments. This is good and bad, it allows you to tweak those samples in your DAW, which is very useful for making custom instruments for custom instrumnet sets if you want to dabble with that later, but its more work and converting a DAW setting by hand in seq64 sucks. These tweaks are not small, glass pad sounds completely different with the effects placed on it by the two separate envelope in bank MM:0x16.   
 
@@ -123,7 +123,6 @@ The version that comes with Seq64 is old, I've fixed and added more content to m
 [[images/romdesc_example.jpg]]
 
 Now load your decompressed MM into the program with ROM->Load...
-
 
 ### Load your Midi into seq64 
 
@@ -237,13 +236,13 @@ thanks to darkychao for gathering this for us, since DB didn't write it down
 
 E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:  
 
-MY-MUSIC.zip  
+MY-MUSIC.mmrs  
 - categories.txt = 0,2 (in this example)  
 - 18.zseq  
 
 If you need custom instrument set, just name the bank and metadata same as the sequence  
 
-MY-MUSIC.zip  
+MY-MUSIC.mmrs  
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank   
@@ -251,7 +250,7 @@ MY-MUSIC.zip
 
 If you need a custom instrument set, and you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.  
 
-MY-MUSIC.zip
+MY-MUSIC.mmrs
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank   
