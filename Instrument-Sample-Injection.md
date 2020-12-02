@@ -24,9 +24,15 @@ Then the instruments have to added to the final bank for any music you want, and
 
 For OOT and other N64 games, to get our sample we rip sound file as raw from OOT with N64-Tool/Sound Tool. In Soundtool, open the game file, find the bank that has your instrument, find the instrument in that bank, you should be able to hit the play button to play the sample to know you're on the right one. 
 
-Hit Export-> 16-Bit Raw button in the bottom right to extract the sample used by the instrument, however some instruments have multiple samples, 
+Hit Export-> 16-Bit Raw button in the bottom right to extract the sample used by the instrument.
 
-This version of the sample is already in the same format we need to use it in MM.
+[[images/soundtool_sample_extraction.jpg]]
+
+However some Instruments have multiple samples, be sure to extract every sample for the instrument you want.
+
+[[images/soundtool_instrument_select.jpg]]
+
+This version of the sample is already in the same format we need to use it in MM, or at least thats true for OOT/SM64 so far, although I suspect its true for most games made by Nintendo.
 
 ### Building a test rom that has our sample
 
@@ -47,6 +53,8 @@ The bug is: if you take any bank modified, save over a current MM bank, and then
 ### Pointing your instrument sample at the right spot in your testing rom
 
 Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
+
+[[images/seq64_change_instrument_pointer.jpg]]
 
 To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in **0x03000000**, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write **2F68090** to your sampleaddr value in your bank's sample data.
 
