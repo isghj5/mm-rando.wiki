@@ -6,19 +6,25 @@ This is harder and more tedious that making a regular custom instrument set, thi
 
 Right now this only works with ripped OOT instruments, because we rely on the audiobank already being made for the instruments, custom samples has not been fully explored yet, and I'm not convinced ripping samples from games like sm64/mk64 is working perfectly yet.
 
+You can skip the ripping section of this guide if you want to reuse my previously ripped OOT instruments found here: https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+
+I still advise you attempt to read the whole guide as it will explain what to do with these samples and xml files.
+
 ### Summary:
 
 Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification.
 
-Each sample has predictors which help the hardware render the sound, these have to be created or ripped.
+Each sample has predictors which help the hardware render the sound, these have to be created or ripped (in the instrument set data).
 
 We need to modify (or rip if already exists in a game) an audiobank metadata for the instrument that will use this sample. Sometimes this is as easy as ripping straight from the game (OOT) but often modifications are required. We need to inject our predictors into this bank for the instrument to use, for instance. 
 
-Then the instrument has to added to the final bank for any music you want, and that bank ripped to make a mmrs.
+Then the instruments have to added to the final bank for any music you want, and that bank ripped to make a mmrs.
 
 ### Sample ripping from N64
 
-For OOT and other N64 games, to get our sample we rip sound file as raw from OOT with N64-Tool/Sound Tool. Open the game file, find the bank that has your instrument, find the instrument in that bank, you should be able to hit the play button to play the sample to know you're on the right one. Per sound in Sounds, hit the Export-> 16-Bit Raw button in the bottom right.
+For OOT and other N64 games, to get our sample we rip sound file as raw from OOT with N64-Tool/Sound Tool. In Soundtool, open the game file, find the bank that has your instrument, find the instrument in that bank, you should be able to hit the play button to play the sample to know you're on the right one. 
+
+Hit Export-> 16-Bit Raw button in the bottom right to extract the sample used by the instrument, however some instruments have multiple samples, 
 
 This version of the sample is already in the same format we need to use it in MM.
 
@@ -27,6 +33,8 @@ This version of the sample is already in the same format we need to use it in MM
 We'll want to inject this into a sample rom so we can work with it to get finishing touches from our songs that need to use the instrument. Do this BEFORE you open the rom in seq64 or it will get overwritten when you save your rom again.
 
 To do this, I open both the rom and the sample in HxD, select the whole raw hex contents of the sample with ctrl-a and copy with ctrl-c, then find a nice spot in my testing rom that is blank for long enough to put the sample, I use 0x03000000. Select the first byte there, and use ctrl-v to inject the sample into the rom, save.
+
+Keep in mind some instruments need multiple samples, like MM strings uses 3 different samples, and OOT Organ uses 2. These samples are isolated files, they need to find similar locations in your rom to the first.
 
 ### Getting the rest of the N64 instrument data
 
@@ -40,9 +48,9 @@ The bug is: if you take any bank modified, save over a current MM bank, and then
 
 Change the instrument address to match your sample in the test rom. This address is an offset from the soundbank (where the file was supposed to be, but the address allows for a long distance). To modify the address, go to your bank tab and in the top right is your bank file system, there is a folder called "samples" open it and you should see the sample(s) your new instrument uses, open it as a file and you should see a field called "sampleaddr" that is your address.
 
-To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in 0x03000000, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write 0x2F68090 to your sampleaddr value in your bank's sample data.
+To calculate the offset of your address, take the rom location of your file and subtract the rom location of the soundbank. If you put your file in **0x03000000**, then 0x03000000 - 0x97F70 = 0x2F68090, you want to write **2F68090** to your sampleaddr value in your bank's sample data.
 
-Save this for the future when you need to use that instrument.
+Save this instrument/bank for the future when you need to use that instrument.
 
 Switch back to MM, reload the instrument set if you want to use it. The bank loaded into memory from the other game will have a bug and if you try to save it to a different game rom. Instead, save the bank to xml, switch games, then load the saved bank. IE: From OOT, save bank, switch to MM, re-load bank from file.
 
@@ -57,6 +65,8 @@ Now **before you export the bank** with the bankripper script, you need to chang
 Rename your sample to Filename_MarkerIn32bitHex.zsound where the filename is optional but helps us remember what the sample is called (imagine a song that needs not one but 10 or 20 samples) and the marker is a hex representation of a 32 bit unsigned number. Example: WoodChimes_51525300.zsound the filename tells us this is the OOT Water Temple wood chimes sample, 51525300 is a unique number that does not show up in the bank already, so when we search for it we'll find the only spot that is used in the bank for the sample address, and MMR can then change the marker to match the exact location in the rom that the woodchimes sample was placed after MMR shifts the rom around.
 
 Change the sample address pointer in your audiobank to match your marker, so 0x51525300 in this example but any unique number can be used as a marker. Remember to set the seq64 field into hex mode to make that easier. Save the bank again and to the rom, and rip.
+
+Note: This is actually sorta optional, if you placed your samples at a location in your test rom where the address pointed to a unique value, you accidentally created a unique marker, and you can leave the address to your test machine and match your sample without making up a new marker, just realize it might not always be unique.
 
 ### Merge files together into MMRS
 
@@ -73,7 +83,7 @@ MY-MUSIC.zip
     
 ### Other ZSEQ compatible games
 
-I have only attempted to rip one sample from SM64: Dx7, the lead instrument of Dire Dire Docks, and since I don't think it sounds quite right I'm not ready to say its working quite right. One issue is that sm64 uses a different audiobank format and seq64 doesn't convert, so I had to rip a single instrument from MM as a bank, rip the Dx7 bank, save both as files and copy by hand all of the predictor information from one bank to the other, which is tedious considering it didn't convert perfectly. I have to assume the predictors might be different for different game engines.
+I have only attempted to rip one sample from SM64: Dx7, the lead instrument of Dire Dire Docks, and since I don't think it sounds quite right I'm not ready to say it's working quite right. One issue is that sm64 uses a different audiobank format and seq64 doesn't convert, so I had to rip a single instrument from MM as a bank, rip the Dx7 bank, save both as files and copy by hand all of the predictor information from one bank to the other, which is tedious considering it didn't convert perfectly. I have to assume the predictors might be different for different game engines.
 
 ### New Custom samples from scratch
 
