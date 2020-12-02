@@ -77,4 +77,8 @@ I have only attempted to rip one sample from SM64: Dx7, the lead instrument of D
 
 ### New Custom samples from scratch
 
-Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data. edit: OR THE SOUNDTOOLS IS A LYING CUNT and doesn't actually create real predictors, just guesses them, and thats why some sounds sound like garbage in soundtool. Great.
+Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data. 
+
+edit: OR THE SOUNDTOOLS IS A LYING CUNT and doesn't actually create real predictors, just guesses them, and thats why some sounds sound like garbage in soundtool. Great.
+
+edit: I did find that someone decompiled the irix programs that were originally used to make the samples, vadpcm_enc and tabledesign, but the files made from this process seem to be different from the files we rip from the game, however we might be able to feed more accurate predictors to soundtool
