@@ -2,7 +2,7 @@ So you wanted to convert or create a song, but it need a Banjo, but then you loo
 
 This guide will attempt to explain/summarize the process of making a custom instrument set for your songs to use in Majora's Mask Randomizer.
 
-For Clarity, I try to use "Instrument set" instead of "Bank" to describe these objects because they contain instrument meta data, but do not contain the actual sounds, and some people confuse "bank" with "soundbank" which stores the sound files themselves (officially called the Audiotable for Zelda64) but if I call them banks here, I'm referring to the same thing as the instrument set.
+For larity, I try to use "Instrument set" instead of "Bank" to describe these objects because they contain instrument meta data, but do not contain the actual sound files, and some people confuse "bank" with "soundbank" which stores the sound files themselves (officially called the Audiotable for Zelda64) but if I call them banks here, I'm referring to the same thing as the instrument set.
 
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk  
 
@@ -61,11 +61,11 @@ Logically what follows from the above is that I never use 28 (to keep it free), 
 
 ### Stuff-able banks sorted by percussion and slot
 
-Conga kit banks: (useless/rare perc kits, for music that doesn't need one)  
-0C: 9 slots + guitar + accordion + bass + t2  
+Conga kit banks: (mostly used in zora hall)     
+0C: 9 slots + guitar + accordion + bass + t2   
 0B: 12 slots + guitar   
 
-Chimes and Gong kit bank:    
+Chimes and Gong kit bank: (Witches Potion shop chimes)    
 0E: 9 slots + string + flute + dulcimer  
 
 Tambourine and drum sets:  
@@ -73,7 +73,7 @@ Tambourine and drum sets:
 05: 7 slots  
 04: 10 slots  
 
-The three kits above are the least useful as percussion kits: Tambourine is its own instrument, so is chimes and gong, and once I separate the two other pieces of Conga kit, it will be fairly useless.
+The three kits above are the least useful as percussion kits: Tambourine is its own instrument, so is chimes and gong, and since I have separated the extra Conga kit samples, the percussion kit is no longer strictly required either.
 
 Orchestra Kit:  
 03: FULL  
@@ -113,6 +113,8 @@ Instrument Sets without a Percussion kit:
 0D: 12 spaces + dulcimer  
 22: 14 slots + flute  
 28: 15 all open 
+
+Edit: I am too lazy to modify this list, but I have learned that YES, we can add instruments to the legacy percussion slot, so instrument sets can have 16+percussion.
 
 ## Step 3) Creating a custom instrument set in seq64
 
@@ -190,26 +192,30 @@ In MM, instruments have some differences. Each instrument envelope has two attac
 
 How do the two decays work? I'm still not sure, and not sure anyone in the community knows either. My own testing has had mixed results:
 I believe increasing the attackRate is the same as increasing attack, 2 is standard, but the jazz guitar is changed a lot by a value of 32.
-I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release. 255 is off, and some samples ignore release rate entirely (cath bell in romani ranch for one).
+I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release. 255 is off, and some samples ignore release rate entirely (cathedral bell in Romani Ranch's instrument set for one).
 I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other. (I'm being vague because I lack the vocabulary to describe how they differ, you might want to try it yourself)
 
 ### Samples and Splits
 
-Each instrument in Zelda64 maps one to three samples to specific key notes and every note between these sample notes is pitched modified to match what the key should sound like it each key had its own sample. Some instruments need all three for one instrument (eg Piano). Some single instruments have multiple instruments, where each instrument is one sample, as multiple samples are not required to cover a whole instrument (egTamborine kit in 0x25 and Conga/Slap in 0x26). 
+Each instrument in Zelda64 maps one to three samples to specific key notes and every note between these sample notes is pitched modified to match what the key should sound like it each key had its own sample. Some instruments need all three for one instrument (eg Piano). Some single instruments have multiple instruments, where each instrument is one sample, as multiple samples are not required to cover a whole instrument (eg. Tamborine kit in 0x25 and Conga/Slap in 0x26 and three different Dog SFX in bank 00 in one instrument). 
 
 Where these samples meet in the middle is a split, a note where one sample changes over to another. Sometimes you want to move this split further up/down the piano roll (eg Dulcimer's lower or upper sample are different enough, crossing it sounds bad, same with the bottom piano sample), and you can do this  by Going to instrument-> (instrument you want to modify) -> splitpoint1/2 and changing the values. I think SP1 is the split between sample 1 and 2, where an increase in value raises the note into higher octaves (cutting out sample 1, offering more sample 2). 
 
 The Samples each instrument uses are assigned in the Instrument metadata. Each split/AbSound has a pointer to a sample stored in the current bank. If you wanted to change this, keep in mind you want the appropriate aladpcmbook and aladpcmloop for that sample in order for it to sound the same as it did previously.
 
-You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, I suspect that 1.000 is a tuning of one octave, although I haven't actually tested this, but this is how the low and high tuned guitar works.
+You can tune these samples to different octaves, offsetting all notes used by that sample by changing the "tuning" float values in the Instrument/(instrument)/splits/ABSound/tuning variables, Generally they are tuned 1.0 as the keynote integrated into the sound itself is the tuning, although this is an option to change these values after the fact, and can be used to move instruments across the piano roll if you need to add another sample.
+
+[[images/sample rootkey range and split point visualization.jpg]]
 
 ### ADPCM Books and Loops
 
-These are arrays of data that are likely required for adpcm (our hardware accelerated wav alternative to streamed music, what our samples use) to function, but I don't know how these work at all, only that I have never seen them modified by anyone, and if you transfer a sample without also matching to their old book/loop it can really mess up how that sample sounds, so I always leave it the same.
+This is static data that is necessary for the hardware to read your sound files, they should always be static for the sound file you are using.
 
-### Experiment: Splitting up Percussion kits
+More detail: N64 soundfiles are compressed AIFF files (AIFC) the predictors are necessary to start the sound correctly, for some reason instead of bundling this information with the sound files themselves they are copied for each instrument that needs them *shrug*.
 
-I have found several songs that want to use multiple percussion kits, but each instrument set can only have one percussion kit (maybe one day we can put a percussion kit in the unused sfx bank, but that's very experimental). Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a whole kit in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
+### Splitting up Percussion kits
+
+I have found several songs that want to use multiple percussion kits, but each instrument set can only have one percussion kit (maybe one day we can put a percussion kit in the unused sfx bank, but that's very experimental). Timpani as a standalone instrument can be found in bank 00 and bank 01, Tambourine kit is available as a regular instrument in bank 25, but what if you need to use another orchestra instrument with drum kit, or a single drum kit instrument with orchestra?
 
 I have extracted most of the instruments in the other percussion kits here:
 
@@ -217,7 +223,7 @@ https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
 
 To use these, copy any channel that uses the instrument you wish to use, load the new soundfont for that instrument into the copied channel, then tweak the notes to match your original. I cannot easily make a instrument match the pitch of a percussion kit because percussion kits get per-note pitch tuning, and instruments only get a max of 3 tuning.
 
-After fixing your music to use the new instruments, you mearly need to load those instruments as xml files into seq64 and save them temporarily to another bank on rom, then load the one instrument back into the bank you want to build. 
+After fixing your music to use the new instruments in your MIDI editor, you need to load those instruments as XML files into seq64 and save them temporarily to another bank on rom, then load the one instrument back into the bank you want to build. 
 
 ## Step 4: Modify your midi to use the instruments of your new bank  
 
@@ -285,7 +291,7 @@ MY-MUSIC.zip
 
 If you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.  
 
-MY-MUSIC.zip
+MY-MUSIC.mmrs
 - categories.txt = 0,2 (in this example)
 - 18.zseq
 - 18.zbank             
