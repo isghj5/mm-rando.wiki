@@ -1,6 +1,4 @@
-This is a BETA Feature.
-
-It is now possible to inject new samples to use to create new instruments in MMR.
+It is now possible to inject new samples to use to create new instruments in MMR. (1.13 introduced this feature)
 
 This is harder and more tedious that making a regular custom instrument set, this guide assumes you are already very familiar with that process.
 
@@ -12,7 +10,9 @@ I still advise you attempt to read the whole guide as it will explain what to do
 
 ### Summary:
 
-Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification.
+For your song to use a sample, it must be in a format that can be injected into the MM rom and read by the game, then included with the MMRS file, and a bank tweaked to use that custom sample (custom instrument using new sample) must be included.
+
+Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification. 
 
 Each sample has predictors which help the hardware render the sound, these have to be created or ripped (in the instrument set data).
 
@@ -32,11 +32,11 @@ However some Instruments have multiple samples, be sure to extract every sample 
 
 [[images/soundtool_instrument_select.jpg]]
 
-This version of the sample is already in the same format we need to use it in MM, or at least thats true for OOT/SM64 so far, although I suspect its true for most games made by Nintendo.
+This version of the sample is already in the same format we need to use it in MM, or at least that's true for OOT/SM64 so far, although I suspect its true for most N64 games.
 
 ### Building a test rom that has our sample
 
-We'll want to inject this into a sample rom so we can work with it to get finishing touches from our songs that need to use the instrument. Do this BEFORE you open the rom in seq64 or it will get overwritten when you save your rom again.
+We'll want to inject our samples and banks into a testing rom so we can work with it to get finishing touches from our songs that need to use the instrument. Do this BEFORE you open the rom in seq64 or it will get overwritten when you save your rom again.
 
 To do this, I open both the rom and the sample in HxD, select the whole raw hex contents of the sample with ctrl-a and copy with ctrl-c, then find a nice spot in my testing rom that is blank for long enough to put the sample, I use 0x03000000. Select the first byte there, and use ctrl-v to inject the sample into the rom, save.
 
@@ -91,12 +91,12 @@ MY-MUSIC.zip
     
 ### Other ZSEQ compatible games
 
-I have only attempted to rip one sample from SM64: Dx7, the lead instrument of Dire Dire Docks, and since I don't think it sounds quite right I'm not ready to say it's working quite right. One issue is that sm64 uses a different audiobank format and seq64 doesn't convert, so I had to rip a single instrument from MM as a bank, rip the Dx7 bank, save both as files and copy by hand all of the predictor information from one bank to the other, which is tedious considering it didn't convert perfectly. I have to assume the predictors might be different for different game engines.
+The tools offered in n64 sdk converted aiff files to aifc files, suggesting almost all sound files for all games on the n64 use these files. Other games by nintendo that used a similar system to Zelda64 can have their instrument metadata ripped so we can find the predictor data for the samples, heck, it's already in an audiobank like format for us to use in seq64, other games I think the challenge is finding that metadata, without the right predictors aifc sounds terrible.
 
 ### New Custom samples from scratch
 
 Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data. 
 
-edit: OR THE SOUNDTOOLS IS A LYING CUNT and doesn't actually create real predictors, just guesses them, and thats why some sounds sound like garbage in soundtool. Great.
+edit: NVM, Soundtool lies, and doesn't actually create real predictors, just uses a vague aproximation, and that's why some sounds sound like garbage in soundtool. Great.
 
-edit: I did find that someone decompiled the irix programs that were originally used to make the samples, vadpcm_enc and tabledesign, but the files made from this process seem to be different from the files we rip from the game, however we might be able to feed more accurate predictors to soundtool
+edit: I did find that someone de-compiled the irix programs that were originally used to make the samples, vadpcm_enc and tabledesign, but the files made from this process seem to be different from the files we rip from the game, however we might be able to feed more accurate predictors to soundtool
