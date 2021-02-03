@@ -285,7 +285,9 @@ then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, 
 
 When other people want to add music to their game, they often want to hear what your music will sound like before they consider adding it to their game. 
 
-You have two options: You can inject the song into a rom and play the song in-game and record the audio output (which is more accurate to how it will sound in an MMR seed) or you can render a close aproximation from your MIDI editor. If you do decide to render in your editor, and you have FLS, set resamping to 2-point or 6-point, which more accurately represents how it wont be re-sampled on n64 hardware.
+You have two options: You can inject the song into a rom and play the song in-game and record the audio output (which is more accurate to how it will sound in an MMR seed) or you can render a close approximation from your MIDI editor. For recording you have several options: PJ64 has an audio plugin that supports recording directly to file with limitations. You can download the free program Audacity which can record system volume, or you could download the free video recording program OBS (Open Broadcast Software) which is commonly used by streamers to record their games and screen to streaming websites, but also supports recording to video instead (and captures system auio).
+
+If you do decide to render in your editor, and you have FLS, DezZival suggests you set resampling to 2-point or 6-point, which more accurately represents how it wont be re-sampled on n64 hardware.
 
 ### Questions?
 
