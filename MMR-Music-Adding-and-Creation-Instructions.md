@@ -281,6 +281,14 @@ then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, 
 
 (you can tell windows that 7z can open MMRS files and 7z can auto detect its a zip even after being renamed)  
 
+### Creating a listening sample
+
+When other people want to add music to their game, they often want to hear what your music will sound like before they consider adding it to their game. 
+
+You have two options: You can inject the song into a rom and play the song in-game and record the audio output (which is more accurate to how it will sound in an MMR seed) or you can render a close aproximation from your MIDI editor. If you do decide to render in your editor, and you have FLS, set resamping to 2-point or 6-point, which more accurately represents how it wont be re-sampled on n64 hardware.
+
+### Questions?
+
 If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
 
 [![MMR Discord Link](images/discord_fake_image.jpg)](https://discord.gg/8qbreUM "Bigger Discord button image") 
