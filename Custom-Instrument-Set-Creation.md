@@ -192,7 +192,13 @@ In MM, instruments have some differences. Each instrument envelope has two attac
 
 How do the two decays work? I'm still not sure, and not sure anyone in the community knows either. My own testing has had mixed results:
 I believe increasing the attackRate is the same as increasing attack, 2 is standard, but the jazz guitar is changed a lot by a value of 32.
+
+[[images/seq64 ADS changes.jpg]]
+
 I believe decreasing the releaserate is the same as increasing release, where going from 150 to 100 means a longer release. 255 is off, and some samples ignore release rate entirely (cathedral bell in Romani Ranch's instrument set for one).
+
+[[images/seq64 release rate.jpg]]
+
 I don't know what the difference between the values and the rates are for decay, you can sometimes increase both and get more effect, but the effect is different if you increase one vs the other. (I'm being vague because I lack the vocabulary to describe how they differ, you might want to try it yourself)
 
 ### Samples and Splits
