@@ -91,11 +91,11 @@ There is no perfect way to convert most songs to MM because the instruments are 
 
 **Known seq64 MIDI to zseq conversion bug:** Seq64 does NOT support stacking notes or notes within notes, this is not a MIDI limitation but a seq64 bug, as there are many games that might stack notes inside of each other for audio effect or start another note before finshing the previous one, but as seq64 does not support this, we have to avoid it manually.
 
-[[images/note within note.jpg]]
+[[images/note within note.png]]
 
 If you leave these notes intact, typically, the song will slowly lose notes as the song plays until the instrument dies. Check your seq64 console output after a MIDI import it should be throwing errors during the channel reading portion if either of these notes are found.
 
-[[images/stacked notes.jpg]]
+[[images/stacked notes.png]]
 
 **If converting music:** A lot of MIDIs come with mixed percussion tracks that will match the percussion kit it was designed for, and **does not match MM’s percussion kits**. You will likely have to shift certain drums (up or down notes) to match the correct notes/samples needed to play those instruments, like moving crash several notes down, moving shaker up, and moving timpani/kick (Timpani is in the Upper samples of orchestra, not lower). Sometimes these channels should be broken into separated channels for visual aid or for channel pan adjustments (some songs require hats more in one ear than other, same with kick drum, can’t choose the pan of one drum unless they are on different channels, or you get crazy with the pan automations, but if its always one or the other, just separate them). In FLS you can select all notes that use the same key by selecting the key with the select tool in piano roll, in addition to drag box selection.
 
