@@ -176,7 +176,7 @@ To make your percussion only set compatible with the set you want to replace, fi
 
 At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now add the new instruments you want by doing the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. 
 
-**WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize.
+**WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize. If you need more space, pointerize bank 0x4 to free up its space, but do not shift the bank.
 
 To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
 
@@ -242,6 +242,8 @@ Also don't forget to loop if your song needs it, same as the regular vanilla ins
 Same as the regular vanilla instrument set tutorial: Switch to the MIDI tab, import your MIDI with the import midi button and set the loop branch and song length if necessary.
 
 ## Step 6: Test the rom to make sure everything sounds good
+
+Injecting a bank into a bank slot is just like injecting a sequence into a sequence slot except you select "Audiobank Index" to select the list of banks to inject into. I typically inject into bank 0x3 for testing because its almost as big as they come size wise, and it has no unique instruments found in no other thanks, so you can still pull all the instruments you might want from another bank after 0x3 is destroyed. If 0x3 still isn't big enough for a test bank (that is a bad sign, you might want to make sure you don't have unused data bloating your bank) you can pointerize bank 0x4 which gives you bank 0x4 as empty space added to bank 0x3.
 
 After injecting the bank into a bank slot, injecting zseq into a sequence slot, pointing the sequence slot's instrument set at the new custom set you made, save the rom. You should now be able to load the rom into a emulator to listen to it and make sure nothing is broken.
 
