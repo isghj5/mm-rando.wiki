@@ -283,6 +283,10 @@ then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, 
 
 (you can tell windows that 7z can open MMRS files and 7z can auto detect its a zip even after being renamed)  
 
+***WARNING:*** our zip reader is not capable of reading a 7zip or rar file, it MUST be a Zip archive, not just any compressed archive.
+
+***WARNING:*** our zip reader only checks out the base directory inside of an archive, if the files are inside of a folder inside of the zip, then it will NOT be detected, and nothing will happen.
+
 ### Creating a listening sample
 
 When other people want to add music to their game, they often want to hear what your music will sound like before they consider adding it to their game. 
