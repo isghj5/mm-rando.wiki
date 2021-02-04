@@ -287,6 +287,8 @@ then rename your MY-MUSIC.zip it to MY-MUSIC.mmrs for the randomizer to use it, 
 
 ***WARNING:*** our zip reader only checks out the base directory inside of an archive, if the files are inside of a folder inside of the zip, then it will NOT be detected, and nothing will happen.
 
+***WARNING:*** our zip reader is picky about filenames, and is case sensitive. the categories file must start with a lower case 'c', and if you have custom instrument sets included, the sequence, bank, and bankmeta must all have the same spelling for the number, for them to be considered paired.
+
 ### Creating a listening sample
 
 When other people want to add music to their game, they often want to hear what your music will sound like before they consider adding it to their game. 
