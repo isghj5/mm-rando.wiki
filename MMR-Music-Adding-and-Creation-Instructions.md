@@ -295,6 +295,21 @@ When other people want to add music to their game, they often want to hear what 
 
 You have two options: You can inject the song into a rom and play the song in-game and record the audio output (which is more accurate to how it will sound in an MMR seed) or you can render a close approximation from your MIDI editor. For recording you have several options: PJ64 has an audio plugin that supports recording directly to file with limitations. You can download the free program Audacity which can record system volume, or you could download the free video recording program OBS (Open Broadcast Software) which is commonly used by streamers to record their games and screen to streaming websites, but also supports recording to video instead (and captures system auio).
 
+### Songtest
+
+For testing a song and recording a sample, you can add a token to a songs name to force that song every seed to be placed into the seed.
+
+This token is "songtest", if you made a MMRS file it can go anywhere in the filename, at the start: "songtest-music.mmrs" the end "music_songtest.mmrs" or anywhere "why-songtest-tho.mmrs". If you made a zseq, it has to go in the filename section, before the first underscore (_) character in the filename.
+
+* With songtest in a song's filename, any seed that song will be placed in:
+* Title screen: reachable without any controller input
+* File select: a clean spot where the song plays forever
+* Clocktown Day 1: Good for comparing to average gameplay volume, and you can trigger fanfares to see if fanfares kill your song
+* Combat music: good when you aren't sure if its loud enough, and/or if it kills BGM
+* Any other song slot that shares a category with your song: so you can check volume in minigames, dungeons, bossfights, zorahall, ect
+
+just don't forget to remove songtest from the filename when you are done testing/recording.
+
 If you do decide to render in your editor, and you have FLS, DezZival suggests you set resampling to 2-point or 6-point, which more accurately represents how it wont be re-sampled on n64 hardware.
 
 ### Questions?
