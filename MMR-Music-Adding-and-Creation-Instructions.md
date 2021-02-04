@@ -87,6 +87,8 @@ There is no perfect way to convert most songs to MM because the instruments are 
 
 **Note regarding n64 compatibility:** The n64 hardware only supports 16 channels that can play 4 notes maximum at a given time (64 total). If you try to play a fifth note one of the previous notes will be killed to start the 5th note. When converting music its important to remember that this limitation does NOT exist for your midi player, and does not exist for many other game consoles, so you will sometimes find music that was made without this kind of restriction, it will sound fine in your midi player, but will sound like garbage when injected into a MM rom. Look in the seq64 console for "Note out of order" errors to catch these if you hear issues with your songs.
 
+Also sound effects share these channels with the music, if you have spare channels you might want to avoid using more than 3 notes per channel for Background music, and 2 per channel for combat/boss music, as the sound effects can clip the notes just as notes can clip other notes. You can mitigate this a bit by setting the song channel priority higher, but that's extra work.
+
 [[images/too many notes.jpg]]
 
 **Known seq64 MIDI to zseq conversion bug:** Seq64 does NOT support stacking notes or notes within notes, this is not a MIDI limitation but a seq64 bug, as there are many games that might stack notes inside of each other for audio effect or start another note before finshing the previous one, but as seq64 does not support this, we have to avoid it manually.
