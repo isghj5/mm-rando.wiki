@@ -81,9 +81,9 @@ Load your midi into your editor, In FLS, a new MIDI will start with 100% volume,
 
 Now you need to then assign each channel of your midi to a MM instrument. In FLS this is as simple as taking your MM soundfont files and draging them from the filesystem onto your FLS channel boxes, or onto a channel in the Channelrack (just don't miss it opens a new channel). The MM soundfont linked has both an ALL.sf2 which should include all instruments in the game (except banks 00-2 those are special and should be ripped) and individual banks with only the instruments found in those banks, I typically use ALL when I'm exploring what a song might soundlike, because it shows me almost all available instruments, and I can switch between them faster than switching banks.
 
-Which instrument to choose per channel is up to you, the converter/creator. If you are converting music, this can be a guessing game with some instruments. Some MIDIs come with instrument names; if the MIDI was handmade by someone the instrument names might be semi-accurate, if the MIDI was ripped from a game however the MIDI will be assigned a number matching what was used in-game, which will not match your computer soundfont and those instrument names can be ignored. In general, any channel that uses only one note for the whole instrument (c5 hit over and over and over) is a percussion instrument, many percussions can be merged into one channel for a percussion kit, spliting those big channels can be useful to visually sorting which notes use which percussion, and if you make a custom bank for multiple percussion kits (some songs want more than is found in one vanilla MM kit) then splitting makes it so you can assign them later.
+Which instrument to choose per channel is up to you, the converter/creator. If you are converting music, this can be a guessing game with some instruments. Some MIDIs come with instrument names; if the MIDI was handmade by someone the instrument names might be semi-accurate, if the MIDI was ripped from a game however the MIDI will be assigned a number matching what was used in-game, which will not match your computer soundfont and those instrument names can be ignored. In general, any channel that uses only one note for the whole instrument (c5 hit over and over and over) is a percussion instrument, many percussion instruments can be merged into one channel for a percussion kit, splitting those big channels can be useful to visually sorting which notes use which percussion, and if you make a custom bank for multiple percussion kits (some songs want more than is found in one vanilla MM kit) then splitting makes it so you can assign them later.
 
-There is no perfect way to convert most songs to MM because the instruments are different, even standard instruments like piano/guitar/piccolo will sound different because of tuning and sample recording methodology. Sometimes you will have to just try different instruments until you find one that sounds good, even if it's not in the spirit of the original song or matches the mood. IMO, the goal is to convert music so that sounds good, quality of the music end product is the priority, instrument accuracy (faithfulness) to the original or to MM's theme/feel should comes second.   
+There is no perfect way to convert most songs to MM because the instruments are different, even standard instruments like piano/guitar/piccolo will sound different because of tuning and sample recording methodology. Sometimes you will have to just try different instruments until you find one that sounds good, even if it's not in the spirit of the original song or matches the mood. IMO, the goal is to convert music so that sounds good, quality of the music end product is the priority, instrument accuracy (faithfulness) to the original or to MM's theme/feel should come second.   
 
 **Note regarding n64 compatibility:** The n64 hardware only supports 16 channels that can play 4 notes maximum at a given time (64 total). If you try to play a fifth note one of the previous notes will be killed to start the 5th note. When converting music its important to remember that this limitation does NOT exist for your midi player, and does not exist for many other game consoles, so you will sometimes find music that was made without this kind of restriction, it will sound fine in your midi player, but will sound like garbage when injected into a MM rom. Look in the seq64 console for "Note out of order" errors to catch these if you hear issues with your songs.
 
@@ -161,7 +161,7 @@ Switch to the Audioseq tab and you should see data in the middle under "Loaded S
 
 [[images/load_midi.jpg]]
 
-Really big MIDIs can take awhile for seq64 to convert, seq64 should have a console window and you can see it working in there if you want to see visible proof its not frozen
+Really big MIDIs can take awhile for seq64 to convert, seq64 should have a console window and you can see it working in there if you want to see visible proof its not frozen when the GUI stops responding.
 
 ### Pointing the end song branch at your loop
 
@@ -241,8 +241,8 @@ Once everything sounds good, you can save your file as ZSEQ in the Audioseq tab,
 To play in the randomizer there are three options: 
 
 1) (recommended) Combine your ZSEQ and extras into a MMRS File.
-2) If your sequence uses a vanilla bank, you can also just rename your file FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the MMRS solution (also the project founder specifically requested we find an alternative, but haven't yet forced us to move, so this might not be an option one day)
-3) (not recommended) move your ZSEQ file to the Resources/music folder with or without a file extension, then add the file to the Utils/SEQS.txt file using SEQS.txt fileformat (See the advanced MMR music guide in the side bar to learn how to edit this file) (This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.)
+2) If your sequence uses a vanilla bank, you can also just rename your raw zseq file with the filename format FILENAME_INSTSET_CATEGORIES.zseq and the rando will find them, but this is a bit uglier than the MMRS solution (also the project founder specifically requested we find an alternative, but haven't yet forced us to move, so this might not be an option one day)
+3) (recommend avoid) move your ZSEQ file to the Resources/music folder with or without a file extension, then add the file to the Utils/SEQS.txt file using SEQS.txt fileformat (See the advanced MMR music guide in the side bar to learn how to edit this file) (This will only work for you though, you won't be able to share it with others without them also adding the entry to their SEQS.txt file.)
 
 ### MMRS File Format (very easy to make, and prefered)
 
@@ -263,7 +263,12 @@ Categories describe which places your music can show up here is the list we have
 16 = Special (Just Ending CS and Title Screen)  
 thanks to darkychao for gathering this for us, since DB didn't write it down  
 
-E.g. if you made music that you want to play in the field or a dungeon, and it uses bank 18, create an archive:  
+Also, as of MMR 1.13, each song has it's own unique category, which is the sequence number as hex added to 0x100. Combat music, for instance, is song number 0x1A in the vanilla game, the category is 0x1A + 0x100 = 11A. You can look these up in the SEQS.txt file found on the MMR github, or on deathbasket's sequence resource page linked at the top of this guide, but this is mostly if you want to be super specific with your m
+
+
+Example of making a MMRS file: you made music that you want to play in the field or a dungeon, and it uses bank 18    
+
+Create a zip archive and place your categories.txt file and zseq inside of it:  
 
 MY-MUSIC.mmrs  
 - categories.txt = 0,2 (in this example)  
