@@ -2,7 +2,7 @@ So you wanted to convert or create a song, but it need a Banjo, but then you loo
 
 This guide will attempt to explain/summarize the process of making a custom instrument set for your songs to use in Majora's Mask Randomizer.
 
-For larity, I try to use "Instrument set" instead of "Bank" to describe these objects because they contain instrument meta data, but do not contain the actual sound files, and some people confuse "bank" with "soundbank" which stores the sound files themselves (officially called the Audiotable for Zelda64) but if I call them banks here, I'm referring to the same thing as the instrument set.
+For clarity, I try to use "Instrument set" instead of "Bank" to describe these objects because they contain instrument meta data, but do not contain the actual sound files, and some people confuse "bank" with "soundbank" which stores the sound files themselves (officially called the Audiotable for Zelda64) but if I call them banks here, I'm referring to the same thing as the instrument set.
 
 A lot of info regarding zSequence and bank creation can be gleaned from this instruction video from Hylian Modders: https://www.youtube.com/watch?v=_DwqyDw6kHk  
 
@@ -245,11 +245,9 @@ Same as the regular vanilla instrument set tutorial: Switch to the MIDI tab, imp
 
 Injecting a bank into a bank slot is just like injecting a sequence into a sequence slot except you select "Audiobank Index" to select the list of banks to inject into. I typically inject into bank 0x3 for testing because its almost as big as they come size wise, and it has no unique instruments found in no other thanks, so you can still pull all the instruments you might want from another bank after 0x3 is destroyed. If 0x3 still isn't big enough for a test bank (that is a bad sign, you might want to make sure you don't have unused data bloating your bank) you can pointerize bank 0x4 which gives you bank 0x4 as empty space added to bank 0x3.
 
-After injecting the bank into a bank slot, injecting zseq into a sequence slot, pointing the sequence slot's instrument set at the new custom set you made, save the rom. You should now be able to load the rom into a emulator to listen to it and make sure nothing is broken.
-
-Saving a bank to a rom is no different from injecting a zseq: In the Files Tab, select Audiobank Index, which should populate the banks in the list, select the one you want to overwrite with your mouse and hit the Save Bank button near the bottom.
-
 [[images/save_instrumentset_to_rom.jpg]]
+
+After injecting the bank into a bank slot, injecting zseq into a sequence slot, pointing the sequence slot's instrument set at the new custom set you made, save the rom. You should now be able to load the rom into a emulator to listen to it and make sure nothing is broken.
 
 ## Step 7: Rip the sequence and bank data from the rom with my bank ripper script
 
@@ -272,20 +270,6 @@ Then you can just select the bank, bankmeta, and sequence and hit F2 to rename t
 As of April 2020, MMR uses a new file called MMRS to combine the sequence and bank objects into one file for ease of sharing, and organization.
 
 Each MMRS file is just a zip with your files slightly renamed and placed inside of it with a categories.txt file that contains the categories your song has to help MMR place it in the right sequence slots.
-
-Categories describe which places your music can show up here is the list we have (Feb/2020):  
- 0 = Field  
- 1 = Towns  
- 2 = Dungeon  
- 3 = Indoors  
- 4 = Minigame  
- 5 = Action Cutscenes/Events (aliens, sharp, etc.)  
- 6 = Calm Cutscenes/Events, Character Themes (Keaton, File Select, Song of Healing CS, etc.)  
- 7 = Boss Fight  
- 8 = Item Get, Minigame Win, Soaring CS  
- 9 = Game Over  
-10 = Area Clear  
-16 = Special (Just Ending CS and Title Screen)  
 
 For songs with custom instrument sets, just name the bank and metadata same as the sequence and place all three in the file with the categories.txt. 
 
