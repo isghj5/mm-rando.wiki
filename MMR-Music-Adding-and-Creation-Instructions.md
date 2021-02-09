@@ -216,6 +216,8 @@ Here is a guide on making custom instrument sets: https://github.com/isghj5/mm-r
 
 If all the instruments are different than what you expect (harp instead of guitar, drums instead of flute), you forgot to set the correct instrument set for your song, go back to seq64 files tab and set the bank (bottom right) and save the rom again. If one instrument is wrong, that instrument is set wrong and you must return to the Audioseq tab->Chn section->Instrument and change that instrument to the right value, save sequence again, then rom. 
 
+If the seq in audioseq is empty except for a single seqheader after importing a midi, and your seq64 console is full of note errors (No Track Note command defined), you forgot to load your seq64 romdesc for Majora's Mask. Load the romdesc into seq64, then try to import your MIDI again.
+
 If the instruments sound only a little off, like extra reverb, there was a flaw in your soundfont when you designed the midi. If your sequence uses vanilla banks, not much you can do from this side, tweak your soundfont so that it matches more closely. If you're using a non-vanilla instrument set, open the bank in the Audiobank tab of seq64 and modify settings in the envelopes folder.
 
 If only a few instruments are miscalibrated, make sure your midi only uses 15 or fewer channels, MM cannot handle more than that. If only one is wrong, maybe you misclicked, check that the wrong instrument(s) values are correct in the relevant channel headers.
