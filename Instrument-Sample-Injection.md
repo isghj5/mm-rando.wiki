@@ -8,11 +8,27 @@ You can skip the ripping section of this guide if you want to reuse my previousl
 
 I still advise you attempt to read the whole guide as it will explain what to do with these samples and xml files.
 
-### Summary:
+### Summary of using previously ripped instruments:
 
-For your song to use a sample, it must be in a format that can be injected into the MM rom and read by the game, then included with the MMRS file, and a bank tweaked to use that custom sample (custom instrument using new sample) must be included.
+Once these instruments are ripped they should exist as a collection of files:
+* The Sound sample files that will be injected into the game
+* The Instrument data necessary to turn the sound sample into an instrument
 
-Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification. 
+The Sound sample file is a aifc that has been stripped of its header, we call it zsound because I didn't know what else to call it when I first got it, N64Tools/Soundtool calls it "Raw" but that's what seq64 calls a zseq file, Raw is too ambiguous. To use in a MMRS we place this file as-is in our MMRS file next to all our other files.
+
+The instrument data can exist in three formats: 
+
+1) The instrument can exist as a seq64 bank xml file, that contains all the instrument data as part of an instrument in the bank, to use this data we have to load the xml into seq64 and add to a custom instrument set. We also have to make sure the instrument address matches the data in the zsound filename, scroll down to learn more about this (although if sharing your instruments with others, this should already be done).
+
+2) The instrument can already exist in a premade instrument set xml file, which contains not just the one instrument but an entire bank, you can modify this bank as needed to create the bank you want to use.
+
+3) The instrument can already exist as a pre-compiled zbank file, which to use we place in the MMRS file like our custom banks, and tweak the zseq to use the instruments used in that bank. You'll have to use songtest to test this song, as seq64 does NOT support importing raw bank files. Don't forget to include the bank meta.
+
+### Summary of creating new instruments:
+
+To create a new instrument you need sound files to turn into samples, and you need instrument meta data used to turn the samples into instruments.
+
+Any sample needs to be in a format that the n64 hardware can read, N64-Tools Soundtool can convert them from wav, but in OOT's case we can just rip them from the game and re-inject as-is without modification. Creating new samples from scratch is kinda tricky right now, so this guide assumes you are ripping instruments from other N64 games only.
 
 Each sample has predictors which help the hardware render the sound, these have to be created or ripped (in the instrument set data).
 
