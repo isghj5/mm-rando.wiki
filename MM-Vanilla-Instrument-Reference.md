@@ -18,15 +18,15 @@ Here is the new updated list of all instruments available:
   03 wet footsteps   
   04 splashy footsteps   
   05 dirty footsteps.. 2?  
-  07 unknown basey footsteps  
+  07 unknown basey footsteps   
   08 Chest reveal final sfx, (oot) ice switch enable, skull kid spot light    
   09 Low Splash? High: Scratch  
   0A Dusty kicking footstep (fast, slightly sliding in the dirt/dust)    
-  0B soft dull drum, might be the kick actually high: arrow into soft wood    
+  0B soft dull drum, might be the kick actually   high: arrow into soft wood    
   0C splash or spray    
   0D dirty shaker/ running sand     
   0E leaver sand dig?     
-  0f high: geurdo wind low: cracking egg, or scratchy insect   
+  0f high: geurdo wind   low: cracking egg, or scratchy insect   
   10 monster on sand     
   11 wave crashing?      
   12 small splash?   
@@ -41,7 +41,7 @@ Here is the new updated list of all instruments available:
   1C Locking mechanism, clicking  
   1D is Sword unshieth, or sword sharpening  
   1E is Boomerang?  
-  1F Something wooshing in the air
+  1F Something wooshing in the air     
   20 is metal clang industrial, like sword on metal pipe  
   21 high is empty bow twang, low is draw string, very low sounds like creaking wood ship  
   22 high is bird cry? mid is chain being drawn  
@@ -56,15 +56,15 @@ Here is the new updated list of all instruments available:
   2C is lens of truth, high is another fling/flying sfx  
   2D Two different door samples    
   2E is like ghost oh-choir, list ghost malon, high end is very alien like, kinda earthboundish  
-  2F Explosion  
+  2F Explosion   
   30 Horse Galloping     
   31 ...      
   32 Low is neigh, high is horse hrumph  
   33 Low: water flowing, trickle stream, high is waterfall  
-  34 Echoey percussion flute synth ("boop!" or "woop!")  
+  34 Ocarina with an effect placed on it   
   35 Ocarina  
-  36 is castle gate lowering/raising, and metal door  
-  37 rock rolling in the mud  
+  36 Castle gate lowering/raising (from OOT), and metal door  
+  37 Rock rolling in the mud  
   38 Low: Lava Bubbling, high: Soup Bubbling    
   39 Chain gate mechanism  
   3A Chicken (calm clucking)  
@@ -180,7 +180,7 @@ Here is the new updated list of all instruments available:
   2B Low: Goron "Huh?" G4 High: Goron WhoaaaOO (B8)  
   2C High: Frog ribbit, Low: Night wolf Howl   
   2D Phantom Ganon "Ha!" after spinning his staff and throwing a ball of light at you (F5)   
-  2E ... empty?   
+  2E ...   
   2F Light brush sfx, Deku moving?  
   30 Wizrobe dies (C5)   
   31 Thud sfx  
