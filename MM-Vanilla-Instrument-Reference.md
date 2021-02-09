@@ -497,9 +497,9 @@ f Piano
     
 ### Bank 0x12 (Giants theme)    
 0 Ocarina    
-1 Trumpet Low (Different Trumpet Sample)
-2 Acoustic Guitar         
-3 Rawhide Drum
+1 Trumpet Low (Different Trumpet Sample)     
+2 Acoustic Guitar    
+3 Rawhide Drum     
 4 Strings Ensemble    
 5 Strings Ensemble (Same as Above)   
 6 Pizzicato Strings   
@@ -511,7 +511,8 @@ b Female Choir
 c Giant Voice    
 **Percussion Kit:** ...          
     
-### Bank 0x13 (Zora's Band music)    
+### Bank 0x13 (Zora's Band music)   
+*** WARNING:*** one of these pianos is labeled wrong 
 0 Bass Guitar    
 1 Saxophone    
 2 Plucked Bass    
@@ -546,7 +547,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 3 Jazz Guitar ALT   
 4 Wind Cave    
 5     
-6 High Hat Noise     
+6 High Hat Noise (VERBHOD6 sample)      
 7 Jazz Guitar ALT (Same as Above)    
 8 Jazz Guitar (More Release, Much lower Decay)   
 9     
@@ -609,8 +610,8 @@ f Wind
 ### Bank 0x1A (Cave)    
 0 Wind Cave    
 1 Pit Hit (Metal drum in echo chamber)    
-2 High Hat Noise ALT    
-3 Cave Pad (Infamous cave sound)   
+2 High Hat Noise ALT (VERBHOD6 sample)   
+3 Cave Pad (spectrasonics distorted reality DANGER sample)   
 **Percussion Kit:** ...          
     
 ### Bank 0x1B (Mask Salesman theme)    
@@ -652,7 +653,7 @@ a Strings Ensemble
 ### Bank 0x1E (Ikana Canyon)    
 0 Cave Wind    
 1 Piano    
-2 Cave Pad    
+2 Cave Pad (spectrasonics distorted reality DANGER sample)    
 3 Synth Strings    
 4 Electric Piano/Organ   
 5 Male Choir    
