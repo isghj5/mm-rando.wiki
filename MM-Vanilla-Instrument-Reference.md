@@ -512,7 +512,7 @@ c Giant Voice
 **Percussion Kit:** ...          
     
 ### Bank 0x13 (Zora's Band music)   
-*** WARNING:*** one of these pianos is labeled wrong 
+*** WARNING:*** one of these pianos is labeled wrong     
 0 Bass Guitar    
 1 Saxophone    
 2 Plucked Bass    
@@ -545,7 +545,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 1     
 2 Wind    
 3 Jazz Guitar ALT   
-4 Wind Cave    
+4 Cave Wind (spectrasonics distored reality OMINOUSITY sample)      
 5     
 6 High Hat Noise (VERBHOD6 sample)      
 7 Jazz Guitar ALT (Same as Above)    
@@ -608,7 +608,7 @@ f Wind
 **Percussion Kit:** Tambourine    
     
 ### Bank 0x1A (Cave)    
-0 Wind Cave    
+0 Cave Wind (spectrasonics distored reality OMINOUSITY sample)      
 1 Pit Hit (Metal drum in echo chamber)    
 2 High Hat Noise ALT (VERBHOD6 sample)   
 3 Cave Pad (spectrasonics distorted reality DANGER sample)   
@@ -651,7 +651,7 @@ a Strings Ensemble
 **Percussion Kit:** ...          
     
 ### Bank 0x1E (Ikana Canyon)    
-0 Cave Wind    
+0 Cave Wind (spectrasonics distored reality OMINOUSITY sample)   
 1 Piano    
 2 Cave Pad (spectrasonics distorted reality DANGER sample)    
 3 Synth Strings    
