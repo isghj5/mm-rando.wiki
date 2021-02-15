@@ -334,6 +334,6 @@ Just don't forget to remove songtest from the filename when you are done testing
 
 ### Questions?
 
-If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
+If you have questions or need help visit #music channel in the MMR discord: https://discord.gg/8qbreUM  
 
 [![MMR Discord Link](images/discord_fake_image.jpg)](https://discord.gg/8qbreUM "Bigger Discord button image") 
