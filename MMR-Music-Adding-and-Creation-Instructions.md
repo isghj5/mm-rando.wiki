@@ -175,6 +175,8 @@ If your song does not end at the end of a MIDI bar, seq64 will make the song pla
 
 [[images/sequence_length.jpg]]
 
+Alternatively, you can shorten the end of the song in sekaiju by moving the End of Track events, but man, you'll have to ask darkychao if you want help with that it makes no sense to me ¯\\_(ツ)_/¯
+
 ### Changing the instrument a channel uses
 
 If you didn't assign instruments at midi export, you will need to assign them now. Select the first Chn item in the Loaded Sequence window and on the right a list of commands should show, one of these is the instrument command, select it with your mouse and in the bottom right of the page you should see a Value: text box. Insert the hex value of the instrument in the audio bank you are using here. Do this for every Chn section in the loaded sequence. 
