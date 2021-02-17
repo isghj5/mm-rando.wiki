@@ -112,6 +112,9 @@ sm64-wingcap-romani_24_51.zseq
 
 For the song to only be randomized into the aliens category.  
 
+MMRS files have categories too, the categories are inside of the file. MMRS files are really zip archives that contain all the details of the song, if you open the MMRS as a zip, inside should be a categories.txt file, that file should have 1-10 bytes of the categories, change that file and make sure the MMRS file saved your changes.
+
+
 ## Adding more songsequences
 
 There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. Make sure you name them starting with "mm-" as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those characters.  
