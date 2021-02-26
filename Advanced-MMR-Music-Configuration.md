@@ -86,11 +86,11 @@ To do this add "no-recycle" as the last line of data to a song slot. It can only
 **NOTE**: no-recycle is only for vanilla songs, if you add no-recycle to a non-mm song the randomizer will error. If you don't want a non-vanilla song that comes with MMR to be used, remove the file itself or remove the whole data for that song from the SEQS.txt
 
 ## Music plando: Forcing a specific song into a specific slot for all seeds  
-A songslot will only be populated by songs with the same category, with the exception of the luck roll, that puts slightly out of category songs in one slot or another, but only rarely.
+A songslot will only be populated by songs with the same category, with the exception of the luck roll, that puts slightly out of category songs in one slot or another, but only rarely, and music luck roll only happens for categories 0-16.
 
 If you give your song and songslot their own unique category, like 1229, which isn't even close to the 0-16 categories MMR uses, then only 2 songs can fit into that songslot: the song you want and the vanilla song that gets the same categories as the slot. If you use no-recycle, that vanilla song is removed, leaving you with only the one song you want in that slot.  
 
-example: you always want rainbow road in the aliens slot  
+[Example 1]: you always want [Rainbow Road] in the [Aliens theme] slot  
 mm-aliens  
 51            <- change this to a unique category that hasn't already been set and matches the replacement song  
 16  
@@ -102,12 +102,12 @@ mk64-rr
 51            <- change this to a unique category that hasn't already been set and matches the replacement song
 24  
 
-example2: you want sm64 wingcap romani version to always play in aliens slot
+[Example 2]: you want [SM64 Wingcap ~romani version~] to always play in the [Aliens Theme] slot
 change the filename from  
-sm64-wingcap-romani_24_4.zseq  
+`sm64-wingcap-romani_24_4.zseq`   
 
 to   
-sm64-wingcap-romani_24_51.zseq  
+`sm64-wingcap-romani_24_51.zseq`   
 ------------------------------^  
 
 For the song to only be randomized into the aliens category.  
@@ -117,7 +117,7 @@ MMRS files have categories too, the categories are inside of the file. MMRS file
 
 ## Adding more songsequences
 
-There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the list, finding their instrument set, and adding them as entries in the SEQS.txt file. Make sure you name them starting with "mm-" as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those characters.  
+There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the song list, finding their instrument set, and adding them as entries in the SEQS.txt file. Make sure you name them starting with "mm-" as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those characters.  
 
 example: if you want to randomize piano practice, the music Evan the band leader plays in his room  
 
@@ -126,7 +126,7 @@ mm-pianopractice
 13  
 6e  
 
-Or the sometimes requested: final hours, the song plays as the moon falls on night 3:  
+Or the sometimes requested: final hours, the song plays as the moon falls on final night:  
 
 mm-finalhours  
 5,7  
@@ -134,4 +134,4 @@ mm-finalhours
 57  
 
 ## I want OOTR style music rando without categories, only BGM and Fanfare distinction
-Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot
+Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot to prevent mellow/ambient/quiet music being placed on bosses, and loud/anxiety music being placed in places where nothing is happening.
