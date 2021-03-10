@@ -152,8 +152,6 @@ Your newest instrument should be the last number in the list of instruments, to 
 
 [[images/create_new_slots.jpg]]
 
-**WARNING**:Do **NOT** fill slot 9, this is a cursed slot you will regret it.
-
 **WARNING**:Do **NOT** fill more than 15 slots (higher than instlist[15]), it is not usable.
 
 **WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they wont have the right name if the rom was saved and re-loaded.
