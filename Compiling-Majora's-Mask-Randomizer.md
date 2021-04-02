@@ -35,7 +35,7 @@ https://dotnet.microsoft.com/download/dotnet/5.0
 
 You want the versions that work with your specific computer that you wish to compile with.
 
-And you want a compiler that can compile C#/.NET programs. Microsoft wants you to buy the expensive Visual Studio, the free version called "VS community edition" works fine if you cannot afford the full program.
+And you want a compiler that can compile C#/.NET programs. Microsoft wants you to buy the expensive Visual Studio, the free version called "VS community edition" works fine if you cannot afford the full program. When installing VS, it will offer you many additional downloads, you want `.NET Desktop development` the rest are optional and shouldn't be needed for this project.
 
 **Do not** use VSCode or VSCodium for this project, it takes 10x as much effort and if you can figure that out this whole guide is pointless for you. 
 
