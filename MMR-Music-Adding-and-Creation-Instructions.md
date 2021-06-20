@@ -133,13 +133,13 @@ FLS12 doesn't have the option to add a loop point so I need a second midi editor
 
 Open your midi in Sekaiju, right-click on the bar right above the bar count, where blue letters display the timing of the midi, and select "Insert Marker", add a name ("Section 1" works but some marker names wont be detected by seq64) and make sure the timer is set to the exact location of where the song loop resets. 
 
+[[images/sekaiju_looping.jpg]]
+
 ***WARNING*** Seq64 has a design flaw where if you place a loop marker across an existing note Seq64 will separate the start and end of the note and possibly break the whole song, make sure the loop marker will be placed in a spot between notes to avoid this. One of the symptoms of this is an instrument will slowly start dying, losing more and more notes until all notes are gone, and will reset back to working instrument only after it loops. Sometimes you can get around this by just extending the song a bit so that the loop marker fits in a different spot, sometimes you have to remove an echoing channel or shorten a note and re-lengthen it again after seq64.
 
 [[images/seq64_note_off_error.jpg]]
 
 ***Note***: MIDI timing index starts at 1, so very start of the song is 1:01, not 0:0, and if the bars are separated by fourths, then the fourth bar is actually 1:04 because we started at 1:01. Keep this in mind when setting the loop point. However, while the midi bar and quarter bar start at 1, the parts per quarter bar start at 0 (0-95 standard MIDI, 0-47 in zSequence) so the very start of your song is not 1:01:01 but really 1:01:00
-
-[[images/sekaiju_looping.jpg]]
 
 # Step 3: Converting to zseq
 Now it's time for seq64. This program is a bit unintuitive to use, there are a lot of features we don't need, so I'll explain the exact steps you need to take.
