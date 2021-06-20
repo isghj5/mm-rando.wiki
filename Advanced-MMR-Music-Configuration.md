@@ -46,8 +46,6 @@ Categories MMR uses:
 **WARNING**: do NOT miscategorize a looping BGM as a fanfare, it will cause doggy race track to soft lock, and several other spots in the game might softlock.
 
 ## Changing categories of a third party song  
-zseq and mmrs files have catgories in metadata inside of the file, these can be changed by you without too much effort.
-
 zseq files need to have the metadata in the filename itself, it's the list of numbers separated by dashes at the end of the filename.    
 example:  
 oos-dancingdragon_24_1-2-3-4-6.zseq  
