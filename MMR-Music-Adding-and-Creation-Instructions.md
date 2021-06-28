@@ -325,7 +325,7 @@ If you do decide to render in your editor, and you have FLS, DezZival suggests y
 
 For testing a song and recording a sample, you can add a token to a songs name to force that song every seed to be placed into the seed.
 
-This token is "songtest", if you made a MMRS file it can go anywhere in the filename, at the start: "songtest-music.mmrs" the end "music_songtest.mmrs" or anywhere "why-songtest-tho.mmrs". If you made a zseq, it has to go in the filename section, before the first underscore (_) character in the filename, eg songtest_music_3_0-2-3.zseq.
+This token is "songtest", if you made a MMRS file it can go anywhere in the filename, at the start: `songtest-music.mmrs` the end `music_songtest.mmrs` or anywhere `why-songtest-tho.mmrs`. If you made a zseq, it has to go in the filename section, before the first underscore (_) character in the filename, eg `songtest-music_3_0-2-3.zseq`.
 
 With songtest in a song's filename, any seed that song will be placed in:
 * Title screen: reachable without any controller input
