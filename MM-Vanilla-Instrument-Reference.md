@@ -591,7 +591,7 @@ a Kagura Suza
 ### Bank 0x19 (Clocktown/Stonetower)    
 0 Dulcimer/Santoor    
 1 Ocarina    
-2 Bassoon ALT
+2 Bassoon ALT     
 3 Oboe    
 4 Fiddle    
 5 Harmonica    
@@ -696,7 +696,7 @@ f Tambourine
 0 Piccolo    
 1 Oboe    
 2 Female Choir    
-3 Bassoon ALT
+3 Bassoon ALT      
 4 Horn    
 5 Trumpet    
 6 Trombone    
@@ -720,7 +720,7 @@ f Male Choir
 0 Piccolo    
 1 Oboe (UNUSED)   
 2 Clarinet    
-3 Bassoon ALT
+3 Bassoon ALT       
 4 Horn (UNUSED)   
 5 Trumpet (UNUSED)   
 6 Trombone (UNUSED)   
