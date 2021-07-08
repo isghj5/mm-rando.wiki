@@ -322,7 +322,7 @@ c Pizzicato Strings
 0 Harp    
 1 Harp (Same as Above)   
 2 Harp (Same as Above)   
-3 Harp ALT (Upper Sample Only)   
+3 Harp ALT (Middle Sample Only)   
 4 Strings Ensemble ALT (High Attack)  
 5 Ocarina    
 6 Male Choir    
@@ -385,7 +385,7 @@ e Fiddle (Same as Above)
 a Strings Ensemble   
 b Strings Ensemble (Same as above)  
 c Pizzicato Strings   
-**Percussion Kit:** Orchestra Kit           
+**Percussion Kit:** Orchestra Kit (Partial)          
 
 ### Bank 0x0A (Minigame Shop Ambience)    
 0 Piccolo/Flute    
