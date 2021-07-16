@@ -139,7 +139,9 @@ Open your midi in Sekaiju, right-click on the bar right above the bar count, whe
 
 [[images/sekaiju_looping.jpg]]
 
-***WARNING*** Seq64 has a design flaw where if you place a loop marker across an existing note Seq64 will separate the start and end of the note and possibly break the whole song, make sure the loop marker will be placed in a spot between notes to avoid this. One of the symptoms of this is an instrument will slowly start dying, losing more and more notes until all notes are gone, and will reset back to working instrument only after it loops. Sometimes you can get around this by just extending the song a bit so that the loop marker fits in a different spot, sometimes you have to remove an echoing channel or shorten a note and re-lengthen it again after seq64.
+### Issue: Do not split notes with a loop marker
+
+Seq64 has a design flaw where if you place a loop marker across an existing note Seq64 will separate the start and end of the note and possibly break the whole song, make sure the loop marker will be placed in a spot between notes to avoid this. One of the symptoms of this is an instrument will slowly start dying, losing more and more notes until all notes are gone, and will reset back to working instrument only after it loops. Sometimes you can get around this by just extending the song a bit so that the loop marker fits in a different spot, sometimes you have to remove an echoing channel or shorten a note and re-lengthen it again after seq64.
 
 [[images/seq64_note_off_error.jpg]]
 
