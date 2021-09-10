@@ -263,7 +263,9 @@ After fixing your music to use the new instruments in your MIDI editor, you need
 
 This kinda depends on your MIDI editor, in FLS you want to use the midi export macro first (Tools->Macros->Prepare for midi export) which drops all of your instrument info, setting all of your instrument channels to use instrument 1. Now you can change those values to match your new instrument set (remember seq64 starts at 0 and FLS starts at 1, so add 1 to any instrument value from seq64 to the FLS value) and export midi.
 
-Also don't forget to loop if your song needs it, same as the regular vanilla instrument set tutorial.
+The new bank's instrument indexes are assigned in the `/abbank/instlist/` array, the values on the left.
+
+[[images/new_bank_instrument_values.png]]
 
 ## Step 5: Import your MIDI into seq64 and inject into a test rom  
 
