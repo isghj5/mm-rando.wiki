@@ -124,11 +124,20 @@ Generally you either create a template with just percussion first, then add inst
 
 ### Loading a bank into the working tab
 
-To edit a bank, we load the bank from rom into a workspace tab where we can modify it separate from the rom until its ready to be re-written. In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
+To edit a bank, we load the bank from the ROM or a xml file into a workspace tab where we can modify it separate from the rom until its ready to be re-written. 
+
+To load a bank from an XML file, switch to the "Audiobank" tab on the center right side should be a "Load XML" button, pressing this and finding your xml bank file to load should populate the filelist to the upper right if the file loads correctly.
+
+[[images/loading_xml_bank.png]]
+
+The "Save XML" button will similarly save the contents of the Audiobank tab into the slot selected.
+
+**NOTE**: We cannot load zbank bank files into seq64 right now as they are binary files, you would have to make an injector to re-inject them into a ROM and open that ROM in seq64, however if you did this the instrument names for that bank would be wrong, as the names and metadata for instruments in a bank are determined by the romdesc file not the ROM file, so keep that in mind. Or you could make a binary->xml converter, which is a lot of work. In general, its better to save your new banks as XML for future re-use than to expect to reverse engineer them.
+
+To load a bank from the vanilla game, after loading the romdesc/rom same as modifying a zseq, In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
 
 [[images/load_bank_from_rom.jpg]]
 
-The "Save Bank" button will similarly save the contents of the Audiobank tab into the slot selected.
 
 (I call them instrument sets because that's what they are in a general vocabulary, but seq64 calls them banks, even thought that could refer to the soundbank and is confusing)
 
