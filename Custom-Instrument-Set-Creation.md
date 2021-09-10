@@ -12,7 +12,9 @@ seq64 found here: https://github.com/sauraen/seq64
 
 We need a more updated Romdesc because it includes information about the instrument sets. /zel/ on the HM discord added most of them, I added banks 0x26-28 and some of 00 and 02, also fixed a few minor issues
 
-Updated RomDesc: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA
+darkychao#4609 on the MMR discord has updated my romdesc to have more sequence commands, use that instead of my old version until I update it
+
+~~Updated RomDesc: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA~~
 
 While a test rom is kinda optional for song creation that uses vanilla banks, you will NEED a test rom for custom instrument set creation, not just because its more likely to need tweaking, but because my script reads the bank data from a rom, you cannot save from seq64 itself. We do NOT have a way to convert the bank xml to binary outside of my script reading it from the rom.
 
@@ -32,7 +34,7 @@ Assuming you have already made sure your song needs a custom instrument set and 
 
 ## Step 1: Gathering a list of instruments your song needs
 
-Your song should NEVER need more than 15 instruments because it can only have 15 channels and each channel can only have 1 instrument in MM (I know SNES and Genesis used to swap instruments in a channel mid-song but this is much harder to do in MM, and so far every song I've found that needs that much instrument variety is too big to fit anyway)
+Your song should NEVER need more than 16 instruments because it can only have 16 channels and each channel can only have 1 instrument in MM (I know SNES and Genesis used to swap instruments in a channel mid-song but this is much harder to do in MM, and so far every song I've found that needs that much instrument variety is too big to fit anyway)
 
 
 ## Step 2: Looking for a good candidate replacement set
@@ -49,7 +51,7 @@ So we can't increase the number of instrument sets, but the majority of Majora's
 
 ### General bank stuffing rules
 
-1) All banks must be designed in such a way that any song that used the original bank can keep using your stuffed version. This means no instrument removal or replacement, and try not to tweak the instrument envelopes (if its a slot that barely gets used by one rare/shortly heard vanilla song this rule can be bent)
+1) All banks must be designed in such a way that any song that used the original bank can keep using your stuffed version. This means no instrument removal or replacement, only add, and try not to tweak the instrument envelopes (if its a slot that barely gets used by one rare/shortly heard vanilla song this rule can be bent)
 
 2) Songs that only need one instrument can stuff an extra instrument into almost any bank, but songs that need +12 instruments can only use maybe 3 banks total. Therefore, songs that require few instruments should self restrict themselves to banks with fewer available slots to save the limited big banks for songs that need them.
 
@@ -152,7 +154,7 @@ Your newest instrument should be the last number in the list of instruments, to 
 
 [[images/create_new_slots.jpg]]
 
-**WARNING**:Do **NOT** fill more than 15 slots (higher than instlist[15]), it is not usable.
+**WARNING**:Do **NOT** fill more than 16 slots (higher than instlist[15]), it is not usable.
 
 **WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they wont have the right name if the rom was saved and re-loaded.
 
