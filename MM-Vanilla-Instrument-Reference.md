@@ -913,8 +913,11 @@ The wave instruments seem to be static across all instrument sets, you can index
 85: buzz (a specific static shaped wave)   
 86: Pulse wave - low duty pulse (~1/7 ?)   
 87: Rectangle wave - medium duty pulse (~2/7 ?)   
-88: buzz (random fluctuating waves)   
-~~89: buzz (~60% duty)~~    
+88: buzz (random fluctuating waves)  
+
+edit: MM Decomp exploration has informed us all instruments after 88 are just the engine trying to interpret non-sample data as a sample, and are not valid instruments
+
+~~ 89: buzz (~60% duty) ~~    
 ~~ 8A: buzz (~70% duty) ( might be a different sample but same duty as above) ~~    
 ~~ 8B: Softer low to high saw? The low only goes to ~50% volume ~~   
 ~~ 8C: Fluctuating mix of waves, cycles from saw to square to buzz, repeating ~~  
@@ -922,5 +925,3 @@ The wave instruments seem to be static across all instrument sets, you can index
 ~~ 8E: Sharp Buzz ~~  
 ~~ 8F: (Quiet) Step wave, all positive, with a down notch in the middle ~~  
 ~~ B0: 5 spikes with ~20% duty cycle ~~  
-
-edit: MM Decomp exploration has informed us all instruments after 88 are just the engine trying to interpret non-sample data as a sample, and are not valid instruments
