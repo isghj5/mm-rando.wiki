@@ -83,7 +83,7 @@ Orchestra Kit:
 25: 2 slots + flute + guitar + accordion + string + fchoir + harp   
 11: 2 slots + string + guitar + piano + t2 + accordion   
 06: 3 slots + string + harp + pizz + glock    
-23: 6 slots + flute + strings + harp (unused instruments are replacable)    
+23: 2 slots 
 09: 7 slots + string + pizz + glock + harp    
 0F: 8 slots + string + harp + trumpet + trombone   
 1B: 11 slots  
