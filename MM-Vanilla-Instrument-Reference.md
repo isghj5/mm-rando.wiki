@@ -914,7 +914,7 @@ The wave instruments seem to be static across all instrument sets, you can index
 86: Pulse wave - low duty pulse (~1/7 ?)   
 87: Rectangle wave - medium duty pulse (~2/7 ?)   
 88: buzz (random fluctuating waves)   
-~~ 89: buzz (~60% duty) ~~    
+~~89: buzz (~60% duty)~~    
 ~~ 8A: buzz (~70% duty) ( might be a different sample but same duty as above) ~~    
 ~~ 8B: Softer low to high saw? The low only goes to ~50% volume ~~   
 ~~ 8C: Fluctuating mix of waves, cycles from saw to square to buzz, repeating ~~  
