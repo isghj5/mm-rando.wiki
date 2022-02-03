@@ -127,7 +127,7 @@ Here is the new updated list of all instruments available:
   74 Acoustic Bass (Down Tuned 2 octaves)   
   75 Asian gong   
   76 Creaking metal leaver in great bay temple   
-  77 Flute   
+  77 Piccolo    
   78 Ikana king Egos (Woah!) elegy teach   
   79 Spider crawling around   
 
@@ -388,7 +388,7 @@ c Pizzicato Strings
 **Percussion Kit:** Orchestra Kit (Partial)          
 
 ### Bank 0x0A (Minigame Shop Ambience)    
-0 Piccolo/Flute    
+0 Piccolo     
 1 Clarinet    
 2 Clarinet (Same as above)   
 3 Accordion    
