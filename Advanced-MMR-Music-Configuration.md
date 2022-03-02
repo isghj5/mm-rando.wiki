@@ -84,11 +84,18 @@ To do this add "no-recycle" as the last line of data to a song slot. It can only
 **NOTE**: no-recycle is only for vanilla songs, if you add no-recycle to a non-mm song the randomizer will error. If you don't want a non-vanilla song that comes with MMR to be used, remove the file itself or remove the whole data for that song from the SEQS.txt
 
 ## Music plando: Forcing a specific song into a specific slot for all seeds  
-A songslot will only be populated by songs with the same category, with the exception of the luck roll, that puts slightly out of category songs in one slot or another, but only rarely, and music luck roll only happens for categories 0-16.
+A songslot will only be populated by songs with the same category, with the exception of the luck roll, that puts slightly out of category songs in one slot or another, but only rarely, and music luck roll only happens for categories 0-16. Every songslot in MMR comes with it's own unique category (which is just 100 + the song slot ID) and they are shown in the SEQS.txt
 
-If you give your song and songslot their own unique category, like 1229, which isn't even close to the 0-16 categories MMR uses, then only 2 songs can fit into that songslot: the song you want and the vanilla song that gets the same categories as the slot. If you use no-recycle, that vanilla song is removed, leaving you with only the one song you want in that slot.  
+If you set your song to the slot unique category then your song will only go into one slot; the slot you want. You can add a `no-recycle` to the slot in the SEQS.txt file, that vanilla song is removed from the pool of replacement music. This leaves you with only the one song you want in that slot. You can also add `songforce` to the filename to force MMR to prioritize the song (moves the song to the front of the list), which encourages it to get placed first in front of other songs using the slot or the vanilla song (with songforce you can skip modifying the SEQS.txt for basic plando.
 
-[Example 1]: you always want [Rainbow Road] in the [Aliens theme] slot  
+###[Example 1]: you want [SM64 Wingcap ~romani version~] to always play in the [Aliens Theme] slot
+change the filename from  
+`sm64-wingcap-romani_24_4.zseq`   
+
+to   
+`songforce-sm64-wingcap-romani_24_51.zseq`   
+
+###[Example 2]: you always want [Rainbow Road] in the [Aliens theme] slot  
 mm-aliens  
 51            <- change this to a unique category that hasn't already been set and matches the replacement song  
 16  
@@ -99,19 +106,11 @@ and then change mk64-rr to have the same category:
 mk64-rr  
 51            <- change this to a unique category that hasn't already been set and matches the replacement song
 24  
-
-[Example 2]: you want [SM64 Wingcap ~romani version~] to always play in the [Aliens Theme] slot
-change the filename from  
-`sm64-wingcap-romani_24_4.zseq`   
-
-to   
-`sm64-wingcap-romani_24_51.zseq`   
 ------------------------------^  
 
 For the song to only be randomized into the aliens category.  
 
 MMRS files have categories too, the categories are inside of the file. MMRS files are really zip archives that contain all the details of the song, if you open the MMRS as a zip, inside should be a categories.txt file, that file should have 1-10 bytes of the categories, change that file and make sure the MMRS file saved your changes.
-
 
 ## Adding more songsequences
 
