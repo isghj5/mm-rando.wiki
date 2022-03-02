@@ -93,20 +93,24 @@ change the filename from
 `sm64-wingcap-romani_24_4.zseq`   
 
 to   
-`songforce-sm64-wingcap-romani_24_51.zseq`   
+`songforce-sm64-wingcap-romani_24_10D.zseq`   
+where the two changes above are adding `songforce` to the filename and changing the category from 4 (generic minigame) to (0x10D the aliens unique slot category)
 
-### [Example 2]: you always want [Rainbow Road] in the [Aliens theme] slot  
-mm-aliens  
-51            <- change this to a unique category that hasn't already been set and matches the replacement song  
+### [Example 2]: you always want [Rainbow Road] in the [Aliens theme] slot   
+```
+mm-aliens   
+5,6,10D            <- this is the aliens unique category    
 16  
-d  
-no-recycle    <- make sure this is set if you only want your replacement music, otherwise there's 50/50 chance of vanilla  
+d       
+```
 
 and then change mk64-rr to have the same category:  
+```
 mk64-rr  
-51            <- change this to a unique category that hasn't already been set and matches the replacement song
+10D            <- change this to a unique category that hasn't already been set and matches the replacement song
 24  
-------------------------------^  
+```
+
 
 For the song to only be randomized into the aliens category.  
 
@@ -117,18 +121,19 @@ MMRS files have categories too, the categories are inside of the file. MMRS file
 There aren't that many sequences not already in rando, but you can add more by looking up their sequence number in the song list, finding their instrument set, and adding them as entries in the SEQS.txt file. Make sure you name them starting with "mm-" as the parser is old and dumb and only checks for songslot and no-recycle if the songslot name starts with those characters.  
 
 example: if you want to randomize piano practice, the music Evan the band leader plays in his room  
-
+```
 mm-pianopractice  
 16e  
 13  
 6e  
+```
 
 Or the sometimes requested: final hours, the song plays as the moon falls on final night:  
-
+```
 mm-finalhours  
 5,7  
 17  
 57  
-
+```
 ## I want OOTR style music rando without categories, only BGM and Fanfare distinction
 Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot to prevent mellow/ambient/quiet music being placed on bosses, and loud/anxiety music being placed in places where nothing is happening.
