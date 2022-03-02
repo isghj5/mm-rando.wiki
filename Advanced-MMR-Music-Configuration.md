@@ -13,22 +13,24 @@ link to the latest SEQS.txt file, download this to start: https://raw.githubuser
 Instrument set defines what the song needs to play with, but the slot will use whatever instrument set is required by the replacement song once randomized.  
 
 example: MMR's current piratefortress entry  
+```
 mm-piratefortress    
 2,0  
 3  
 14  
-
+```
 The name is "mm-piratefortress" because it's background music in the pirate's fortress. The categories are 0 and 2, being outdoor music and dungeon music. The instrument set is 0x3, the main orchestra set of instruments used by much of MM, and needed for this one song. The song slot 0x14 is where this song exists in the list of songs.
 
 ## Changing a category of a songslot  
 Changing the category of a song is easy, just add/remove or categories on the categories line of a songslot entry  
 
 example: you want to cave music to be randomized with indoor music instead of dungeon music  
+```
 mm-caves  
 2             <--- change this to 3 which is indoor music, or add ",3" (if you want both)
 1a  
 3b  
-
+```
 Categories MMR uses:  
  0 = Field  
  1 = Town  
@@ -48,8 +50,10 @@ Categories MMR uses:
 ## Changing categories of a third party song  
 zseq files need to have the metadata in the filename itself, it's the list of numbers separated by dashes at the end of the filename.    
 example:  
+```
 oos-dancingdragon_24_1-2-3-4-6.zseq  
 ---------------------------^ ^ ^ ^ ^   
+```
 1,2,3,4,6 are the categories of this file, changing the numbers in the filename changes the categories used by MMR.  
 
 MMRS files are just zip files, inside of each of them is a categories.txt file that contains a list of categories, simply open the MMRS as a zip file (7z can do this automatically, other software might need you to rename the file first), extract the categories.txt, change categories in the file, and re-inject the next categories.txt to match what you want the song to have. 
@@ -61,6 +65,7 @@ To stop a songslot from being randomized by rando, simply remove the entry from 
 
 example: you want to stop Majora's Mask final fight music from being randomized:  
 find the three boss fight song slot entries and remove them from the file:  
+```
 mm-mask  
 7  
 11  
@@ -73,7 +78,7 @@ mm-wrath
 7  
 11  
 69  
-
+```
 ## Randomizing a song slot without keeping the song itself (removing vanilla MM music from the pool)
 Removing extra MMR music from the pool of music that can be used is as easy as removing the file, but what about vanilla MM music? Those files exist in the rom you supply and are not in the folder to remove. Instead you must mark the song slot they use as "no-recycle", which keeps the song slot for randomizing but the vanilla music is not recycled into the available song pool.
 
@@ -111,7 +116,6 @@ mk64-rr
 24  
 ```
 
-
 For the song to only be randomized into the aliens category.  
 
 MMRS files have categories too, the categories are inside of the file. MMRS files are really zip archives that contain all the details of the song, if you open the MMRS as a zip, inside should be a categories.txt file, that file should have 1-10 bytes of the categories, change that file and make sure the MMRS file saved your changes.
@@ -135,5 +139,6 @@ mm-finalhours
 17  
 57  
 ```
+
 ## I want OOTR style music rando without categories, only BGM and Fanfare distinction
 Just change every song categories to 0-1-2-3-4-5-6-7-16 (BGM) or 8-9-10(Fanfare), depending on bgm or fanfare, and MMR should behave like OOTR. You shouldn't need to do it to all the songs only the songslots. You could separate out 4-5-7 as an action/high energy slot to prevent mellow/ambient/quiet music being placed on bosses, and loud/anxiety music being placed in places where nothing is happening.
