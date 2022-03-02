@@ -52,7 +52,7 @@ zseq files need to have the metadata in the filename itself, it's the list of nu
 example:  
 ```
 oos-dancingdragon_24_1-2-3-4-6.zseq  
----------------------------^ ^ ^ ^ ^   
+---------------------^ ^ ^ ^ ^   
 ```
 1,2,3,4,6 are the categories of this file, changing the numbers in the filename changes the categories used by MMR.  
 
