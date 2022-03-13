@@ -2,7 +2,7 @@ Thanks to DeathBasket's audiobank reference for laying the groundwork for us, fo
 
 Here you can see which vanilla songs use these banks: https://sites.google.com/site/deathbasketslair/zelda/majoras-mask/instrument-sets-and-sequences
 
-Here is the new updated list of all instruments available:
+Bank 00/01 are always loaded, containing mostly SFX not actual music instruments, and are huge, use this button to skip to the instrument banks.
 
 [PRESS HERE TO SKIP TO BANK 3](https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference#bank-0x03-general-orchestral--termina-field) 
 
@@ -917,11 +917,11 @@ The wave instruments seem to be static across all instrument sets, you can index
 
 edit: MM Decomp exploration has informed us all instruments after 88 are just the engine trying to interpret non-sample data as a sample, and are not valid instruments
 
-~~ 89: buzz (~60% duty) ~~    
-~~ 8A: buzz (~70% duty) ( might be a different sample but same duty as above) ~~    
-~~ 8B: Softer low to high saw? The low only goes to ~50% volume ~~   
-~~ 8C: Fluctuating mix of waves, cycles from saw to square to buzz, repeating ~~  
-~~ 8D: Buzz ~~  
-~~ 8E: Sharp Buzz ~~  
-~~ 8F: (Quiet) Step wave, all positive, with a down notch in the middle ~~  
-~~ B0: 5 spikes with ~20% duty cycle ~~  
+~ 89: buzz (~60% duty) ~    
+~ 8A: buzz (~70% duty) ( might be a different sample but same duty as above) ~    
+~ 8B: Softer low to high saw? The low only goes to ~50% volume ~   
+~ 8C: Fluctuating mix of waves, cycles from saw to square to buzz, repeating ~  
+~ 8D: Buzz ~  
+~ 8E: Sharp Buzz ~  
+~ 8F: (Quiet) Step wave, all positive, with a down notch in the middle ~  
+~ B0: 5 spikes with ~20% duty cycle ~  
