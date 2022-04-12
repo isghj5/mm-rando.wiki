@@ -192,7 +192,10 @@ Because every single note is a different instrument, its complicated and tiresom
 
 I've already created xml templates that only have percussion kits for the 4 most useful percussion kits, I'll link them here, but the instructions can be used to ripp the rest of the percussion kits as needed.
 
-4 most common percussion sets in otherwise empty instrument sets: https://mega.nz/file/HLpCBS4S#Pw6_NtRvyXSw0n6pqLwnSkXZUknFRc-tDFkuApJerYk
+### Percussion Isolated Banks
+
+4 most common percussion sets in otherwise empty instrument sets: 
+   https://mega.nz/file/HLpCBS4S#Pw6_NtRvyXSw0n6pqLwnSkXZUknFRc-tDFkuApJerYk
 
 For the purposes of explaining how I did this, in case you need to do something similar:
 
