@@ -95,11 +95,13 @@ Also sound effects share these channels with the music, if you have spare channe
 
 [[images/too many notes.jpg]]
 
-**Known seq64 MIDI to zseq conversion bug:** Seq64 does NOT support stacking notes or notes within notes, this is not a MIDI limitation but a seq64 bug, as there are many games that might stack notes inside of each other for audio effect or start another note before finshing the previous one, but as seq64 does not support this, we have to avoid it manually.
+### Known seq64 MIDI to zseq conversion bug:
+
+Seq64 does NOT support stacking notes or notes within notes, this is not a MIDI limitation but a seq64 bug, as there are many games that might stack notes inside of each other for audio effect or start another note before finshing the previous one, but as seq64 does not support this, we have to avoid it manually.
 
 [[images/note within note.png]]
 
-If you leave these notes intact, typically, the song will slowly lose notes as the song plays until the instrument dies. Check your seq64 console output after a MIDI import it should be throwing errors during the channel reading portion if either of these notes are found.
+If you leave these notes intact, typically, the song will slowly lose notes as the song plays until the instrument dies. Check your seq64 console output after a MIDI import it should be throwing errors during the channel reading portion if either of these notes are found. You will also see, in the debug console for Seq64, errors pop up when you import the midi saying "Note off (info) recieved for note that is not on!"
 
 [[images/stacked notes.png]]
 
