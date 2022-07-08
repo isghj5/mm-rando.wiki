@@ -41,11 +41,15 @@ Your song should NEVER need more than 16 instruments because it can only have 16
 
 Vanilla Bank and Instrument reference here https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference   
 
-Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.
+~Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.~
 
-Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.
+~Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.~
 
-So we can't increase the number of instrument sets, but the majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.
+~So we can't increase the number of instrument sets, but the majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.~
+
+Edit: MMR 1.15 expands the audiobank table, we now have 0x80 banks to work with, enough for each and every sequence, stuffing is no longer required. You can just make any bank you want, call it bank 0x28, and you are good to go for MMR.
+
+You can still stuff existing vanilla banks, you just don't have to.
 
 [[images/audiobank_stuffing.jpg]]
 
@@ -59,7 +63,8 @@ So we can't increase the number of instrument sets, but the majority of Majora's
 
 4) I avoid filling banks to the brim, all 15 instruments and a kit, because (while I have no evidence) I believe having each song and fanfare using different and full banks causes issues with the sound engine. In vanilla MM often the combat music and the BGM use the same instrument set, needing to load two separate sets might require more ram, and might be the cause of BGM death. (This is a soft rule, feel free to bend it)
 
-Logically what follows from the above is that I never use 28 (to keep it free), which is the only completely empty slot with no percussion or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options. I do focus too much on sets in the middle, sets that have 6-10 instruments available, so feel free to dip a bit higher from time to time
+~Logically what follows from the above is that I never use 28 (to keep it free), which is the only completely empty slot with no percussion or instruments we need to worry about, because its unused by the game at all, left over from development. Likewise, 22 should be avoided unless you need > 13 instruments, as those are the only two banks that offer so many instruments, any song that needs those will be stuck with only those two slots, while your song probably has more options. I do focus too much on sets in the middle, sets that have 6-10 instruments available, so feel free to dip a bit higher from time to time~
+Edit: MMR 1.15 lets us expand the table, we no longer need to care about this, just make the bank you want and call it bank 0x28
 
 ### Stuff-able banks sorted by percussion and slot
 
@@ -139,7 +144,7 @@ To load a bank from the vanilla game, after loading the romdesc/rom same as modi
 [[images/load_bank_from_rom.jpg]]
 
 
-(I call them instrument sets because that's what they are in a general vocabulary, but seq64 calls them banks, even thought that could refer to the soundbank and is confusing)
+(I call them instrument sets because that's what they are in a general vocabulary, but seq64 calls them banks, even though "bank" could refer to the soundbank or any "bank of data" and the overlap can be confusing)
 
 ### Adding instruments to an Instrument set
 
@@ -163,7 +168,7 @@ Your newest instrument should be the last number in the list of instruments, to 
 
 [[images/create_new_slots.jpg]]
 
-**WARNING**:Do **NOT** fill more than 16 slots (higher than instlist[15]), it is not usable.
+**WARNING**:Do **NOT** fill more than 16 slots (higher than instlist[15]), it is not usable. It might be possible to expand in the future, but not right now.
 
 **WARNING**: The Instrument names in this Audiobank Library are loaded from the RomDesc XML and are assumed vanilla, they are NOT checked for accuracy by seq64 in realtime, if you overwrote a bank these values will not update, don't accidentally use a modified bank's instruments they wont have the right name if the rom was saved and re-loaded.
 
@@ -176,7 +181,7 @@ To Remove an Instrument from a bank you must remove all pieces of its data (leav
 2) a ADPCMBook found in `/aladpcmbooks/`
 2a) most will also have a ADPCMLoop found in `/aladpcmloops/`
 3) a Envelope found in `/envelopes/`
-4) Multiple samples found in `/samples`
+4) Multiple samples found in `/samples/`
 
 To delete the above, you select an element in the window and hit the "Del" button
 
@@ -207,9 +212,9 @@ To make your percussion only set compatible with the set you want to replace, fi
 
 At this point your bank should have percussion you want, and the old instruments from the old instrument set. You can now add the new instruments you want by doing the same thing with the instruments you need that the old set did not already have. Once finished, inject it into your testing rom and test with the sequence file. 
 
-**WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize. If you need more space, pointerize bank 0x4 to free up its space, but do not shift the bank.
+**WARNING:** if you need more space for a custom instrument set, seq64's compress/make space is a bit finicky for banks, and can cause all audio to stop working in a rom. The reason why is not clear. I generally only use slot 3 which is one of the largest bank slots, reducing the need to make resize. If you need more space, pointerize bank 0x4 to free up its space, but DO NOT shift the bank, it is broken in seq64 1.0.
 
-To extract your instrument set from your test rom, use the mm_audiobank_ripper script on your test rom, it should export all modified instrument sets to a new folder.
+To extract your instrument set from your test rom, use the `mm_audiobank_ripper` script on your test rom, it should export all modified instrument sets to a new folder.
 
 ## Step 3 Experimental: Instrument Tweaking/Creation
 
@@ -312,9 +317,9 @@ MY-MUSIC.zip
 - 18.zbank             
 - 18.bankmeta         
 
-**Banks and bankmeta have to be spelled the exact same as their zseq** The parser accepts 0B.zseq, B.zseq and 0xB.zseq as all valid ways to identify the bank a zseq should accept, but the bank detection relies on using the exact same name as the song, you **can not** mix the types between the zseq and the two bank files.
+**Banks and bankmeta have to be spelled the exact same as their zseq** The parser accepts 0B.zseq, B.zseq and 0xB.zseq as all valid ways to identify the bank a zseq should accept, but the bank detection relies on using the exact same name as the song, you **can not** mix the types between the zseq and the two bank files.  
 
-If you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.  
+~If you want to decrease chances the bank you need is already taken, you can add redundant seq/bank combos together into one file, increasing likelihood of finding a free instrument set slot.~  
 
 MY-MUSIC.mmrs
 - categories.txt = 0,2 (in this example)
@@ -329,14 +334,17 @@ MY-MUSIC.mmrs
 - 2.bankmeta    (optional)
 - ...         
 
+Edit: MMR 1.15 makes redundant banks unnecessary, if the bank is already stuffed it will be placed in a brand new bank in the expanded banks
+For backwards compatibility they are still supported but without any advantage.
+
 Then rename your MY-MUSIC.zip to MY-MUSIC.mmrs for the randomizer to use it, where the filename can be anything.  
 
 [[images/mmrs_example.jpg]]
 
-If you want to make sure your MMRS is working, you can add "songtest" to your mmrs filename and randomize a MMR seed and MMR should always force it into the File select screen.
+If you want to make sure your MMRS is working, you can add the `songtest` to your mmrs filename and randomize a MMR seed and MMR should always force it into the File select screen. Example `songtest-mario-flying.mmrs` or for zseq `songtest-mario-flying_03_4-5-7.zseq`
 
 (you can tell windows that 7z can open mmrs files and 7z can auto detect its a zip even after being renamed)  
 
-If you have questions or need help visit #help or #music-customization in the MMR discord: https://discord.gg/8qbreUM  
+If you have questions or need help visit `#support` or `#music-discussions` in the MMR discord: https://discord.gg/8qbreUM  
 
 [![MMR Discord link](images/discord_fake_image.jpg)](https://discord.gg/8qbreUM) 
