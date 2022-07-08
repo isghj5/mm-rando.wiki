@@ -41,15 +41,15 @@ Your song should NEVER need more than 16 instruments because it can only have 16
 
 Vanilla Bank and Instrument reference here https://github.com/isghj5/mm-rando/wiki/MM-Vanilla-Instrument-Reference   
 
+**NO LONGER REQUIRED**: MMR 1.15 expands the audiobank table, we now have 0x80 banks to work with, enough for each and every sequence, stuffing is no longer required. You can just make any bank you want, call it bank 0x28, and you are good to go for MMR.
+
+You can still stuff existing vanilla banks, you just don't have to. You can skip to step #3.
+
 ~Seq64 lets us create custom instrument sets, although there is a restriction: Nobody has successfully managed to ADD instrument sets to Majora's mask. Instead we must stuff existing instrument sets with more instruments.~
 
 ~Fine Details: In order to increase the size of the instrument set count, we need to increase the size of the table that keeps track of them, the audiobank index table. This table points at each specific instrument set, and the size of the table is hard coded for the vanilla set. The table cannot grow where it sits on the rom, because the region is packed. My attempts to move the file to a different location all end in redline (crash) and I haven't figured out why and haven't found anyone else who has managed to do it successfully. For now, this is a dead-end.~
 
 ~So we can't increase the number of instrument sets, but the majority of Majora's Mask instrument sets are half empty or worse, the largest instrument set used by any song in the game only contains 15 instruments and 6 drums, most however don't even approach 10. This is good though, because we can add instruments to these skeleton sets and replace them with a slightly bigger set that DOES have the instruments we need.~
-
-Edit: MMR 1.15 expands the audiobank table, we now have 0x80 banks to work with, enough for each and every sequence, stuffing is no longer required. You can just make any bank you want, call it bank 0x28, and you are good to go for MMR.
-
-You can still stuff existing vanilla banks, you just don't have to.
 
 [[images/audiobank_stuffing.jpg]]
 
