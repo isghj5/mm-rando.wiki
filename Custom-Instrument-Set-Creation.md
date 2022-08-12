@@ -137,7 +137,7 @@ To load a bank from an XML file, switch to the "Audiobank" tab on the center rig
 
 The "Save XML" button will similarly save the contents of the Audiobank tab into the slot selected.
 
-**NOTE**: We cannot load zbank bank files into seq64 right now as they are binary files, you would have to make an injector to re-inject them into a ROM and open that ROM in seq64, however if you did this the instrument names for that bank would be wrong, as the names and metadata for instruments in a bank are determined by the romdesc file not the ROM file, so keep that in mind. Or you could make a binary->xml converter, which is a lot of work. In general, its better to save your new banks as XML for future re-use than to expect to reverse engineer them.
+**NOTE**: We cannot load `.zbank` bank files into seq64 right now as they are binary files, you would have to make an injector to re-inject them into a ROM and open that ROM in seq64, however if you did this the instrument names for that bank would be wrong, as the names and metadata for instruments in a bank are determined by the romdesc file not the ROM file, so keep that in mind. Or you could make a binary->xml converter, which is a lot of work. In general, its better to save your new banks as XML for future re-use than to expect to reverse engineer them.
 
 To load a bank from the vanilla game, after loading the romdesc/rom same as modifying a zseq, In the Files Tab, select "Audiobank Index" in the top left, scroll on the left to the bank you want, then hit "Load Bank" in the bottom left to load the bank into seq64's Audiobank tab. You can now edit the bank in the Audiobank tab.
 
@@ -148,23 +148,29 @@ To load a bank from the vanilla game, after loading the romdesc/rom same as modi
 
 ### Adding instruments to an Instrument set
 
-In the Audiobank tab, in the bottom left corner is a instrument set library, these are loaded from the game. Select a Vanilla Instrument set that has the instrument you want in your new Custom Instrument Set, and select it. The List of Instruments to the right should populate with instrument names. To add one of these to your instrument set, select one with your mouse and hit the import button to the right, and all of the instruments samples, envelopes, and adpcm data should be transferred over automatically. 
+In the `Audiobank` tab, in the bottom left corner is a instrument set library, these are instruments loaded from the game Instrument sets (unless we ovewrite them). Select a Instrument set that has the instrument you want in your new Custom Instrument Set (in the example below: Great bay coast). The List of Instruments to the right should populate with instrument names of the bank that you clicked. 
+
+To add one of these to your instrument set, select one with your mouse in the list under `Instruments` (in the example below: Electric Guitar) and hit the import button to the right, and all of the instruments samples, envelopes, and adpcm data should be transferred over automatically, We still need to assign instruments to the instlist which is the next step.  
 
 [[images/add_instrument_from_rom.jpg]]
 
-If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA
+If you don't see instrument names in the Instruments field, it's because your romdesc is out of date. /zel/ on the HM discord updated his romdesc and I updated it a bit more found here: 
+~https://mega.nz/folder/OWJnzAqK#zKVpGksSPyR0wfkjyYssFA~
+Actually the discord should have an even more uptodate version with changes by darkychao.
 
 ### Assigning instruments to Index slots
 
-However the instrument still needs to be assigned a instrument channel slot. When your song sequence says "This channel should use Piano" its really saying "This channel uses instrument number #3" which is assigned in a list of instruments, this list has to be set by us, new instruments are not automatically assigned a slot.
+After adding an instrument to a bank the instrument still needs to be assigned a instrument channel slot in the instlist. When your song sequence says "This channel should use Piano" its really saying "This channel uses instrument number #3" which is assigned in a list of instruments, this list has to be set by us, new instruments are not automatically assigned a slot.
 
-Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the audiobank tab. Hit the Up button multipe times to exit the instruments folder until you hit the top "/". Navigate from the top to /abbank/ then /abbank/instlist/, there should be a list of instrument set slots here, although there can be as few as 1 at any time.
+Instrument channel slots are modifiable in the Loaded bank file system in the upper right of the audiobank tab. Hit the Up button multiple times to exit the instruments folder until you hit the top "/". Navigate from the top to /abbank/ then `/abbank/instlist/`, there should be a list of instrument set slots here, although there can be as few as 1 at any time. If you need more slots use the `Dupl` button to the right to copy an existing slot.
 
-Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right. If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
+Your newest instrument should be the last number in the list of instruments, to assign it to a slot, select the slot with your mouse and change the value in the "Index" box on the right. 
+
+If all slots are already populated, you will have to duplicate one with the duplicate button to make a new slot.
 
 [[images/set_instrument_value.jpg]]
 
-**WARNING**: Do **NOT** leave a slot pointed at an instrument that does not exist, if a slot needs to be empty set it to -1, not 0 and not randomly at nothing. You can point a unused slot at a real instrument redundantly, though.
+**WARNING**: Do **NOT** leave a slot pointed at an instrument that does not exist, if a slot needs to be empty set it to -1, not 0 and not randomly at nothing. You can point a unused slot at a real instrument redundantly, that is fine.
 
 [[images/create_new_slots.jpg]]
 
