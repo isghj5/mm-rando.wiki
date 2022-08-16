@@ -1,0 +1,146 @@
+The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a build in text file plando system.
+
+# ItemPlando file naming convention
+
+With the text based plando system you create a `<Filename>_ItemPlando.json` file (or reuse the example json that comes with my builds) in the main MMR folder, MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
+
+Example acceptable file names
+```sh
+ChatouInGoronShop_ItemPlando.json              # text can be added before the underscore to name the plando files
+BottleRewardInOceanSpiderHouse_ItemPlando.json # acceptable
+ItemPlando.json                                # if you only want to have one, you can ignore the names entirely
+```
+
+# JSON file format
+
+Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once. You can make a single plando file that only has one event or you can stuff the file with every check in the game. 
+
+Example of the JSON format
+```
+  {
+    name: "this is the name of the event",
+    notes: "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
+           Below is the list of items, and the list of checks for this one event",
+    itemList: [ "Item1", "Item2", ... ],
+    checkList: [ "Check1", "Check2", ... ]
+  },
+```
+
+Each event has to be surrounded by curly brackets `{` `}` and if there are multiple all but the last item has to have a comma after `,`.
+The whole file has to have a top level square brackets `[` `]`. 
+
+Example of a file that has two events:
+```
+[
+  {
+    name: "name1",
+    notes: "notes1",
+    itemList: [ "Item1" ],
+    checkList: [ "Check1" ]
+  },
+  {
+    name: "name2",
+    notes: "notes3",
+    itemList: [ "Item2" ],
+    checkList: [ "Check2" ]
+  },
+]
+```
+Names and notes are completely optional and can be left out.. but if the plando failes its almost impossible to debug what is wrong without the name fields at least.
+
+# Item and Check names
+
+The plando files use the names of the items from the rando Item Enum (A list of details about each item rando uses for data centralization) found here: 
+https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs
+
+The Enum contains lots of data we do not need, we need the name of the Item for our plando, and the rest of the data sits right above the item name.
+
+For instance, the bunny hood is `MaskBunnyHood` found on this line
+https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L740
+
+The Checks in the checklist use the same names as the items, which might be confusing, but to rando they are the same thing, every check in the game has a vanilla item, so each item has a check and visa-versa.
+
+Examples of Item name and what the check is in MMR:
+
+```
+MaskBunnyHood: 
+  The item name: "Bunny Hood"
+  The location name: "Grog"
+  Defined in the enum at this location:
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L735
+
+ItemFireArrow:
+  The item name: "Fire Arrow"
+  The location name: "Fire Arrow Chest"
+  Defined in the enum at this location:
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L31
+
+ItemPictobox
+  The item name: "Pictograph Box"
+  The location name: "Koume"
+  Defined in the enum at this location:
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L86
+```
+
+# Single to Single Event
+
+If the list has only one item and one check, it will force that one item into that one check, which is how most people think plando works.
+
+```
+  {
+    name: "example of single item",
+    notes: "this places a single item in a specific check",
+    itemList: ["MaskBunnyHood"],
+    checkList: ["HeartPieceSouthClockTown"]
+  },
+```
+In that example bunny hood is always placed on the clocktower steps.
+
+# Single Item To Multiple Checks:
+
+You don't have to use single-to-single though, If you give it a whole list of checks, it will place the one item in any of the list of checks using the normal randomizer code.
+
+Example puts the royal wallet in an early easy to get check:
+```
+  {
+    name: "example of single item random multiple checks",
+    notes: "this places a single item in one random check from a list",
+    itemList: [ "UpgradeRoyalWallet"],
+    checkList: ["HeartPieceDodong", "ChestGreatBayCoastGrotto", "ChestTerminaStumpRedRupee",
+ "MundaneItemHoneyAndDarlingPurpleRupee", "HeartPieceNorthClockTown", 
+ "ShopItemTradingPostStick", "ShopItemTradingPostRedPotion", 
+ "ShopItemTradingPostArrow30", "ChestBomberHideoutSilverRupee", 
+ "ChestGreatBayCapeGrotto", "ChestEastClockTownSilverRupee"]
+  },
+
+```
+Using multiple checks has multiple advantages:
+If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures
+
+If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you scan specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed.
+
+# Multiple Item To Multiple Checks:
+
+You can also specify multiple items and multiple checks at the same time as well, plando will attempt to place every single item in the itemList in a check, but if you want only a specific number of items from the item list, you can add a parameter to the event called `itemDrawCount` which allows you to control how many items are drawn from the itemList to put in the checkList:
+
+Example of single item from multiple:
+```
+  {
+    name: "example of random single to random multiple",
+    notes: "this places one randomly selected item from a list in a check randomly selected from a list",
+    itemList: [ "MaskBlast", "ItemFairySword", "IkanaScrubGoldRupee"],
+    checkList: [ "ChestSwampGrotto", "ChestToSwampGrotto", "ItemBottleWitch", "HeartPiecePeahat", "HeartPieceDogRace", "HeartPieceDodong", "ShopItemTradingPostNut10" , "HeartContainerWoodfall"],
+    itemDrawCount: 1
+  },
+```
+
+Which will choose BlastMask, or FairySword, or GoldRupee in one of the available checks, but only one of those items per seed are placed.
+
+**WARNING**: Plando will fail if you set the itemDrawCount higher than the number of items available in the list, and if items in the itemList have already been placed somewhere else by another plando that means the itemList will be smaller by the time this event is being randomized.
+
+### Disable an event
+
+Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `itemDrawCount` to 0, and the event will be ignored.
+
+### When is this getting merged into Release?
+Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time it is finished the GUI, it would have to be remade for the new GUI and double the work would be required.
