@@ -46,7 +46,7 @@ Example of a file that has two events:
     notes: "notes3",
     itemList: [ "Item2" ],
     checkList: [ "Check2" ]
-  },
+  }
 ]
 ```
 Names and notes are completely optional and can be left out.. but if the plando failes its almost impossible to debug what is wrong without the name fields at least.
