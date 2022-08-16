@@ -117,10 +117,10 @@ Example puts the royal wallet in an early easy to get check:
   },
 
 ```
-Using multiple checks has multiple advantages:
-If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures
+Using multiple checks has multiple advantages:    
+If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures.
 
-If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you scan specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed.
+If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you scan specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
 
 # Multiple Item To Multiple Checks:
 
