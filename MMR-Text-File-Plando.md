@@ -1,5 +1,8 @@
 The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a build in text file plando system.
 
+Link to the fork releases:
+https://github.com/isghj5/mm-rando/releases
+
 # ItemPlando file naming convention
 
 With the text based plando system you create a `<Filename>_ItemPlando.json` file (or reuse the example json that comes with my builds) in the main MMR folder, MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
@@ -141,6 +144,9 @@ Which will choose BlastMask, or FairySword, or GoldRupee in one of the available
 ### Disable an event
 
 Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `itemDrawCount` to 0, and the event will be ignored.
+
+### I tried to plando everything and I am up to my head in errors
+I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
 Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time it is finished the GUI, it would have to be remade for the new GUI and double the work would be required.
