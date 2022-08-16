@@ -149,4 +149,4 @@ Because JSON does not allow code comments, we cannot disable an event by comment
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
-Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time it is finished the GUI, it would have to be remade for the new GUI and double the work would be required.
+Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required.
