@@ -172,6 +172,10 @@ Which will choose Epona song OR Goron Mask OR Bunny hood on an early check in th
 
 Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `itemDrawCount` to 0, and the event will be ignored.
 
+### Disable a whole plando file
+
+MMR will not find it unles s the filename includes `ItemPlando.json` so you can just inject `.disabled` before the file extension and get `ItemPlando.disabled.json` and it will not be found.
+
 ### I tried to plando everything and I am up to my head in errors
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
