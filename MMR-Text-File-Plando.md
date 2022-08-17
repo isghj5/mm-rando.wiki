@@ -124,20 +124,47 @@ If you don't care about about a specific location, this can keep some level of r
 
 # Multiple Item To Multiple Checks:
 
-You can also specify multiple items and multiple checks at the same time as well, plando will attempt to place every single item in the itemList in a check, but if you want only a specific number of items from the item list, you can add a parameter to the event called `itemDrawCount` which allows you to control how many items are drawn from the itemList to put in the checkList:
+You can also specify multiple items and multiple checks at the same time as well, plando will attempt to place every single item in the itemList in a check.
+
+Example: Place the Transformation masks on healing mask checks (where you would normally get a powerful mask). The order will still be random tho, so you dont know which one has deku mask for instance (and it forces healing to be an important song).
+```
+  {
+    name: "remains on song of healing locations",
+    notes: "this places remains on song of healing locations",
+    itemList: [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
+    checkList: [ "MaskKamaro", "MaskGoron", "MaskZora", "MaskGibdo" ],
+  },
+
+```
+
+Example 2: Place all of the BossRemains back in the dungeons, but they could be on any check in the dungeons, not just vanilla boss remains, and they could all be in one dungeon, not spread out. This would make dungeons heavier in the logic, where as remains randomized among the world often makes dungeons barren.
+
+```
+  {
+    name: "remains in any dungeon",
+    notes: "this places all four remains in any dungeon",
+    itemList: [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
+    checkList: [ "ItemBow", "ItemFireArrow", "ItemIceArrow", "ItemLightArrow", "ItemHookshot", "UpgradeMirrorShield", "HeartPieceCastle", "ItemWoodfallKey1", "ItemWoodfallCompass", "ItemWoodfallMap", "CollectibleStrayFairyWoodfall10", "CollectibleStrayFairyWoodfall11", "CollectibleStrayFairyWoodfall12", "ItemSnowheadMap", "ItemSnowheadCompass", "ItemSnowheadKey1", "ItemSnowheadKey2", "ItemSnowheadKey3", "CollectibleStrayFairySnowhead8", "CollectibleStrayFairySnowhead9", "CollectibleStrayFairySnowhead10", "CollectibleStrayFairySnowhead11", "CollectibleStrayFairySnowhead14", "CollectibleStrayFairySnowhead13",  "CollectibleStrayFairySnowhead12",  "ItemGreatBayMap", "ItemGreatBayCompass", "ItemGreatBayKey1", "CollectibleStrayFairyGreatBay5", "CollectibleStrayFairyGreatBay6", "CollectibleStrayFairyGreatBay7", "CollectibleStrayFairyGreatBay8", "CollectibleStrayFairyGreatBay9", "CollectibleStrayFairyGreatBay10", "ItemStoneTowerMap", "ItemStoneTowerCompass", "ItemStoneTowerKey1", "ItemStoneTowerKey2", "ItemStoneTowerKey3", "ItemStoneTowerKey4", "CollectibleStrayFairyStoneTower1", "CollectibleStrayFairyStoneTower2", "CollectibleStrayFairyStoneTower3", "CollectibleStrayFairyStoneTower4", "CollectibleStrayFairyStoneTower5", "CollectibleStrayFairyStoneTower6", "CollectibleStrayFairyStoneTower7", "CollectibleStrayFairyStoneTower8", "CollectibleStrayFairyStoneTower9", "CollectibleStrayFairyStoneTower10", "CollectibleStrayFairyStoneTower11", "CollectibleStrayFairyStoneTower12", "CollectibleStrayFairyStoneTower13", "CollectibleStrayFairyStoneTower14", "CollectibleStrayFairyStoneTower15", "HeartContainerWoodfall", "HeartContainerSnowhead", "HeartContainerGreatBay", "HeartContainerStoneTower", "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold", "ChestPiratesFortressRedRupee1", "ChestPiratesFortressRedRupee2", "ChestInsidePiratesFortressTankRedRupee", "ChestInsidePiratesFortressGuardSilverRupee", "ChestInsidePiratesFortressHeartPieceRoomRedRupee", "ChestInsidePiratesFortressHeartPieceRoomBlueRupee", "ChestInsidePiratesFortressMazeRedRupee", "ChestPiratesFortressEntranceRedRupee1", "HeartPiecePiratesFortress", "ChestPiratesFortressEntranceRedRupee2", "ChestPiratesFortressEntranceRedRupee3", "ChestWellRightPurpleRupee", "ChestWellLeftPurpleRupee" ],
+  },
+```
+(although if you wanted to force one remain per dungeon, spreading them out, just copy the event and split into 4 separate events with the checks-per-event cut down to per-dungeon and add a Limited Item Draw of 1 per event, see below) 
+
+### Limited Item draw
+
+If you want only a specific number of items from the item list, you can add a parameter to the event called `itemDrawCount` which allows you to control how many items are drawn from the itemList to put in the checkList:
 
 Example of single item from multiple:
 ```
   {
     name: "example of random single to random multiple",
     notes: "this places one randomly selected item from a list in a check randomly selected from a list",
-    itemList: [ "MaskBlast", "ItemFairySword", "IkanaScrubGoldRupee"],
+    itemList: [ "SongEpona", "MaskGoron", "MaskBunnyHood"],
     checkList: [ "ChestSwampGrotto", "ChestToSwampGrotto", "ItemBottleWitch", "HeartPiecePeahat", "HeartPieceDogRace", "HeartPieceDodong", "ShopItemTradingPostNut10" , "HeartContainerWoodfall"],
     itemDrawCount: 1
   },
 ```
 
-Which will choose BlastMask, or FairySword, or GoldRupee in one of the available checks, but only one of those items per seed are placed.
+Which will choose Epona song OR Goron Mask OR Bunny hood on an early check in the game. This plando could be used to speed up the characters movements to prevent the game from starting too slow, but only one is given per seed and the location is still not known outright. (of course, if you dont plando the others they could also show up early because rando will still put them in completely random locations)
 
 **WARNING**: Plando will fail if you set the itemDrawCount higher than the number of items available in the list, and if items in the itemList have already been placed somewhere else by another plando that means the itemList will be smaller by the time this event is being randomized.
 
