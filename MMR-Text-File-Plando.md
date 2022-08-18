@@ -126,7 +126,7 @@ If you don't care about about a specific location, this can keep some level of r
 
 You can also specify multiple items and multiple checks at the same time as well, plando will attempt to place every single item in the itemList in a check.
 
-Example: Place the Transformation masks on healing mask checks (where you would normally get a powerful mask). The order will still be random tho, so you dont know which one has deku mask for instance (and it forces healing to be an important song).
+Example: Place the Remains on healing mask checks (where you would normally get a powerful mask). So you have to heal everyone to beat the seed.
 ```
   {
     name: "remains on song of healing locations",
