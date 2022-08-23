@@ -151,7 +151,7 @@ z64audio.exe --i <path to your wav file.wav> --o <new zsoundname.bin>
 
 Both the command and the bat will do the same thing: create two new files, a `vadpcm.bin` which is your new zsound and a `.book.bin` which is your binary predictors. 
 
-# Predictor converting
+### Predictor converting
 
 These predictors could be injected into the game as-is... except for MMR we need to make a bank with them in seq64 and seq64 doesn't know what to do with these, so we need to convert them to a format Seq64 will understand which is the instrument set xml (or bank xml).   
 
@@ -161,7 +161,7 @@ download the bin-to-xml converter (in the "SampleCreationTools folder)": https:/
 
 The bin-to-xml converter requires python to be installed, then you can drag-and-drop your `*.book.bin` on top of the converter and it will create a new text file called `*book.bin.txt` which will contain 4 sections of 16 lines of xml, you copy paste these onto your new bank.   
 
-# Bank manipulation (needs work)
+### Bank manipulation (needs work)
 
 I don't actually have any good advise on where to start here, I think it depends on your sample. We are going to jerryrig a new bank instrument from an old one rather than create one by hand since that has never worked for me.  
 
