@@ -149,7 +149,7 @@ If you wanted to use the CLI itself, you use the following command to convert yo
 z64audio.exe --i <path to your wav file.wav> --o <new zsoundname.bin>
 ```
 
-Both the command and the bat will do the same thing: create two new files, a `vadpcm.bin` which is your new zsound and a `.book.bin` which is your binary predictors. 
+Both the command and the bat will do the same thing: create two new files, a `*.vadpcm.bin` which is your new zsound and a `*.book.bin` which is your binary predictors. 
 
 ### Predictor converting
 
@@ -169,13 +169,15 @@ If you want to create a new sound effect like instrument, I recommend starting w
 
 If you wanted a looping instrument to behave like violin strings... I haven't done this yet, I have no idea.
 
+// TODO figure out looping
+
 To merge your predictors from the .txt file into your new instrument bank, save the bank as a xml somewhere on your computer, open the file in a text editor and copy paste the new data on top of the old predictor data (for the old instrument, invalid for our case). There should be a section in each bank for `aladpcmbooks` that will contain the predictors for any instrument samples (in this case, it should be one-3 depending on your bank 00/01 instrument you ripped)
 
-// TODO add a visual image showing the txt and xml data side by side
+[[images/predictor-txt-copy-paste.png]]
 
 Then save, re-open your your bank XML in Seq64. I recommend renaming all of the data in the bank and re-saving (the instrument name, the sample name, the adpcm book/loop name) just so later when you make a bank you know where this data came from if you have to tweak that bank for any reason.
 
-We still have a few things to change in the bank: navigate to your bank's `/samples` folder and open the sample metdata. You need to set the `samplesize` data for your sample to the exact length of your new sample zsound (probably still named vadpcm.bin) and while you are here you should create a test rom and inject your sample into the test rom like above and modify the `sampleaddr` so this bank can be used with that rom.
+We still have a few things to change in the bank: navigate to your bank's `/samples` folder and open the sample metadata. You need to set the `samplesize` data for your sample to the exact length of your new sample zsound (probably still named vadpcm.bin) and while you are here you should create a test rom and inject your sample into the test rom like above and modify the `sampleaddr` so this bank can be used with that rom.
 
 Assume you are working with sfx-like samples, that don't loop, you now need to navigate to this bank's `/adpcmloops` folder and find your samples loop data and set the `end` data to be somewhere after your sample's total length. Even if the sample does not loop this data is still used, and if the `end` is too short it will cut off your data.
 
@@ -190,3 +192,5 @@ Now that you have a working bank and sample you should extract a soundfont so yo
 ### Finish
 
 At this point you have the finished components to inject samples, rename your `vadpcm.bin` to `.zsound` like above, and your xml bank has all the details you need to use it in a new bank.
+
+Go to this and continue from there: https://github.com/isghj5/mm-rando/wiki/Instrument-Sample-Injection#pointing-your-instrument-sample-at-the-right-spot-in-your-testing-rom
