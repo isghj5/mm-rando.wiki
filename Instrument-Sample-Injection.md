@@ -1,20 +1,22 @@
 It is now possible to inject new samples to use to create new instruments in MMR. (1.13 introduced this feature)
 
-This is harder and more tedious that making a regular custom instrument set, this guide assumes you are already very familiar with that process.
+~Right now this only works with ripped OOT instruments, because we rely on the audiobank already being made for the instruments, custom samples has not been fully explored yet, and I'm not convinced ripping samples from games like sm64/mk64 is working perfectly yet.~
 
-Right now this only works with ripped OOT instruments, because we rely on the audiobank already being made for the instruments, custom samples has not been fully explored yet, and I'm not convinced ripping samples from games like sm64/mk64 is working perfectly yet.
+75-95% of the effort involved with sample injection is making the samples MM/MMR compatible, once that is done, the process isn't that much harder than making a custom bank to begin with. 
 
 You can skip the ripping section of this guide if you want to reuse my previously ripped OOT instruments found here: https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+
+
 
 I still advise you attempt to read the whole guide as it will explain what to do with these samples and xml files.
 
 ### Summary of using previously ripped instruments:
 
-Once these instruments are ripped they should exist as a collection of files:
-* The Sound sample files that will be injected into the game
-* The Instrument data necessary to turn the sound sample into an instrument
+Once these instruments are ripped and converted to MM/MMR they should exist as a pair of files:
+* The Sound sample files that will be injected into the game (binary `.zsound`)
+* The Instrument data necessary to turn the sound sample into an instrument (instrument set `.xml`)
 
-The Sound sample file is a aifc that has been stripped of its header, we call it zsound because I didn't know what else to call it when I first got it, N64Tools/Soundtool calls it "Raw" but that's what seq64 calls a zseq file, Raw is too ambiguous. To use in a MMRS we place this file as-is in our MMRS file next to all our other files.
+The Sound sample file is a aifc that has been stripped of its header, we call it `zsound` because I didn't know what else to call it when I first got it, N64Tools/Soundtool calls it "Raw" but that's what seq64 calls a zseq file, Raw is too ambiguous. To use in a MMRS we place this file as-is in our MMRS file next to all our other files.
 
 The instrument data can exist in three formats: 
 
@@ -109,10 +111,82 @@ MY-MUSIC.zip
 
 The tools offered in n64 sdk converted aiff files to aifc files, suggesting almost all sound files for all games on the n64 use these files. Other games by nintendo that used a similar system to Zelda64 can have their instrument metadata ripped so we can find the predictor data for the samples, heck, it's already in an audiobank like format for us to use in seq64, other games I think the challenge is finding that metadata, without the right predictors aifc sounds terrible.
 
-### New Custom samples from scratch
+# New Custom samples from scratch
 
-Not sure how to do this yet, soundtool supposedly handles this but we need the predictors too to use these samples in music. So the workflow is probably going to be, take a decompressed MM rom, remove dozens of samples from the soundbank, save as a sample injecting test rom, load samples and create predictors, and then copy the predictors by hand to make the new audiobank data. 
+~edit: NVM, Soundtool lies, and doesn't actually create real predictors, just uses a vague aproximation, and that's why some sounds sound like garbage in soundtool. Great.~
 
-edit: NVM, Soundtool lies, and doesn't actually create real predictors, just uses a vague aproximation, and that's why some sounds sound like garbage in soundtool. Great.
+~edit: I did find that someone de-compiled the irix programs that were originally used to make the samples, `vadpcm_enc` and `tabledesign`, but the files made from this process seem to be different from the files we rip from the game, however we might be able to feed more accurate predictors to soundtool~
 
-edit: I did find that someone de-compiled the irix programs that were originally used to make the samples, vadpcm_enc and tabledesign, but the files made from this process seem to be different from the files we rip from the game, however we might be able to feed more accurate predictors to soundtool
+Creating brand new samples for MMR is an experimental process, I only just got it to work when writing this.
+
+The process starts with a wav file of the sample you want to convert. If you want to make an instrument that has multiple samples you will need multiple wavs each, and do the steps for each sample.
+
+### Tool introduction
+
+We will NOT be using N64-Tools/Soundtool, because last I checked (okay it has been years now...) soundtool always uses static predictors which can make the file sound terrible. We want to generate new predictors for our soundfile for it to sound as good on n64 hardware (emulated or not) as possible.
+
+There are two software tools which can make the zsound+predictor pair we need: [z64audio] and the original re-compiled [vadpcm+tabledesign] pair of programs that came with the n64 sdk. 
+
+[z64audio] is a new program that does the same thing as the old sdk and hopes to one day offer a clean GUI to ease the process, although it is still a work in progress. We can still use as is, though. To use this program, I made a bat script that allows you use it without needing to know anything more about the program in its WIP state, you only need to download the file and include it in the folder with my script.
+
+[vadpcm+tabledesign], the old SDK programs, once re-compiled to run on modern machines (they were originally compiled for a mips irix machine used to develop n64 games, and would not work on x86 hardware. The explosion in reverse-engineering tools has allowed people to re-compile them to work on modern machines now, so you can use them, although they are still CLI based only, and I don't think anyone is improving them after the fact, so they are abandonware. For now I leave this program instructions unfilled, because I can't remember the exact steps, I think you ffmpeg to turn your wav into a aifc then pass it into table design and then vadpcm but its been years forgot the exact steps.
+
+### Using z64audio
+
+We use z64audio to make two files: a prediction table and a cut-down `aifc` file we call `zsound`, you need both or the sample doesn't play properly. 
+
+First download the latest release of z64audio:
+
+z64audio download (you want the exe): https://github.com/z64tools/z64audio/releases/
+
+To use it in it's current state (Aug 2022) you need to use the CLI, assuming you don't know how to, I have made a basic script, you put the script in the same folder as your z64audio.exe, and drag-and-drop your `.wav` file you want to convert on top of the `DropYourWavHere.bat` script.
+
+bat download (found in the "SampleCreationTools" folder): https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+
+If you wanted to use the CLI itself, you use the following command to convert your wav to predictor+zsound: 
+
+```
+z64audio.exe --i <path to your wav file.wav> --o <new zsoundname.bin>
+```
+
+Both the command and the bat will do the same thing: create two new files, a `vadpcm.bin` which is your new zsound and a `.book.bin` which is your binary predictors. 
+
+# Predictor converting
+
+These predictors could be injected into the game as-is... except for MMR we need to make a bank with them in seq64 and seq64 doesn't know what to do with these, so we need to convert them to a format Seq64 will understand which is the instrument set xml (or bank xml).   
+
+I created a script that turns the binary file into a text file that contains the xml boilerplate that allows us to copy-paste on top of a new bank that will contain our new instrument.   
+
+download the bin-to-xml converter (in the "SampleCreationTools folder)": https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+
+The bin-to-xml converter requires python to be installed, then you can drag-and-drop your `*.book.bin` on top of the converter and it will create a new text file called `*book.bin.txt` which will contain 4 sections of 16 lines of xml, you copy paste these onto your new bank.   
+
+# Bank manipulation (needs work)
+
+I don't actually have any good advise on where to start here, I think it depends on your sample. We are going to jerryrig a new bank instrument from an old one rather than create one by hand since that has never worked for me.  
+
+If you want to create a new sound effect like instrument, I recommend starting with a new empty bank, then ripping a single instrument from bank 00 or bank 01, almost all of those instruments work as sound effects so that should work as an acceptable starting point.   
+
+If you wanted a looping instrument to behave like violin strings... I haven't done this yet, I have no idea.
+
+To merge your predictors from the .txt file into your new instrument bank, save the bank as a xml somewhere on your computer, open the file in a text editor and copy paste the new data on top of the old predictor data (for the old instrument, invalid for our case). There should be a section in each bank for `aladpcmbooks` that will contain the predictors for any instrument samples (in this case, it should be one-3 depending on your bank 00/01 instrument you ripped)
+
+// TODO add a visual image showing the txt and xml data side by side
+
+Then save, re-open your your bank XML in Seq64. I recommend renaming all of the data in the bank and re-saving (the instrument name, the sample name, the adpcm book/loop name) just so later when you make a bank you know where this data came from if you have to tweak that bank for any reason.
+
+We still have a few things to change in the bank: navigate to your bank's `/samples` folder and open the sample metdata. You need to set the `samplesize` data for your sample to the exact length of your new sample zsound (probably still named vadpcm.bin) and while you are here you should create a test rom and inject your sample into the test rom like above and modify the `sampleaddr` so this bank can be used with that rom.
+
+Assume you are working with sfx-like samples, that don't loop, you now need to navigate to this bank's `/adpcmloops` folder and find your samples loop data and set the `end` data to be somewhere after your sample's total length. Even if the sample does not loop this data is still used, and if the `end` is too short it will cut off your data.
+
+You should also modify the sample pitch in the `/instruments/<yourinstrument>/splits/AbSound/tuning` to match what you think your sample tuning is (TODO: learn the math on this)
+
+### Soundfont extraction
+
+Now that you have a working bank and sample you should extract a soundfont so you can work on it in your MIDI player.
+
+// TODO figure this out
+
+### Finish
+
+At this point you have the finished components to inject samples, rename your `vadpcm.bin` to `.zsound` like above, and your xml bank has all the details you need to use it in a new bank.
