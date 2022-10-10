@@ -23,14 +23,16 @@ Example of the JSON format
   {
     name: "this is the name of the event",
     notes: "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
-           Below is the list of items, and the list of checks for this one event",
+            Both name and notes field are optional, you can remove them and rando will still work
+              but, it makes debugging plando issues 100x harder, please do not do this. 
+            Below is the list of items, and the list of checks for this one event",
     itemList: [ "Item1", "Item2", ... ],
     checkList: [ "Check1", "Check2", ... ]
   },
 ```
 
 Each event has to be surrounded by curly brackets `{` `}` and if there are multiple all but the last item has to have a comma after `,`.
-The whole file has to have a top level square brackets `[` `]`. 
+The whole file has to have a top level square brackets `[` `]`.   
 
 Example of a file that has two events:
 ```
@@ -120,7 +122,7 @@ Example puts the royal wallet in an early easy to get check:
 Using multiple checks has multiple advantages:    
 If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures.
 
-If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you scan specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
+If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you can specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
 
 # Multiple Item To Multiple Checks:
 
@@ -172,12 +174,15 @@ Which will choose Epona song OR Goron Mask OR Bunny hood on an early check in th
 
 Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `itemDrawCount` to 0, and the event will be ignored.
 
+You could also split one large plando file into parts and move the one event you want to disable to another file and disable the file, see below.
+
 ### Disable a whole plando file
 
-MMR will not find it unles s the filename includes `ItemPlando.json` so you can just inject `.disabled` before the file extension and get `ItemPlando.disabled.json` and it will not be found.
+MMR will not find it unless s the filename includes `ItemPlando.json` so you can just inject `.disabled` before (or after) the file extension and get `*_ItemPlando.disabled.json` or `*_ItemPlando.json.disabled` and it will not be found. 
+(Only issue with the later is windows will bark at you every time you change a filetype, which is minorly annoying)
 
 ### I tried to plando everything and I am up to my head in errors
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
-Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required.
+Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required, so plando is not comming to the main branch anytime soon.
