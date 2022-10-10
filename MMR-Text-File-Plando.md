@@ -1,4 +1,4 @@
-The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a build in text file plando system.
+The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file plando system.
 
 Link to the fork releases:
 https://github.com/isghj5/mm-rando/releases
@@ -51,7 +51,7 @@ Example of a file that has two events:
   }
 ]
 ```
-Names and notes are completely optional and can be left out.. but if the plando failes its almost impossible to debug what is wrong without the name fields at least.
+Names and notes are completely optional fields and can be left out... but if the plando fails it's almost impossible to debug what is wrong without the name fields at least.
 
 # Item and Check names
 
@@ -122,7 +122,7 @@ Example puts the royal wallet in an early easy to get check:
 Using multiple checks has multiple advantages:    
 If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures.
 
-If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you can specify that you want LightArrows to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
+If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you can specify that you want `Hookshot` to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
 
 # Multiple Item To Multiple Checks:
 
@@ -179,9 +179,9 @@ You could also split one large plando file into parts and move the one event you
 ### Disable a whole plando file
 
 MMR will not find it unless s the filename includes `ItemPlando.json` so you can just inject `.disabled` before (or after) the file extension and get `*_ItemPlando.disabled.json` or `*_ItemPlando.json.disabled` and it will not be found. 
-(Only issue with the later is windows will bark at you every time you change a filetype, which is minorly annoying)
+(Only issue with the later is windows will bark at you every time you change a filetype, which is annoying)
 
-### I tried to plando everything and I am up to my head in errors
+### Help! I tried to plando everything and I am up to my head in errors!
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
