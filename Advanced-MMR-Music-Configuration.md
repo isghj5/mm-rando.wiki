@@ -93,7 +93,7 @@ A songslot will only be populated by songs with the same category, with the exce
 
 If you set your song to the slot unique category then your song will only go into one slot; the slot you want. You can add a `no-recycle` to the slot in the SEQS.txt file, that vanilla song is removed from the pool of replacement music. This leaves you with only the one song you want in that slot. You can also add `songforce` to the filename to force MMR to prioritize the song (moves the song to the front of the list), which encourages it to get placed first in front of other songs using the slot or the vanilla song (with songforce you can skip modifying the SEQS.txt for basic plando.
 
-### [Example 1]: you want [SM64 Wingcap ~romani version~] to always play in the [Aliens Theme] slot
+### [Example 1]: you want [SM64 Wingcap \~romani version\~] to always play in the [Aliens Theme] slot
 change the filename from  
 `sm64-wingcap-romani_24_4.zseq`   
 
