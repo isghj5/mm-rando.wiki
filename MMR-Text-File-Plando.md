@@ -1,7 +1,28 @@
-The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file plando system.
+The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file based plando system that lets you tell the rando where you want items to be placed, with strict or loose rules.
 
 Link to the fork releases:
 https://github.com/isghj5/mm-rando/releases
+
+# What is plando?
+
+"Plando" is slang in the randomizer community for planned randomizer seeds, where the randomizer is given item placements ahead of time preventing some (or all) items to be completely randomized.  
+
+An example of a basic plando [single item single check] would be:  
+_Forcing [Zora mask] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer check]._
+
+My plando was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments. My plando also allows more than one item or check per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
+
+An example of [single item multiple check] would be:  
+_Forcing [Zora mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or the end of Woodfall Temple[Gyorg's HeartContainer].**_
+
+An example of [multiple item single check] would be:  
+_Forcing [Zora mask] **or [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer]._
+
+An example of [multiple item multiple check] would be:  
+_Forcing [Zora mask] **and [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer] **and the end of Woodfall Temple[Gyorg's HeartContainer]**, but **which one is placed in which check is random**._
+
+An example of [multiple item multiple check with draw limit] would be:  
+_Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or**  the end of Woodfall Temple[Gyorg's HeartContainer], but **only one is chosen at random**, the other is not placed and is free to be randomized by rando (or another later plando event)._
 
 # ItemPlando file naming convention
 
@@ -16,7 +37,7 @@ ItemPlando.json                                # if you only want to have one, y
 
 # JSON file format
 
-Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once. You can make a single plando file that only has one event or you can stuff the file with every check in the game. 
+Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once, where "check" is randomizer terminlogy for the slot in which the item will be placed. You can make a single plando file that only has one event or you can stuff the file with every check in the game (not recommended though). 
 
 Example of the JSON format
 ```
