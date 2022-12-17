@@ -5,24 +5,24 @@ https://github.com/isghj5/mm-rando/releases
 
 # What is plando?
 
-"Plando" is slang in the randomizer community for planned randomizer seeds, where the randomizer is given item placements ahead of time preventing some (or all) items to be completely randomized.  
+"Plando" is terminology used in the randomizer community for planned randomizer seeds, where the randomizer is given item placements ahead of time preventing some (or all) items to be completely randomized.  
 
 An example of a basic plando [single item single check] would be:  
 _Forcing [Zora mask] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer check]._
 
-My plando was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments. My plando also allows more than one item or check per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
+My plando system was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments. My plando also allows more than one item or check per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
 
 An example of [single item multiple check] would be:  
-_Forcing [Zora mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or the end of Woodfall Temple[Gyorg's HeartContainer].**_
+_Forcing [Zora mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or the end of Woodfall Temple[Odolwa's HeartContainer].**_
 
 An example of [multiple item single check] would be:  
 _Forcing [Zora mask] **or [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer]._
 
 An example of [multiple item multiple check] would be:  
-_Forcing [Zora mask] **and [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer] **and the end of Woodfall Temple[Gyorg's HeartContainer]**, but **which one is placed in which check is random**._
+_Forcing [Zora mask] **and [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer] **and the end of Woodfall Temple[Odolwa's HeartContainer]**, but **which one is placed in which check is random**._
 
 An example of [multiple item multiple check with draw limit] would be:  
-_Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or**  the end of Woodfall Temple[Gyorg's HeartContainer], but **only one is chosen at random**, the other is not placed and is free to be randomized by rando (or another later plando event)._
+_Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or**  the end of Woodfall Temple[Odolwa's HeartContainer], but **only one is chosen at random**, the other is not placed and is free to be randomized by rando (or another later plando event)._
 
 # ItemPlando file naming convention
 
