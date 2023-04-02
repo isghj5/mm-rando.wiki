@@ -4,7 +4,7 @@ It is now possible to inject new samples to use to create new instruments in MMR
 
 75-95% of the effort involved with sample injection is making the samples MM/MMR compatible, once that is done, the process isn't that much harder than making a custom bank to begin with. 
 
-You can skip the ripping section of this guide if you want to reuse my previously ripped OOT instruments found here: https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
+Already ripped from OOT instruments ready to inject without ripping: https://mega.nz/folder/XWgWTa4S#YjNEtP_Uoe4OuAr1IskdPg
 
 
 
