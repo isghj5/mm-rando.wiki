@@ -42,13 +42,13 @@ Each ItemPlando file is a json formatted file that can contain multiple item pla
 Example of the JSON format
 ```
   {
-    name: "this is the name of the event",
-    notes: "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
+    "name": "this is the name of the event",
+    "notes": "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
             Both name and notes field are optional, you can remove them and rando will still work
               but, it makes debugging plando issues 100x harder, please do not do this. 
             Below is the list of items, and the list of checks for this one event",
-    itemList: [ "Item1", "Item2", ... ],
-    checkList: [ "Check1", "Check2", ... ]
+    "itemList": [ "Item1", "Item2", ... ],
+    "checkList": [ "Check1", "Check2", ... ]
   },
 ```
 
@@ -59,16 +59,16 @@ Example of a file that has two events:
 ```
 [
   {
-    name: "name1",
-    notes: "notes1",
-    itemList: [ "Item1" ],
-    checkList: [ "Check1" ]
+    "name": "name1",
+    "notes": "notes1",
+    "itemList": [ "Item1" ],
+    "checkList": [ "Check1" ]
   },
   {
-    name: "name2",
-    notes: "notes3",
-    itemList: [ "Item2" ],
-    checkList: [ "Check2" ]
+    "name": "name2",
+    "notes": "notes3",
+    "itemList": [ "Item2" ],
+    "checkList": [ "Check2" ]
   }
 ]
 ```
@@ -114,10 +114,10 @@ If the list has only one item and one check, it will force that one item into th
 
 ```
   {
-    name: "example of single item",
-    notes: "this places a single item in a specific check",
-    itemList: ["MaskBunnyHood"],
-    checkList: ["HeartPieceSouthClockTown"]
+    "name": "example of single item",
+    "notes": "this places a single item in a specific check",
+    "itemList": ["MaskBunnyHood"],
+    "checkList": ["HeartPieceSouthClockTown"]
   },
 ```
 In that example bunny hood is always placed on the clocktower steps.
@@ -129,10 +129,10 @@ You don't have to use single-to-single though, If you give it a whole list of ch
 Example puts the royal wallet in an early easy to get check:
 ```
   {
-    name: "example of single item random multiple checks",
-    notes: "this places a single item in one random check from a list",
-    itemList: [ "UpgradeRoyalWallet"],
-    checkList: ["HeartPieceDodong", "ChestGreatBayCoastGrotto", "ChestTerminaStumpRedRupee",
+    "name": "example of single item random multiple checks",
+    "notes": "this places a single item in one random check from a list",
+    "itemList": [ "UpgradeRoyalWallet"],
+    "checkList": ["HeartPieceDodong", "ChestGreatBayCoastGrotto", "ChestTerminaStumpRedRupee",
  "MundaneItemHoneyAndDarlingPurpleRupee", "HeartPieceNorthClockTown", 
  "ShopItemTradingPostStick", "ShopItemTradingPostRedPotion", 
  "ShopItemTradingPostArrow30", "ChestBomberHideoutSilverRupee", 
@@ -152,10 +152,10 @@ You can also specify multiple items and multiple checks at the same time as well
 Example: Place the Remains on healing mask checks (where you would normally get a powerful mask). So you have to heal everyone to beat the seed.
 ```
   {
-    name: "remains on song of healing locations",
-    notes: "this places remains on song of healing locations",
-    itemList: [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
-    checkList: [ "MaskKamaro", "MaskGoron", "MaskZora", "MaskGibdo" ],
+    "name": "remains on song of healing locations",
+    "notes": "this places remains on song of healing locations",
+    "itemList": [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
+    "checkList": [ "MaskKamaro", "MaskGoron", "MaskZora", "MaskGibdo" ],
   },
 
 ```
@@ -164,10 +164,10 @@ Example 2: Place all of the BossRemains back in the dungeons, but they could be 
 
 ```
   {
-    name: "remains in any dungeon",
-    notes: "this places all four remains in any dungeon",
-    itemList: [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
-    checkList: [ "ItemBow", "ItemFireArrow", "ItemIceArrow", "ItemLightArrow", "ItemHookshot", "UpgradeMirrorShield", "HeartPieceCastle", "ItemWoodfallKey1", "ItemWoodfallCompass", "ItemWoodfallMap", "CollectibleStrayFairyWoodfall10", "CollectibleStrayFairyWoodfall11", "CollectibleStrayFairyWoodfall12", "ItemSnowheadMap", "ItemSnowheadCompass", "ItemSnowheadKey1", "ItemSnowheadKey2", "ItemSnowheadKey3", "CollectibleStrayFairySnowhead8", "CollectibleStrayFairySnowhead9", "CollectibleStrayFairySnowhead10", "CollectibleStrayFairySnowhead11", "CollectibleStrayFairySnowhead14", "CollectibleStrayFairySnowhead13",  "CollectibleStrayFairySnowhead12",  "ItemGreatBayMap", "ItemGreatBayCompass", "ItemGreatBayKey1", "CollectibleStrayFairyGreatBay5", "CollectibleStrayFairyGreatBay6", "CollectibleStrayFairyGreatBay7", "CollectibleStrayFairyGreatBay8", "CollectibleStrayFairyGreatBay9", "CollectibleStrayFairyGreatBay10", "ItemStoneTowerMap", "ItemStoneTowerCompass", "ItemStoneTowerKey1", "ItemStoneTowerKey2", "ItemStoneTowerKey3", "ItemStoneTowerKey4", "CollectibleStrayFairyStoneTower1", "CollectibleStrayFairyStoneTower2", "CollectibleStrayFairyStoneTower3", "CollectibleStrayFairyStoneTower4", "CollectibleStrayFairyStoneTower5", "CollectibleStrayFairyStoneTower6", "CollectibleStrayFairyStoneTower7", "CollectibleStrayFairyStoneTower8", "CollectibleStrayFairyStoneTower9", "CollectibleStrayFairyStoneTower10", "CollectibleStrayFairyStoneTower11", "CollectibleStrayFairyStoneTower12", "CollectibleStrayFairyStoneTower13", "CollectibleStrayFairyStoneTower14", "CollectibleStrayFairyStoneTower15", "HeartContainerWoodfall", "HeartContainerSnowhead", "HeartContainerGreatBay", "HeartContainerStoneTower", "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold", "ChestPiratesFortressRedRupee1", "ChestPiratesFortressRedRupee2", "ChestInsidePiratesFortressTankRedRupee", "ChestInsidePiratesFortressGuardSilverRupee", "ChestInsidePiratesFortressHeartPieceRoomRedRupee", "ChestInsidePiratesFortressHeartPieceRoomBlueRupee", "ChestInsidePiratesFortressMazeRedRupee", "ChestPiratesFortressEntranceRedRupee1", "HeartPiecePiratesFortress", "ChestPiratesFortressEntranceRedRupee2", "ChestPiratesFortressEntranceRedRupee3", "ChestWellRightPurpleRupee", "ChestWellLeftPurpleRupee" ],
+    "name": "remains in any dungeon",
+    "notes": "this places all four remains in any dungeon",
+    "itemList": [ "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold" ],
+    "checkList": [ "ItemBow", "ItemFireArrow", "ItemIceArrow", "ItemLightArrow", "ItemHookshot", "UpgradeMirrorShield", "HeartPieceCastle", "ItemWoodfallKey1", "ItemWoodfallCompass", "ItemWoodfallMap", "CollectibleStrayFairyWoodfall10", "CollectibleStrayFairyWoodfall11", "CollectibleStrayFairyWoodfall12", "ItemSnowheadMap", "ItemSnowheadCompass", "ItemSnowheadKey1", "ItemSnowheadKey2", "ItemSnowheadKey3", "CollectibleStrayFairySnowhead8", "CollectibleStrayFairySnowhead9", "CollectibleStrayFairySnowhead10", "CollectibleStrayFairySnowhead11", "CollectibleStrayFairySnowhead14", "CollectibleStrayFairySnowhead13",  "CollectibleStrayFairySnowhead12",  "ItemGreatBayMap", "ItemGreatBayCompass", "ItemGreatBayKey1", "CollectibleStrayFairyGreatBay5", "CollectibleStrayFairyGreatBay6", "CollectibleStrayFairyGreatBay7", "CollectibleStrayFairyGreatBay8", "CollectibleStrayFairyGreatBay9", "CollectibleStrayFairyGreatBay10", "ItemStoneTowerMap", "ItemStoneTowerCompass", "ItemStoneTowerKey1", "ItemStoneTowerKey2", "ItemStoneTowerKey3", "ItemStoneTowerKey4", "CollectibleStrayFairyStoneTower1", "CollectibleStrayFairyStoneTower2", "CollectibleStrayFairyStoneTower3", "CollectibleStrayFairyStoneTower4", "CollectibleStrayFairyStoneTower5", "CollectibleStrayFairyStoneTower6", "CollectibleStrayFairyStoneTower7", "CollectibleStrayFairyStoneTower8", "CollectibleStrayFairyStoneTower9", "CollectibleStrayFairyStoneTower10", "CollectibleStrayFairyStoneTower11", "CollectibleStrayFairyStoneTower12", "CollectibleStrayFairyStoneTower13", "CollectibleStrayFairyStoneTower14", "CollectibleStrayFairyStoneTower15", "HeartContainerWoodfall", "HeartContainerSnowhead", "HeartContainerGreatBay", "HeartContainerStoneTower", "RemainsOdolwa", "RemainsGoht", "RemainsGyorg", "RemainsTwinmold", "ChestPiratesFortressRedRupee1", "ChestPiratesFortressRedRupee2", "ChestInsidePiratesFortressTankRedRupee", "ChestInsidePiratesFortressGuardSilverRupee", "ChestInsidePiratesFortressHeartPieceRoomRedRupee", "ChestInsidePiratesFortressHeartPieceRoomBlueRupee", "ChestInsidePiratesFortressMazeRedRupee", "ChestPiratesFortressEntranceRedRupee1", "HeartPiecePiratesFortress", "ChestPiratesFortressEntranceRedRupee2", "ChestPiratesFortressEntranceRedRupee3", "ChestWellRightPurpleRupee", "ChestWellLeftPurpleRupee" ],
   },
 ```
 (although if you wanted to force one remain per dungeon, spreading them out, just copy the event and split into 4 separate events with the checks-per-event cut down to per-dungeon and add a Limited Item Draw of 1 per event, see below) 
@@ -179,10 +179,10 @@ If you want only a specific number of items from the item list, you can add a pa
 Example of single item from multiple:
 ```
   {
-    name: "example of random single to random multiple",
-    notes: "this places one randomly selected item from a list in a check randomly selected from a list",
-    itemList: [ "SongEpona", "MaskGoron", "MaskBunnyHood"],
-    checkList: [ "ChestSwampGrotto", "ChestToSwampGrotto", "ItemBottleWitch", "HeartPiecePeahat", "HeartPieceDogRace", "HeartPieceDodong", "ShopItemTradingPostNut10" , "HeartContainerWoodfall"],
+    "name": "example of random single to random multiple",
+    "notes": "this places one randomly selected item from a list in a check randomly selected from a list",
+    "itemList": [ "SongEpona", "MaskGoron", "MaskBunnyHood"],
+    "checkList": [ "ChestSwampGrotto", "ChestToSwampGrotto", "ItemBottleWitch", "HeartPiecePeahat", "HeartPieceDogRace", "HeartPieceDodong", "ShopItemTradingPostNut10" , "HeartContainerWoodfall"],
     itemDrawCount: 1
   },
 ```
