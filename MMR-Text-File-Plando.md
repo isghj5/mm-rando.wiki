@@ -183,7 +183,7 @@ Example of single item from multiple:
     "notes": "this places one randomly selected item from a list in a check randomly selected from a list",
     "itemList": [ "SongEpona", "MaskGoron", "MaskBunnyHood"],
     "checkList": [ "ChestSwampGrotto", "ChestToSwampGrotto", "ItemBottleWitch", "HeartPiecePeahat", "HeartPieceDogRace", "HeartPieceDodong", "ShopItemTradingPostNut10" , "HeartContainerWoodfall"],
-    itemDrawCount: 1
+    "itemDrawCount": 1
   },
 ```
 
