@@ -82,7 +82,7 @@ https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Ite
 The Enum contains lots of data we do not need, we need the name of the Item for our plando, and the rest of the data sits right above the item name.
 
 For instance, the bunny hood is `MaskBunnyHood` found on this line
-https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L740
+https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L786
 
 The Checks in the checklist use the same names as the items, which might be confusing, but to rando they are the same thing, every check in the game has a vanilla item, so each item has a check and visa-versa.
 
@@ -93,19 +93,19 @@ MaskBunnyHood:
   The item name: "Bunny Hood"
   The location name: "Grog"
   Defined in the enum at this location:
-    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L735
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L786
 
 ItemFireArrow:
   The item name: "Fire Arrow"
   The location name: "Fire Arrow Chest"
   Defined in the enum at this location:
-    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L31
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L40
 
 ItemPictobox
   The item name: "Pictograph Box"
   The location name: "Koume"
   Defined in the enum at this location:
-    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L86
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L100
 ```
 
 # Single to Single Event
