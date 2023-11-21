@@ -206,4 +206,5 @@ MMR will not find it unless s the filename includes `ItemPlando.json` so you can
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
-Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required, so plando is not comming to the main branch anytime soon.
+Version 1.16 will have this basic plando format working, if you had an old plando file it needs to be updated to use double quotes around the fields "Name" and "ItemList" and so forth.
+~~~Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required, so plando is not comming to the main branch anytime soon.~~~
