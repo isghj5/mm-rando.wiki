@@ -1,7 +1,9 @@
-The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file based plando system that lets you tell the rando where you want items to be placed, with strict or loose rules.
+The 1.16 beta now has plando merged in to it, go download the beta from the discord to try it.
 
-Link to the fork releases:
-https://github.com/isghj5/mm-rando/releases
+~~The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file based plando system that lets you tell the rando where you want items to be placed, with strict or loose rules.~~
+
+~~Link to the fork releases:
+https://github.com/isghj5/mm-rando/releases~~
 
 # What is plando?
 
@@ -10,7 +12,9 @@ https://github.com/isghj5/mm-rando/releases
 An example of a basic plando [single item single check] would be:  
 _Forcing [Zora mask] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer check]._
 
-My plando system was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments. My plando also allows more than one item or check per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
+My plando system was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments.  
+
+My plando also allows _more than one item or check_ per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
 
 An example of [single item multiple check] would be:  
 _Forcing [Zora mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or the end of Woodfall Temple[Odolwa's HeartContainer].**_
@@ -26,21 +30,22 @@ _Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's 
 
 # ItemPlando file naming convention
 
-With the text based plando system you create a `<Filename>_ItemPlando.json` file (or reuse the example json that comes with my builds) in the main MMR folder, MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
+With the text based plando system you create a `<Filename>_ItemPlando.json` file (or reuse the example json that comes with my builds) in the main MMR folder (if you downloaded my actorizer build), MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
 
 Example acceptable file names
 ```sh
 ChatouInGoronShop_ItemPlando.json              # text can be added before the underscore to name the plando files
-BottleRewardInOceanSpiderHouse_ItemPlando.json # acceptable
+BottleRewardInOceanSpiderHouse_ItemPlando.json # long, but acceptable
 ItemPlando.json                                # if you only want to have one, you can ignore the names entirely
 ```
 
 # JSON file format
 
-Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once, where "check" is randomizer terminlogy for the slot in which the item will be placed. You can make a single plando file that only has one event or you can stuff the file with every check in the game (not recommended though). 
+Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once, where "check" is randomizer terminology for the slot in which the item will be placed. You can make a single plando file that only has one event or you can stuff the file with every check in the game (not recommended though). 
 
 Example of the JSON format
 ```
+[
   {
     "Name": "this is the name of the event",
     "Notes": "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
@@ -50,10 +55,11 @@ Example of the JSON format
     "ItemList": [ "Item1", "Item2", ... ],
     "CheckList": [ "Check1", "Check2", ... ]
   },
+]
 ```
 
 Each event has to be surrounded by curly brackets `{` `}` and if there are multiple all but the last item has to have a comma after `,`.
-The whole file has to have a top level square brackets `[` `]`.   
+The whole file has to have a top level square brackets `[` `]` because the file is of type _list of events_ where the square brackets mark the start and end of a list of objects.   
 
 Example of a file that has two events:
 ```
@@ -72,7 +78,7 @@ Example of a file that has two events:
   }
 ]
 ```
-Names and notes are completely optional fields and can be left out... but if the plando fails it's almost impossible to debug what is wrong without the name fields at least.
+Names and notes are completely optional fields and can be left out... but if the plando fails it's almost impossible to debug what is wrong without the name fields at least. Please use these fields for your own benefit.
 
 # Item and Check names
 
@@ -82,7 +88,7 @@ https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Ite
 The Enum contains lots of data we do not need, we need the name of the Item for our plando, and the rest of the data sits right above the item name.
 
 For instance, the bunny hood is `MaskBunnyHood` found on this line
-https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L786
+https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L797
 
 The Checks in the checklist use the same names as the items, which might be confusing, but to rando they are the same thing, every check in the game has a vanilla item, so each item has a check and visa-versa.
 
@@ -93,7 +99,7 @@ MaskBunnyHood:
   The item name: "Bunny Hood"
   The location name: "Grog"
   Defined in the enum at this location:
-    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L786
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L797
 
 ItemFireArrow:
   The item name: "Fire Arrow"
@@ -105,7 +111,7 @@ ItemPictobox
   The item name: "Pictograph Box"
   The location name: "Koume"
   Defined in the enum at this location:
-    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L100
+    https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L102
 ```
 
 # Single to Single Event
@@ -133,10 +139,10 @@ Example puts the royal wallet in an early easy to get check:
     "Notes": "this places a single item in one random check from a list",
     "ItemList": [ "UpgradeRoyalWallet"],
     "CheckList": ["HeartPieceDodong", "ChestGreatBayCoastGrotto", "ChestTerminaStumpRedRupee",
- "MundaneItemHoneyAndDarlingPurpleRupee", "HeartPieceNorthClockTown", 
- "ShopItemTradingPostStick", "ShopItemTradingPostRedPotion", 
- "ShopItemTradingPostArrow30", "ChestBomberHideoutSilverRupee", 
- "ChestGreatBayCapeGrotto", "ChestEastClockTownSilverRupee"]
+       "MundaneItemHoneyAndDarlingPurpleRupee", "HeartPieceNorthClockTown", 
+       "ShopItemTradingPostStick", "ShopItemTradingPostRedPotion", 
+       "ShopItemTradingPostArrow30", "ChestBomberHideoutSilverRupee", 
+       "ChestGreatBayCapeGrotto", "ChestEastClockTownSilverRupee"]
   },
 
 ```
@@ -206,5 +212,7 @@ MMR will not find it unless s the filename includes `ItemPlando.json` so you can
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
-Version 1.16 will have this basic plando format working, if you had an old plando file it needs to be updated to use double quotes around the fields "Name" and "ItemList" and so forth.
-~~~Zoey wants a GUI before it gets merged, instead of a text json file, but rando is also half way between getting a new GUI and our current GUI. Isghj is too slow and bad at making GUI. Murphy's law says that, by the time the plando GUI is done, it would have to be remade for the new GUI and double the work would be required, so plando is not comming to the main branch anytime soon.~~~
+Version 1.16 (currently in beta) will have this plando functionality build it.
+
+### My old Plando Files don't work anymore
+If you had an old plando file it needs to be updated to use double quotes around the fields "Name" and "ItemList" and so forth. The old format wasn't technically json compatible, it was jobject and I didn't notice, when it was merged with 1.16 we switched so we can use one library for all json in the whole project.
