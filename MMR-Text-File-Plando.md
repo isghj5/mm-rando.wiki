@@ -72,7 +72,7 @@ Example of a file that has two events:
   },
   {
     "Name": "name2",
-    "notes": "notes3",
+    "notes": "notes2",
     "ItemList": [ "Item2" ],
     "CheckList": [ "Check2" ]
   }
