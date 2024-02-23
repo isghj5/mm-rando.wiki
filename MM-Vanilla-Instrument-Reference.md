@@ -903,6 +903,7 @@ Percussion naming is fubar, if you have a better recommendation please feel free
 Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
 
 Previously "Cathedral Bell" was identified as Carillon bell from https://soundideas.sourceaudio.com/track/7619125 
+There are two versions, one in bank 00 and one in the Romani ranch bank, and they are not actually the same sample and they behave differently. Both are out of tune, you can fix manually changing the tune to "0.65969"
 
 ## Wave Instruments
 
