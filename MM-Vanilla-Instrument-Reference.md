@@ -208,7 +208,7 @@ Bank 00/01 are always loaded, containing mostly SFX not actual music instruments
   47 Snap/slap  
   48 water/dirt running?  
   49 Death armos sfx?  
-  4A synthy "Ahh!" sfx used by Garo as he decends down on you  
+  4A Synthy "Ahh!" sfx used by Garo as he decends down on you  
   4B Synthy pipe hit used by Garo when he rises away from you  
   4C Low ambient sfx, Maybe Garo's charge attack?   
   4D Sword unshieth (garo becomes hostile?)  
@@ -309,8 +309,8 @@ c Pizzicato Strings
      
 ### Bank 0x05 (Minigame music)    
 0 Harmonica    
-1 Nylon Guitar    
-2 Nylon Guitar(Same as Above)    
+1 Nylon String Guitar    
+2 Nylon String Guitar(Same as Above)    
 3 Ocarina    
 4 Glockenspiel    
 5 Accordion/Bandoneon    
@@ -361,7 +361,7 @@ f Clocktown Bell (Soft, non-looping) (UNUSED)
 4     
 5 Double Bass Pizz    
 6 Harmonica    
-7 Nylon Guitar    
+7 Nylon String Guitar    
 8     
 9     
 a     
@@ -398,11 +398,11 @@ c Pizzicato Strings
 ### Bank 0x0B (Zora's Domain)    
 0 Steel drum    
 1 Voice Pad (Best Service Giga Pack Pad 36 C4 Sample)    
-2 Nylon Guitar     
+2 Nylon String Guitar     
 **Percussion Kit:** Conga / Shaker           
     
 ### Bank 0x0C (Shop music)    
-0 Nylon Guitar     
+0 Nylon String Guitar     
 1 Accordion/Bandoneon    
 2 Double Bass Pizz     
 3 Trombone    
@@ -480,7 +480,7 @@ f
 0 Chinese Gong    
 1 Shehnai/Bagpipes    
 2     
-3 Nylon Guitar     
+3 Nylon String Guitar     
 4 Accordion/Bandoneon    
 5 Trumpet    
 6 Trombone    
@@ -532,7 +532,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 **Percussion Kit:** Drum Kit (Tijo's Drums)          
 
 ### Bank 0x14 (Woodfall Temple)    
-0 Metal Water Drum     
+0 Tabla/Metal Water Drum     
 1 Bongo/Slap        
 2 Surdo    
 3 Leaves Brush / Forest Tambourine         
@@ -543,7 +543,7 @@ These three pianos are all slightly different, b and c share an envelope, and al
 ### Bank 0x15 (Snowhead Temple)    
 0 Fantasia    
 1     
-2 Wind    
+2 EERIE WIND sample    
 3 E. Rhodes Piano (previously Jazz Guitar) ALT   
 4 Cave Wind (spectrasonics distorted reality OMINOUSITY sample)      
 5     
@@ -557,14 +557,14 @@ c Female Choir
 **Percussion Kit:** ...          
 
 ### Bank 0x16 (Aliens and GBT)    
-0 Water Wind    
+0 TUNNEL RAIN sample    
 1 Metal Bang    
 2 Metal Knock    
 3 Chip Sfx    
 4 Electric Organ    
 5 Electric Organ (Same as Above)   
 6 Bass Pad (SYN_127 sample)    
-7 Synth Bass (Aliens Lead Techno instrument)    
+7 Velocity (MC-202 sample) (Aliens Lead Techno instrument)    
 **Percussion Kit:** ...          
     
 ### Bank 0x17 (Astral Observatory/Final Hours)    
@@ -597,14 +597,14 @@ a Kagura Suza
 5 Harmonica    
 6 Piccolo    
 7     
-8 Nylon Guitar    
+8 Nylon String Guitar    
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
 c Female Choir    
 d Male Choir    
 e Elves (reversed voices used in inverted stone tower)   
-f Wind    
+f EERIE WIND sample    
 **Percussion Kit:** Tambourine    
     
 ### Bank 0x1A (Cave)    
