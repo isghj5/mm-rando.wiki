@@ -739,7 +739,7 @@ f Chinese Gong Mix (hand/opera shaking/opera ringing)
 0 Piccolo    
 1 Bass Guitar    
 2 Saxophone    
-3 Steel Str. Guitar    
+3 Steel String Guitar    
 4 Tambourine Kit (tamb/snare/drum)    
 5 Trombone    
 6 Piano    
@@ -865,7 +865,7 @@ For Tambourine percussion kit (used in clocktown 0x19):
 * (pitch bending makes it sound like there is a fourth sample here, but only three)
 * D4 and above is Tambourine 
 * C4/C#4 are Snare
-* Bottom is an a drum, we think its just a large tambourine with shak rings removed and hit edge on
+* Bottom is an a drum, we think its just a large tambourine with shake rings removed and hit edge on
 
 For Conga kit (Conga with a shaker) (used in Zora Hall 0x0B):
 * A6 and north is a fast shaker
@@ -903,7 +903,7 @@ Percussion naming is fubar, if you have a better recommendation please feel free
 Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
 
 Previously "Cathedral Bell" was identified as Carillon bell from https://soundideas.sourceaudio.com/track/7619125 
-There are two versions, one in bank 00 and one in the Romani ranch bank, and they are not actually the same sample and they behave differently. Both are out of tune, you can fix manually changing the tune to "0.65969"
+There are two versions, one in bank 00 and one in the Romani ranch bank, and they are not actually the same sample and they behave differently. Both are out of tune, you can fix manually changing the tune to 0.6674199270850170 or 0.707106781165480, although one member said it sounds good at "0.65969"
 
 ## Wave Instruments
 
