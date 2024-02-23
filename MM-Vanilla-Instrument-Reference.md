@@ -92,7 +92,7 @@ Bank 00/01 are always loaded, containing mostly SFX not actual music instruments
   50 is some sort of tearing stratching sound   
   51 low: dodongo fire groan, high: dog wuf  
   52 Whistling, flutey, old recording?   
-  53 Accordion    
+  53 Accordion/Bandoneon    
   54 boop percussion thing, like a soft harp    
   55 Romani Singing    
   56 Tatl bell when she teaches you Oath    
@@ -277,7 +277,7 @@ Bank 00/01 are always loaded, containing mostly SFX not actual music instruments
 1 Oboe    
 2 Clarinet    
 3 Bassoon    
-4 Horn    
+4 French Horn (sample name: Fox Hunt)    
 5 Trumpet    
 6 Trombone    
 7 Tuba    
@@ -292,7 +292,7 @@ f Marimba
 **Percussion Kit:** Orchestra Kit      
 
 ### Bank 0x04 (Mystery Woods)    
-0 Dulcimer/Santoor (UNUSED)   
+0 Bouzooki/Dulcimer (UNUSED)   
 1 Ocarina    
 2 Bassoon    
 3 Oboe    
@@ -313,8 +313,8 @@ c Pizzicato Strings
 2 Nylon Guitar(Same as Above)    
 3 Ocarina    
 4 Glockenspiel    
-5 Accordion    
-6 Accordion (Same as Above)   
+5 Accordion/Bandoneon    
+6 Accordion/Bandoneon (Same as Above)   
 7 Tuba    
 **Percussion Kit:** Tambourine       
     
@@ -348,8 +348,8 @@ c Pizzicato Strings
 a     
 b Strings Ensemble    
 c Strings Ensemble (Same as Above)   
-d Fiddle    
-e Fiddle (Same as Above)   
+d Fiddle/Solo Violin    
+e Fiddle/Solo Violin (Same as Above)   
 f Clocktown Bell (Soft, non-looping) (UNUSED)     
 **Percussion Kit:** ...       
     
@@ -367,8 +367,8 @@ f Clocktown Bell (Soft, non-looping) (UNUSED)
 a     
 b     
 c     
-d Fiddle    
-e Fiddle (Same as Above)     
+d Fiddle/Solo Violin    
+e Fiddle/Solo Violin (Same as Above)     
 **Percussion Kit:** ...          
     
 ### Bank 0x09 (Breman Mask)    
@@ -391,7 +391,7 @@ c Pizzicato Strings
 0 Piccolo     
 1 Clarinet    
 2 Clarinet (Same as above)   
-3 Accordion    
+3 Accordion/Bandoneon     
 4 Glockenspiel    
 **Percussion Kit:** Orchestra Kit           
     
@@ -403,7 +403,7 @@ c Pizzicato Strings
     
 ### Bank 0x0C (Shop music)    
 0 Nylon Guitar     
-1 Accordion    
+1 Accordion/Bandoneon    
 2 Double Bass Pizz     
 3 Trombone    
 4 Trumpet    
@@ -416,15 +416,15 @@ a Cowbell
 **Percussion Kit:** Conga / Shaker          
     
 ### Bank 0x0D (Curiosity Shop)    
-0 Dulcimer/Santoor    
+0 Bouzooki/Dulcimer    
 1 Djembe     
 2     
-3 Bent Drum    
+3 Bent Conga    
 4 Chimes/Gong    
 **Percussion Kit:** ...         
     
 ### Bank 0x0E (Kotake/Koume)    
-0 Dulcimer/Santoor    
+0 Bouzooki/Dulcimer    
 1 Djembe     
 2     
 3     
@@ -478,10 +478,10 @@ f
     
 ### Bank 0x11 (Majora's Mask theme)    
 0 Chinese Gong    
-1 Bagpipes    
+1 Shehnai/Bagpipes    
 2     
 3 Nylon Guitar     
-4 Accordion    
+4 Accordion/Bandoneon    
 5 Trumpet    
 6 Trombone    
 7 Tuba    
@@ -498,7 +498,7 @@ f Piano
 ### Bank 0x12 (Giants theme)    
 0 Ocarina    
 1 Trumpet Low (Different Trumpet Sample)     
-2 Acoustic Guitar    
+2 Steel String Guitar    
 3 Rawhide Drum     
 4 Strings Ensemble    
 5 Strings Ensemble (Same as Above)   
@@ -515,12 +515,12 @@ c Giant Voice
 *** WARNING:*** one of these pianos is labeled wrong     
 0 Bass Guitar    
 1 Saxophone    
-2 Plucked Bass    
-3 Acoustic Guitar    
-4 Jazz Guitar    
-5 Bent Drum    
+2 Muted E.Guitar    
+3 Steel String Guitar    
+4 E. Rhodes Piano (previously Jazz Guitar)    
+5 Bent Conga    
 6 Piano    
-7 Acoustic Guitar ALT    
+7 Steel String Guitar ALT    
 8     
 9     
 a Cowbell    
@@ -544,15 +544,15 @@ These three pianos are all slightly different, b and c share an envelope, and al
 0 Fantasia    
 1     
 2 Wind    
-3 Jazz Guitar ALT   
-4 Cave Wind (spectrasonics distored reality OMINOUSITY sample)      
+3 E. Rhodes Piano (previously Jazz Guitar) ALT   
+4 Cave Wind (spectrasonics distorted reality OMINOUSITY sample)      
 5     
 6 High Hat Noise (VERBHOD6 sample)      
-7 Jazz Guitar ALT (Same as Above)    
-8 Jazz Guitar (More Release, Much lower Decay)   
+7 E. Rhodes Piano (previously Jazz Guitar) ALT (Same as Above)    
+8 E. Rhodes Piano (previously Jazz Guitar) (More Release, Much lower Decay)   
 9     
 a Pit Hit ( Metal Drum in an echo chamber )     
-b Plucked Bass    
+b Muted E.Guitar    
 c Female Choir    
 **Percussion Kit:** ...          
 
@@ -561,8 +561,8 @@ c Female Choir
 1 Metal Bang    
 2 Metal Knock    
 3 Chip Sfx    
-4 Electric Piano    
-5 Electric Piano (Same as Above)   
+4 Electric Organ    
+5 Electric Organ (Same as Above)   
 6 Bass Pad (SYN_127 sample)    
 7 Synth Bass (Aliens Lead Techno instrument)    
 **Percussion Kit:** ...          
@@ -589,11 +589,11 @@ a Kagura Suza
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x19 (Clocktown/Stonetower)    
-0 Dulcimer/Santoor    
+0 Bouzooki/Dulcimer    
 1 Ocarina    
 2 Bassoon ALT     
 3 Oboe    
-4 Fiddle    
+4 Fiddle/Solo Violin    
 5 Harmonica    
 6 Piccolo    
 7     
@@ -608,7 +608,7 @@ f Wind
 **Percussion Kit:** Tambourine    
     
 ### Bank 0x1A (Cave)    
-0 Cave Wind (spectrasonics distored reality OMINOUSITY sample)      
+0 Cave Wind (spectrasonics distorted reality OMINOUSITY sample)      
 1 Pit Hit (Metal drum in echo chamber)    
 2 High Hat Noise ALT (VERBHOD6 sample)   
 3 Cave Pad (spectrasonics distorted reality DANGER sample)   
@@ -616,20 +616,20 @@ f Wind
     
 ### Bank 0x1B (Mask Salesman theme)    
 0 Kagura Suza    
-1 Bagpipes    
+1 Shehnai/Bagpipes    
 2 Metal Knock    
 3 Banjo     
 **Percussion Kit:** Orchestra Kit          
     
 ### Bank 0x1C (Southern Swamp)    
-0 Dulcimer/Santoor    
+0 Bouzooki/Dulcimer    
 1     
 2 Bassoon ALT    
 3 Oboe    
 4     
 5     
 6 Piccolo    
-7 Horn    
+7 French Horn (sample name: Fox Hunt)    
 8     
 9     
 a Strings Ensemble    
@@ -651,11 +651,11 @@ a Strings Ensemble
 **Percussion Kit:** ...          
     
 ### Bank 0x1E (Ikana Canyon)    
-0 Cave Wind (spectrasonics distored reality OMINOUSITY sample)   
+0 Cave Wind (spectrasonics distorted reality OMINOUSITY sample)   
 1 Piano    
 2 Cave Pad (spectrasonics distorted reality DANGER sample)    
 3 Synth Strings    
-4 Electric Piano/Organ   
+4 Electric Organ   
 5 Male Choir    
 6 Piccolo      
 7 Romani/Lulu Voice (Release: 248)    
@@ -665,11 +665,11 @@ a Strings Ensemble
 ### Bank 0x1F (Dancing Practice)    
 0     
 1 Djembe Drum    
-2 Bagpipes    
+2 Shehnai/Bagpipes    
 3     
 4 Kagura Suza   
 5 Surdo    
-6 Accordion    
+6 Accordion/Bandoneon    
 7 Sitar    
 **Percussion Kit:** ...          
     
@@ -677,12 +677,12 @@ a Strings Ensemble
 0 Bass Guitar    
 1 Saxophone    
 2     
-3 Acoustic Guitar    
-4 Jazz Guitar    
+3 Steel String Guitar    
+4 E. Rhodes Piano (previously Jazz Guitar)    
 5     
 6     
 7     
-8 Electronic Piano/Organ   
+8 Electronic Organ   
 9     
 a     
 b     
@@ -697,7 +697,7 @@ f Tambourine
 1 Oboe    
 2 Female Choir    
 3 Bassoon ALT      
-4 Horn    
+4 French Horn (sample name: Fox Hunt)    
 5 Trumpet    
 6 Trombone    
 7 Tuba    
@@ -721,7 +721,7 @@ f Male Choir
 1 Oboe (UNUSED)   
 2 Clarinet    
 3 Bassoon ALT       
-4 Horn (UNUSED)   
+4 French Horn (sample name: Fox Hunt) (UNUSED)   
 5 Trumpet (UNUSED)   
 6 Trombone (UNUSED)   
 7 Tuba    
@@ -730,7 +730,7 @@ f Male Choir
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
 c Pizzicato Strings (UNUSED)   
-d Bagpipes (lower release)   
+d Shehnai/Bagpipes (lower release)   
 e Harp    
 f Chinese Gong Mix (hand/opera shaking/opera ringing)      
 **Percussion Kit:** Orchestra Kit          
@@ -739,12 +739,12 @@ f Chinese Gong Mix (hand/opera shaking/opera ringing)
 0 Piccolo    
 1 Bass Guitar    
 2 Saxophone    
-3 Acoustic Guitar    
+3 Steel Str. Guitar    
 4 Tambourine Kit (tamb/snare/drum)    
 5 Trombone    
 6 Piano    
-7 Accordion    
-8 Fiddle    
+7 Accordion/Bandoneon    
+8 Fiddle/Solo Violin    
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)    
@@ -757,13 +757,13 @@ f
 ### Bank 0x25 (Credits bank 2)    
 0 Piccolo    
 1 Oboe    
-2 Horn    
-3 Acoustic Guitar    
+2 French Horn (sample name: Fox Hunt)    
+3 Steel String Guitar    
 4 Tambourine      
 5 Trombone    
 6 Piano    
-7 Accordion    
-8 Fiddle    
+7 Accordion/Bandoneon    
+8 Fiddle/Solo Violin    
 9     
 a Strings Ensemble    
 b Strings Ensemble (Same as Above)   
@@ -774,7 +774,7 @@ f
 **Percussion Kit:** Orchestra Kit         
 
 ### Bank 0x26 (Goron city/race)   
- 0 Bent Drum  
+ 0 Bent Conga  
  1 Conga/Slap (not whole kit, just slap and Conga drum)  
  2 Cuica   
  3 Bass Marimba   
@@ -784,11 +784,11 @@ f
 ### Bank 27 (Keaton's quiz)   
   0   
   1 Djembe Drum  
-  2 Bagpipes  
+  2 Shehnai/Bagpipes  
   3   
   4 Kagura Suza    
   5 Surdo   
-  6 Accordion   
+  6 Accordion/Bandoneon   
   7 Sitar  
 **Percussion Kit:** ...          
 
@@ -848,7 +848,7 @@ Percussion Sets :
 
 For Orchestral Kit (most common percussion kit used in the game, like in 0x03):
 * G4 and higher is Timpani
-* G3+ is Crash
+* G3+ is Crash Cymbal
 * D3+ is Acoustic snare 
 * Bottom drum is the same bass drum in Tijo's drums
 
@@ -883,25 +883,24 @@ Some instruments are named after the closest sounding instrument known to us, so
 
 https://www.youtube.com/watch?v=Wpp7U-f5JD8
 
-We're not sure what the instrument really is, "Jazz Guitar" is just a placeholder. Sustain Guitar is named after its sample filename, Sustain Guitar ALT uses the same sample as Sustain Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for the now Jazz Guitar. 
+Sustain Guitar is named after its sample filename, Sustain Guitar ALT uses the same sample as Sustain Guitar but the MIDI attack envelope is set really high, so the start gets stretched and it sounds like a glass filled with water rubbed to create a shiny hum. "Jazz Guitar Alt 2" was the old name for the now Jazz Guitar. 
 
-The electric piano/organ sounds organ-ish at lower notes, piano ish at higher pitches, but gets used as a really weird synth ambience in ikana canyon
+The electric piano/organ sounds organ-ish at lower notes, piano ish at higher pitches, but gets used as a really weird synth ambience in ikana canyon.
 
 "Kagura Suza" is a Japanese ceremonial wand containing many small bells, or at least we think its that considering how its used in sword school. It passable as Sleighbells though.
 
-Bagpipes is unknown, we call it bagpipes because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon". Deathbasket, the one who first explored the list, called it "English Horn" and later when asked again said she thought it might be related to the Oboe d'amore.
+We used to call Shehnai "Bagpipes" because how it is used in-game is similar to how a bagpipe is played. It's fairly similar to the "Bassoon". Deathbasket, the one who first explored the list, called it "English Horn" and later when asked again said she thought it might be related to the Oboe d'amore.
 
 Dulcimer/Marxophone has two samples, the upper sample is played like a dulcimer in [OOT:Market Place] music, but the lower sample is played and sounds completely different like it's a different instrument entirely. I'm not sure what the instrument is and am not convinced its a dulcimer at all. Even the upper sample sounds like a plucked dulcimer more than a hammered dulcimer (even if the market song is a hammered riff).
 In [Water temple] the instrument is played like a Marxophone, a zither with a spring loaded hammer controlled with keys. During the song the note is held down and the same note is played over and over by the string, the Marxophone is the only instrument I've found that behaves this way, however MIDI lets the aranger play instruments in ways they were never intended, so this could just be attempting to play samples in out-of-instrument ways to make new instruments. In Kotake/Koume its played like a mandolin at the start, but too low of an octave, and it sounds like it has a drone string embedded per note. In [Marine Laboratory] the lower sample is used as a single G drone string, which is reminiscent of certain east asian instruments, so it might not be a dulcimer at all.
 CDI-Fails used only the lower sample in his [Dawn and Dusk song: Dusk gardens], but he raised the split point to play it at higher notes that would normally be the dulcimer's upper sample.
+edit: we discovered the sample name is "Bouzooki" and I hate it. The instrument is clearly not 
 
 Bank 0x13 has three different pianos, where B and C use a different envelope from 6, and all three have different split points, meaning the shift from sample 2 to 3 changes notes, which can mean a lot of your music goes near those shift points.
 
 Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
 Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
-
-Plucked Bass, I think, is a pizzicato action on an electric bass, but I haven't found an exact match, but I think its an amp/guitar make issue, not the wrong instrument.
 
 ## Wave Instruments
 
