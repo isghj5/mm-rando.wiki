@@ -198,9 +198,22 @@ When you loop a song in midi you add a second channel header for the song after 
 
 ### Setting up a testing song slot
 
-We need to test our new music in-game to make sure there are no issues. We can use seq64 to inject our song into a testing rom without MMR. If you add "songtest" to the filename of a song MMR will always force it into file select every seed, if you do have an issue that takes longer to export->rename->regenerate seed, directly injecting into a test rom should be faster, especially later if you want to use a custom instrument set. Switch to the Files tab at the top. In the top left under "Known Files", select the "Audioseq Index" file and you will see every song in the game in order loaded on the left. 
+We need to test our new music in-game to make sure there are no issues. We can use seq64 to inject our song into a testing ROM without MMR. 
 
-The two best song slots for testing music in MM are the first two screens you can reach at the start: Titlescreen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to test, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom so we don't need to hear the credits music, and its a huge song that takes a lot of space, you can make your test song slot any size you want with that much extra space after removing it.
+(We could use MMR instead: If you add `songtest` to the filename of a song MMR will always force it into file select every seed, if you do have an issue that takes longer to export->rename->regenerate seed, directly injecting into a test ROM should be faster, especially later if you want to use a custom instrument set. Switch to the Files tab at the top.)
+
+
+
+In Seq64, in the `Files` tab, in the top left under "Known Files", select the "Audioseq Index" entry and you will see every song in the game in order loaded on the left column.
+
+The two best song slots for testing music in MM are the first two screens you can reach at the start: Title Screen and File select. File select is a bit better because although it requires input it does not timeout, you can listen to very long songs loop multiple times without the cutscene ending like title screen. However, both of these slots are kinda small, you want a song slot that is big enough for any song you want to test, so we need to make the slot bigger. The fastest and easiest way to do this is to pointerize the credits song slot, it's a test rom so we don't need to hear the credits music, and its a huge song that takes a lot of space, you can make your test song slot any size you want with that much extra space after removing it.
+
+Overview of making a testing song slot:  
+
+1. Destroy/Pointerize end credits to free up space
+2. Select File Select then change the Make Room value to something big enough to fit the sequence, and then click the `Make Room` button
+3. Click `Save Sequence` to put the sequence over old file select slot
+4. `Save ROM` as (don't save over your decompressed ROM otherwise you'll need to make another)
 
 Starting at the Files tab (see image below), select the Audioseq index(1) to load all songs and go to the very end and select the credits music(2) and pointerize it(3). Now all of the space used by credits can be used anywhere as songs in the middle can be shuffled down into that dead space. Select the song you want to make big enough for a song slot(4) and use "Make Room" in the bottom left(5) after typing in how much space you want the new slot to take. 0x2800 is the biggest BGM can be for almost all BGM in the game, unless you want to make credits music. Some songs have smaller space requirements, like the owl's theme, and the dancing mask music, but in general I prefer to use the one largest slot for everything and just keep the song size in mind.
 
