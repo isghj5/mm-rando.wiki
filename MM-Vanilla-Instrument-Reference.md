@@ -108,7 +108,7 @@ Bank 00/01 are always loaded, containing mostly SFX not actual music instruments
   61 low: Beaver talking, high: bird sfx    
   62 Grandmother clock chime   
   63 Wave Crashing on the seashore    
-  64 Cathedral bell (Harsh/Looping)   
+  64 Carillon Bell (Harsh/Looping)(this is NOT the same sample as ranch)   
   65 Eagle/Seagull  
   66 Orchestra Timpani   
   67 Glass/Ice Shatter   
@@ -350,7 +350,7 @@ b Strings Ensemble
 c Strings Ensemble (Same as Above)   
 d Fiddle/Solo Violin    
 e Fiddle/Solo Violin (Same as Above)   
-f Clocktown Bell (Soft, non-looping) (UNUSED)     
+f Carillon Bell (Soft, non-looping) (UNUSED)     
 **Percussion Kit:** ...       
     
 ### Bank 0x08 (Horse race)    
@@ -901,6 +901,8 @@ Bank 0x13 has three different pianos, where B and C use a different envelope fro
 Percussion naming is fubar, if you have a better recommendation please feel free to offer some.
 
 Previously "Ethnic drums" from Sample collection "(Zero G)" Ethnic Vol 1, we believe to be a Djembe Drum.
+
+Previously "Cathedral Bell" was identified as Carillon bell from https://soundideas.sourceaudio.com/track/7619125 
 
 ## Wave Instruments
 
