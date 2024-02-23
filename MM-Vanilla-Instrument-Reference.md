@@ -781,7 +781,7 @@ f
  4 Bass Marimba (Same as Above)  
 **Percussion Kit:** ...          
 
-### Bank 27 (Keaton's quiz)   
+### Bank 0x27 (Keaton's quiz)   
   0   
   1 Djembe Drum  
   2 Shehnai/Bagpipes  
@@ -793,7 +793,7 @@ f
 **Percussion Kit:** ...          
 
 ### Bank 0x28 
-Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage.
+Bank 0x28 is a real bank, but it has instruments that have bad pointers to broken bird samples. It is not used by any vanilla music in the game, it is probably left over from development, and since its unused, we can use it ourselves for ANYTHING, but don't bother taking the instruments from here they are garbage. Turns out the bank points at the wrong sample bank, the instrument pointers are valid for samplebank 2.
 
 ## Updated Seq64 Rom description file
 
