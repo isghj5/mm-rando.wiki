@@ -127,11 +127,27 @@ Once your midi sounds good, and you're sure you have an audiobank it fits into, 
 
 This export macro will dump all soundfont info, it will also reset channel numbers for all channels. You can set your instruments so that they will be properly assigned in seq64 later just add 1 to each instrument value compared to the bank reference (flute? 0? leave as 1. strings? (a is 10)+ 1 = 11. FLS12 have a tendency to drop volume info from the channels to, unless you add automations back in where you removed them. CTRL-i auto sets a flat automation in the events window. If you set the master volume to 50%, you're automations will normally have good sound volume in MM as they do in FLS.
 
-**Exporting Note:** Percussion kit for the audio bank is the last midi channel which is 127, or 0x7F in hex. 7F is what you want to use as the channel for percussion channels in Seq64. FLS instrument assignments index start at 1, however, so you need to set them to 128 if your editor starts counting at 1 (midi standard) instead of 0 (programming/computer standard).
+**Exporting Note:** Percussion kit for the audio bank is the last midi channel which is 127, or 0x7F in hex. 7F is what you want to use as the channel for percussion channels in Seq64. FLS (and some other midi editors) instrument assignments index start at 1, however, so you need to set them to 128 if your editor starts counting at 1 (midi standard) instead of 0 (programming/computer standard).
 
 [[images/fls export instrument change.jpg]]
 
 **Exporting Note:** The names of the instruments in your MIDI editor/DAW are irrelevant to Majora's Mask, those names are the names of the instruments in your editor's default soundfont, or Windows' default soundfont, Majora's mask instruments are determined by the instrument set instead. The last midi channel is sometimes called "Gunshot" but this is irrelevant to Majora, the numbers are what is most important and what you should focus on (unless your MIDI editor/DAW doesn't show those, which is weird)
+
+### Program changes
+If you have a channel that needs to play two+ instruments at different times, this is called a "Program Change" in midi terminology and if they exist in your MIDI file, seq64 and MM will support it.
+
+If your midi editor doesn't support, or makes it hard to add, program changes to a channel, you can add them in sekaiju before looping.
+
+To add a program change in sekaiju, load your midi into sekaiju, then right click on the channel that you want to add a program change to, and select "Show this track's Event list window" to open a window that has all events for that channel. 
+
+[[images/sekaiju_access_track_events.png]]
+
+Once this new window opens, you want to scroll down the list of events until you find the nearest event to the time you need to add the program chance, select the nearest event before the event you want to add, and click on it to select it (1), then press the `Inset Event` button (2) to add a new event, although the even will need to be edited further. You need to open the "event kind" field's drop down list and change it to "Program change" (3), then change the instrument to the instrument number that will match the instrument you want in-game(4). Also make sure the exact measure and/or time for the event is at the right spot (5).
+
+[[images/sekaiju_add_program_change_event.png]]
+
+(Technically, we now know the game engine can support playing two separate instruments _at the same time_, one instrument per layer, but seq64 does not support this right now)
+
 
 # Step 2: Looping
 If your midi is naturally looping, where it goes back to the very start as soon as it finishes, you don't need to add a loop marker. If your midi has a separate introduction section that should not be looped, then we need to add a loop marker where the song continues after it reaches the end. You can identify where the song should loop in FLS12 finding the Piano roll view, right-click-dragging a red section (in the black bar at the top) between the end and your loop point to set a looping section in the piano roll, and listening to the roll cycle through the loop.
