@@ -174,7 +174,7 @@ There are several programs for decompressing OOT roms, but if you try to use the
 
 In Seq64, you have to load a description file that contains all the details relevant to the type of rom you are using, in this case Majora's Mask. This is an XML file that comes with the seq64 program and is located in the romdesc folder of your seq64 location. Load it with RomDesc->Load...
 
-The version that comes with Seq64 is old, I've fixed and added more content to my version which can be found in the audiobank guide, in the sidebar.
+The version that comes with Seq64 is old, ~~I've fixed and added more content to my version which can be found in the audiobank guide, in the sidebar.~~ The MMR discord has modified the romdesc file dozens of times, go there to find the most up-to-date.
 
 [[images/romdesc_example.jpg]]
 
