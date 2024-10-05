@@ -1,4 +1,4 @@
-The 1.16 beta now has plando merged in to it, go download the beta from the discord to try it.
+The 1.16 release now has plando merged in to it, go download the latest version to try it.
 
 ~~The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file based plando system that lets you tell the rando where you want items to be placed, with strict or loose rules.~~
 
@@ -10,11 +10,11 @@ https://github.com/isghj5/mm-rando/releases~~
 "Plando" is terminology used in the randomizer community for planned randomizer seeds, where the randomizer is given item placements ahead of time preventing some (or all) items to be completely randomized.  
 
 An example of a basic plando [single item single check] would be:  
-_Forcing [Zora mask] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer check]._
+_Forcing [Zora mask (item)] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer (check)]._
 
 My plando system was designed to be less strict though, being forced to plando all items can ruin the experience so my plando allows you to plando only one item/check and let MMR randomize everything else for minor rando adjustments.  
 
-My plando also allows _more than one item or check_ per plando shuffle (I call them "plando events") so you can specify smaller lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
+My plando also allows _more than one item or check_ per plando shuffle (I call them "plando events") so you can specify large lists of possible items and/or multiple possible locations for the items, providing the ability to restrict rando while keeping the outcome random enough to be playable, even by the plando creator.  
 
 An example of [single item multiple check] would be:  
 _Forcing [Zora mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or the end of Woodfall Temple[Odolwa's HeartContainer].**_
@@ -26,11 +26,11 @@ An example of [multiple item multiple check] would be:
 _Forcing [Zora mask] **and [Deku Mask]** to be at the end of Snowhead Temple [Goht's HeartContainer] **and the end of Woodfall Temple[Odolwa's HeartContainer]**, but **which one is placed in which check is random**._
 
 An example of [multiple item multiple check with draw limit] would be:  
-_Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or**  the end of Woodfall Temple[Odolwa's HeartContainer], but **only one is chosen at random**, the other is not placed and is free to be randomized by rando (or another later plando event)._
+_Forcing [Zora mask] or [Deku Mask] to be at the end of Snowhead Temple [Goht's HeartContainer] **or**  the end of Woodfall Temple[Odolwa's HeartContainer], but **only one is chosen at random**, the other is not chosen for plando and is free to be randomized by rando (or another later plando event)._
 
 # ItemPlando file naming convention
 
-With the text based plando system you create a `<Filename>_ItemPlando.json` file (or reuse the example json that comes with my builds) in the main MMR folder (if you downloaded my actorizer build), MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
+With the text based plando system, you create a json file with a name like `<Filename>_ItemPlando.json`. You can create a new file or reuse the example json that comes with my builds (if you downloaded my actorizer build), and place this file in the main MMR folder. MMR will automatically detect it and use it in every seed. MMR supports multiple item plando files existing and being used at the same time. The file has to have `ItemPlando.json` in the actual filename for MMR to find it. You can add an underscore `_` at the start of the filename and add extra text to help organize the files. Do **not** use multiple underscores it will confuse the parser.
 
 Example acceptable file names
 ```sh
@@ -43,13 +43,13 @@ ItemPlando.json                                # if you only want to have one, y
 
 Each ItemPlando file is a json formatted file that can contain multiple item plando "events". Each event includes a list of items and a list of checks to be randomized amongst themselves at once, where "check" is randomizer terminology for the slot in which the item will be placed. You can make a single plando file that only has one event or you can stuff the file with every check in the game (not recommended though). 
 
-Example of the JSON format
+Format of the JSON format
 ```
 [
   {
     "Name": "this is the name of the event",
     "Notes": "this field does nothing in-rando, it exists so you can leave notes as to why events were added, or anything really
-            Both name and notes field are optional, you can remove them and rando will still work
+            Both name and notes field are optional, you can remove them and plando will still work
               but, it makes debugging plando issues 100x harder, please do not do this. 
             Below is the list of items, and the list of checks for this one event",
     "ItemList": [ "Item1", "Item2", ... ],
@@ -85,7 +85,7 @@ Names and notes are completely optional fields and can be left out... but if the
 The plando files use the names of the items from the rando Item Enum (A list of details about each item rando uses for data centralization) found here: 
 https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs
 
-The Enum contains lots of data we do not need, we need the name of the Item for our plando, and the rest of the data sits right above the item name.
+The Enum contains lots of data we do not need, we only really need the name of the item for our plando, and the rest of the data sits right above the item name and is ignorable.
 
 For instance, the bunny hood is `MaskBunnyHood` found on this line
 https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L797
@@ -147,7 +147,7 @@ Example puts the royal wallet in an early easy to get check:
 
 ```
 Using multiple checks has multiple advantages:    
-If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures.
+If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures. Using multiple checks also means you don't know immediately where an item is placed, which can allow the plando maker to play their own settings without knowing the outcome because there is still some level of randomization per plando seed.
 
 If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you can specify that you want `Hookshot` to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
 
@@ -193,7 +193,7 @@ Example of single item from multiple:
   },
 ```
 
-Which will choose Epona song OR Goron Mask OR Bunny hood on an early check in the game. This plando could be used to speed up the characters movements to prevent the game from starting too slow, but only one is given per seed and the location is still not known outright. (of course, if you dont plando the others they could also show up early because rando will still put them in completely random locations)
+The above plando will choose Epona song OR Goron Mask OR Bunny hood on an early check in the game. This plando could be used to speed up the characters movements to prevent the game from starting too slow, but only one is given per seed and the location is still not known outright. (of course, if you don't plando the items, they could also show up early because rando will still put them in completely random locations)
 
 **WARNING**: Plando will fail if you set the itemDrawCount higher than the number of items available in the list, and if items in the itemList have already been placed somewhere else by another plando that means the itemList will be smaller by the time this event is being randomized.
 
@@ -207,6 +207,10 @@ You could also split one large plando file into parts and move the one event you
 
 MMR will not find it unless s the filename includes `ItemPlando.json` so you can just inject `.disabled` before (or after) the file extension and get `*_ItemPlando.disabled.json` or `*_ItemPlando.json.disabled` and it will not be found. 
 (Only issue with the later is windows will bark at you every time you change a filetype, which is annoying)
+
+### I want to add all checks for an area, but adding that many checks is tedious
+Isghj's actorizer branch now supports plando files having regions defined, so instead of every item listed directly, you can use "SnowheadTemple" and all checks in that area that are randomized will auto-fill into a list for you.
+
 
 ### Help! I tried to plando everything and I am up to my head in errors!
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
