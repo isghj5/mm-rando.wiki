@@ -211,6 +211,8 @@ MMR will not find it unless s the filename includes `ItemPlando.json` so you can
 ### I want to add all checks for an area, but adding that many checks is tedious
 Isghj's actorizer branch now supports plando files having regions defined, so instead of every item listed directly, you can use "SnowheadTemple" and all checks in that area that are randomized will auto-fill into a list for you.
 
+### What if I don't care about where an item goes specifically, I just want to stop and item from going to one location?
+Isghj's actorizer branch now supports inverted check lists, allowing you to say "I want this item to go _anywhere else_ than [This location]", to use this feature create a `CheckListInverted` instead of `CheckList`. Works for item list too, `ItemListInverted`.
 
 ### Help! I tried to plando everything and I am up to my head in errors!
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
