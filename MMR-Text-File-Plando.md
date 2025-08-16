@@ -1,13 +1,15 @@
 The 1.16 release now has plando merged in to it, go download the latest version to try it.
 
-~~The Isghj fork of MMR, released as the Actorizer/Enemizer test builds, comes with a built-in text file based plando system that lets you tell the rando where you want items to be placed, with strict or loose rules.~~
-
-~~Link to the fork releases:
-https://github.com/isghj5/mm-rando/releases~~
 
 # What is plando?
 
 "Plando" is terminology used in the randomizer community for planned randomizer seeds, where the randomizer is given item placements ahead of time preventing some (or all) items to be completely randomized.  
+
+The plando system is designed to be flexible, allow you to place any item anywhere in-game, allowing you to have multiple plando's active at the same time or only one, and then after all plandos are set, the rest of the items are randomized as if it was random all along.
+
+This can be very useful, you can place useful items very early, set specific areas to have some type of important item, and the plando system is dynamic and malleable enough to allow for the creation of something resembling a rule set, where the goal is to give as much freedom to the plando creator as possible.
+
+### Examples of plando flexibility
 
 An example of a basic plando [single item single check] would be:  
 _Forcing [Zora mask (item)] to be at the end of Snowhead Temple after defeating Goht and receiving [Goht's HeartContainer (check)]._
@@ -90,9 +92,9 @@ The Enum contains lots of data we do not need, we only really need the name of t
 For instance, the bunny hood is `MaskBunnyHood` found on this line
 https://github.com/ZoeyZolotova/mm-rando/blob/dev/MMR.Randomizer/GameObjects/Item.cs#L797
 
-The Checks in the checklist use the same names as the items, which might be confusing, but to rando they are the same thing, every check in the game has a vanilla item, so each item has a check and visa-versa.
+The Checks in the checklist use the same names as the items, which might be confusing, but to rando they are the same thing: every item in the game has a location, and every location has an item in it, so using one variable name, which most people remember by the item not the location, is one way to link the two together.
 
-Examples of Item name and what the check is in MMR:
+Examples of the Enum name is for an item and what the check is in MMR:
 
 ```
 MaskBunnyHood: 
@@ -126,7 +128,7 @@ If the list has only one item and one check, it will force that one item into th
     "CheckList": ["HeartPieceSouthClockTown"]
   },
 ```
-In that example bunny hood is always placed on the clocktower steps.
+In that example bunny hood is always placed on the clocktower steps, forcing faster seeds with faster running.
 
 # Single Item To Multiple Checks:
 
@@ -147,15 +149,15 @@ Example puts the royal wallet in an early easy to get check:
 
 ```
 Using multiple checks has multiple advantages:    
-If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures. Using multiple checks also means you don't know immediately where an item is placed, which can allow the plando maker to play their own settings without knowing the outcome because there is still some level of randomization per plando seed.
-
 If you don't care about about a specific location, this can keep some level of randomness allowing the plando author themselves to play their own plando without knowing the exact location of every item. For instance, you can specify that you want `Hookshot` to be on one of the boss heart containers, rando will select them at random per-seed, so you won't know which boss has the item until you play the seed, and the seed could be very different depending on which boss it is on.
+
+If you have multiple plando events, in one file or in multiple, you can sometimes forget you already specified an item has to go in a specific check. If plando is told to place a second item in an already claimed check it will stop with an error. If you give plando multiple locations, because the specific location is not important, plando will identify that checks have already been filled and reduce the size of the list, and continue. This gives plando fallback locations and reduces plando failures. Using multiple checks also means you don't know immediately where an item is placed, which can allow the plando maker to play their own settings without knowing the outcome because there is still some level of randomization per plando seed.   
 
 # Multiple Item To Multiple Checks:
 
 You can also specify multiple items and multiple checks at the same time as well, plando will attempt to place every single item in the itemList in a check.
 
-Example: Place the Remains on healing mask checks (where you would normally get a powerful mask). So you have to heal everyone to beat the seed.
+Example: Place the Giants Remains on healing mask checks (where song of healing would normally get you a powerful mask), so you have to heal everyone to beat the seed.
 ```
   {
     "Name": "remains on song of healing locations",
@@ -180,7 +182,7 @@ Example 2: Place all of the BossRemains back in the dungeons, but they could be 
 
 ### Limited Item draw
 
-If you want only a specific number of items from the item list, you can add a parameter to the event called `itemDrawCount` which allows you to control how many items are drawn from the itemList to put in the checkList:
+If you want only a specific NUMBER of items from the item list, you can add a parameter to the event called `ItemDrawCount`. ItemDrawCount controls how many items are drawn from the itemList to put in the checkList, allowing you to say "I want ONE of these items to be placed in the checklist, but only one" except any number.
 
 Example of single item from multiple:
 ```
@@ -193,13 +195,13 @@ Example of single item from multiple:
   },
 ```
 
-The above plando will choose Epona song OR Goron Mask OR Bunny hood on an early check in the game. This plando could be used to speed up the characters movements to prevent the game from starting too slow, but only one is given per seed and the location is still not known outright. (of course, if you don't plando the items, they could also show up early because rando will still put them in completely random locations)
+The above plando will choose [Epona song] OR [Goron Mask] OR [Bunny hood] on an early check in the game. This plando could be used to speed up the characters movements to prevent the game from starting too slow, but only **one** is given per seed and the location is still not known outright. (of course, if you don't plando the other 2 items in the list, they could also show up early because rando will still put them in completely random locations after plando is finished)
 
-**WARNING**: Plando will fail if you set the itemDrawCount higher than the number of items available in the list, and if items in the itemList have already been placed somewhere else by another plando that means the itemList will be smaller by the time this event is being randomized.
+**WARNING**: Plando will fail if you set the ItemDrawCount higher than the number of items available in the list, and if items in the itemList have already been placed somewhere else by another plando that means the itemList will be smaller by the time this event is being randomized.
 
 ### Disable an event
 
-Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `itemDrawCount` to 0, and the event will be ignored.
+Because JSON does not allow code comments, we cannot disable an event by commenting it out. Instead, if you want to temporarily (without deleting) the event you can set `ItemDrawCount` to 0, and the event will be ignored.
 
 You could also split one large plando file into parts and move the one event you want to disable to another file and disable the file, see below.
 
@@ -214,11 +216,14 @@ Isghj's actorizer branch now supports plando files having regions defined, so in
 ### What if I don't care about where an item goes specifically, I just want to stop and item from going to one location?
 Isghj's actorizer branch now supports inverted check lists, allowing you to say "I want this item to go _anywhere else_ than [This location]", to use this feature create a `CheckListInverted` instead of `CheckList`. Works for item list too, `ItemListInverted`.
 
+### The plando seeds have a different feel that regular randomizer seeds for some reason.
+Plando has one unfortunate flaw: plando'd items are all chosen first, then the rest of the randomizer is given permission to randomize items. This hijacks the normal item placement order, which heavily controls how the seed is built by the randomizer. Example: if you plando a bottle near the early game, then that bottle will almost always be detected by randomizer as available, and this encourages the bottle to be required item in the logic. Alternatively, placing a bow or bomb bag very late game, without doing the same for the others, usually causes it to be considered junk rather than the rando building around it, as other bows/bags are likely to be in earlier spots.
+
 ### Help! I tried to plando everything and I am up to my head in errors!
 I cannot recommend plandoing that many items, it is a mess to debug all of the issues you will have, and I will not help you. Please try to plando < 50% of the items for your own sanity.
 
 ### When is this getting merged into Release?
-Version 1.16 (currently in beta) will have this plando functionality build it.
+Version 1.16 has the regular plando already merged, exclusion lists, regions and other minor additions are still being tested and are expected to be merged into 1.17 after the current tournament is the nearest estimate.
 
 ### My old Plando Files don't work anymore
 If you had an old plando file it needs to be updated to use double quotes around the fields "Name" and "ItemList" and so forth. The old format wasn't technically json compatible, it was jobject and I didn't notice, when it was merged with 1.16 we switched so we can use one library for all json in the whole project.
